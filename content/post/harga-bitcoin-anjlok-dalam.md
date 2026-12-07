@@ -7,7 +7,7 @@ tags:
 date: 2026-12-08T00:10:00+07:00
 image: /gambar/harga-bitcoin-anjlok.png
 title: Harga Bitcoin Anjlok Dalam, Likuidasi Tembus US$3,6 Miliar
-draft: true
+draft: false
 url: /harga-bitcoin-anjlok-dalam
 ---
 
