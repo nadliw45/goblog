@@ -7,7 +7,7 @@ tags:
 date: 2026-12-08T01:08:00+07:00
 image: /gambar/testnet-nilly.png
 title: Mengenal Testnet Nilly: Launchpad Memecoin di Base Sepolia
-draft: true
+draft: false
 url: /testnet-nilly-launchpad-memecoin
 ---
 
