@@ -9,6 +9,11 @@
 
   	<meta property="og:title" content="{{ if ne .URL "/" }}{{ .Title }} - {{ end }}{{ .Site.Title }}" />
   	<meta property="og:site_name" content="{{ .Site.Title }}" />
+{{ if .IsHome }}
+    <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "WebSite", "name": "{{ .Site.Title }}", "url": "{{ .Site.BaseURL }}"}
+    </script>
+    {{ end }}
   	<meta property="og:url" content="{{ .Permalink }}" />
     <meta name="yandex-verification" content="23300a2a18a79066" />
     <meta name="p:domain_verify" content="845923c5fea72f40ab7ec6b74215607b"/>
