@@ -1,76 +1,80 @@
 {{ partial "header.html" . }}
 
-{{if .Params.image}}
-  {{if or (eq (substr .Params.image 0 7) "http://") (eq (substr .Params.image 0 8) "https://")}}
-  <header class="main-header post-head" style="background-image: url({{.Params.image }})">
-  {{ else }}
-  <header class="main-header post-head" style="background-image: url({{.Params.image | relURL}})">
-  {{ end }}
-  <nav class="main-nav overlay clearfix">
-{{else}}
-<header class="main-header post-head no-cover">
-  <nav class="main-nav clearfix">
-{{end}}
-
-{{ if .Site.Params.logo }}
-        <a class="blog-logo" href="{{.Site.BaseURL}}"><img src="{{ .Site.Params.logo | relURL}}  "width="400" height="400"/></a>
-  {{end}}
-  {{ if .Site.Menus.main }}
-      <a class="menu-button" href="#"><span class="burger">&#9776;</span><span class="word">Menu</span></a>
-  {{else}}
-      <a class="menu-button icon-feed" href="{{ "index.xml"| relURL}}" >&nbsp;&nbsp;Subscribe</a>
-  {{end}}
-  </nav>
-</header>
-
-
-
-<main class="content" role="main">
-
-
-
-
-  <article class="post {{ .Section }}">
-
-    <header class="post-header">
-        <h1 class="post-title">{{.Title}}</h1>
-        <small>{{.Description}}</small>
-
-        <section class="post-meta">
-        {{ if eq .Section "post"}}
-          <time class="post-date" datetime="{{ .Date.Format "2006-01-02T15:04:05Z07:00" | safeHTML }}">
-            {{ .Date.Format "Jan 2, 2006" }}
-          </time>
-        {{end}}
-         {{ range .Params.tags }}
-          <span class="post-tag small"><a href="{{$.Site.BaseURL}}/tags/{{ . | urlize }}/">#{{ . }}</a></span>
-         {{ end }}
-        </section>
+<main class="article-wrap" id="top">
+  <article class="article">
+    <header class="article-header">
+      {{ if eq .Section "post" }}
+      <div class="article-meta">
+        <time datetime="{{ .Date.Format "2006-01-02" }}">{{ partial "date-id.html" . }}</time>
+        <span class="meta-sep">&middot;</span>
+        <span>Oleh <a href="https://about.fauzy.eu.org" rel="author noopener">Wildan Fauzy</a></span>
+        <span class="meta-sep">&middot;</span>
+        <span>{{ .ReadingTime }} menit baca</span>
+      </div>
+      {{ end }}
+      <h1 class="article-title">{{ .Title }}</h1>
+      {{ with .Description }}<p class="article-desc">{{ . }}</p>{{ end }}
+      {{ if .Params.tags }}
+      <div class="tag-row">
+        {{ range .Params.tags }}
+        <a class="tag-chip" href="{{ "/tags/" | relURL }}{{ . | urlize }}/">{{ . }}</a>
+        {{ end }}
+      </div>
+      {{ end }}
     </header>
 
-    <section class="post-content">
+    {{ if .Params.image }}
+    <figure class="article-cover">
+      <img src="{{ .Params.image | relURL }}" alt="{{ .Title }}" />
+    </figure>
+    {{ end }}
+
+    {{ $toc := .TableOfContents }}
+    {{ if and $toc (gt .WordCount 500) }}
+    <aside class="toc">
+      <h2 class="toc-title">Daftar Isi</h2>
+      {{ $toc }}
+    </aside>
+    {{ end }}
+
+    <div class="article-content">
       {{ .Content }}
-      {{ .TableOfContents }}
-    </section>
-  
+    </div>
 
+    <footer class="article-footer">
+      {{ partial "share.html" . }}
+      {{ partial "author.html" . }}
+    </footer>
+  </article>
 
-  <footer class="post-footer">
+  {{ if eq .Section "post" }}
+  <nav class="prevnext" aria-label="Artikel lain">
+    {{ with .PrevInSection }}
+    <a class="prevnext-card" href="{{ .RelPermalink }}">
+      <span class="prevnext-label">&larr; Artikel Sebelumnya</span>
+      <span class="prevnext-title">{{ .Title }}</span>
+    </a>
+    {{ end }}
+    {{ with .NextInSection }}
+    <a class="prevnext-card next" href="{{ .RelPermalink }}">
+      <span class="prevnext-label">Artikel Selanjutnya &rarr;</span>
+      <span class="prevnext-title">{{ .Title }}</span>
+    </a>
+    {{ end }}
+  </nav>
 
-
-    {{ partial "author.html" . }}
-
-    {{ partial "share.html" . }}
-    
-    {{ partial "disqus.html" . }}
-
-  </footer>
-</article>
-
+  {{ if not .Params.hideSuggestions }}
+  {{ $others := where (where .Site.RegularPages "Section" "post") "Permalink" "ne" .Permalink }}
+  {{ if $others }}
+  <section class="related">
+    <h2 class="related-title">Baca Juga</h2>
+    <div class="grid">
+      {{ range first 3 $others }}{{ partial "card.html" . }}{{ end }}
+    </div>
+  </section>
+  {{ end }}
+  {{ end }}
+  {{ end }}
 </main>
-
-{{if not .Params.hideSuggestions }}
-  {{ partial "suggestions.html" . }}
-{{ end }}
 
 {{ partial "footer.html" . }}

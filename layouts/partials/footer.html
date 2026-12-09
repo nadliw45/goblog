@@ -1,11 +1,58 @@
-    <footer class="site-footer clearfix">
-    </footer>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-col footer-about">
+      <a class="wordmark" href="{{ .Site.BaseURL }}">Wildan<span class="wordmark-accent">Fauzy</span></a>
+      <p>{{ .Site.Params.description }}</p>
     </div>
-    <script type="text/javascript" src="{{"js/jquery.js" | relURL}}"></script>
-    <script type="text/javascript" src="{{"js/jquery.fitvids.js" | relURL}}"></script>
-    <script type="text/javascript" src="{{"js/index.js" | relURL}}"></script>
-    {{ if .Site.Params.customFooterPartial }}
-        {{ partial .Site.Params.customFooterPartial . }}
-    {{ end }}
+    <div class="footer-col">
+      <h3>Jelajahi</h3>
+      <ul>
+        {{ range .Site.Menus.main }}
+        <li><a href="{{ .URL }}"{{ if hasPrefix .URL "http" }} rel="noopener"{{ end }}>{{ .Name }}</a></li>
+        {{ end }}
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h3>Ikuti</h3>
+      <ul>
+        <li><a href="https://twitter.com/wilfauzy" rel="me noopener">Twitter / X</a></li>
+        <li><a href="https://github.com/wilfauzy" rel="me noopener">GitHub</a></li>
+        <li><a href="https://medium.com/jurnal" rel="noopener">Medium</a></li>
+        <li><a href="mailto:me@wildan.fauzy.eu.org">Email</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>&copy; {{ now.Format "2006" }} Wildan Fauzy. Seluruh tulisan adalah pandangan pribadi penulis.</span>
+    <a href="#top" class="to-top">Kembali ke atas &uarr;</a>
+  </div>
+</footer>
+<script>
+(function(){
+  var toggle=document.getElementById("theme-toggle");
+  if(toggle){toggle.addEventListener("click",function(){
+    var cur=document.documentElement.getAttribute("data-theme")==="dark"?"light":"dark";
+    document.documentElement.setAttribute("data-theme",cur);
+    try{localStorage.setItem("goblog-theme",cur);}catch(e){}
+  });}
+  var navBtn=document.getElementById("nav-toggle");
+  var mobileNav=document.getElementById("mobile-nav");
+  if(navBtn&&mobileNav){
+    navBtn.addEventListener("click",function(){
+      var open=mobileNav.hasAttribute("hidden");
+      if(open){mobileNav.removeAttribute("hidden");}else{mobileNav.setAttribute("hidden","");}
+      navBtn.setAttribute("aria-expanded",open?"true":"false");
+    });
+    document.addEventListener("keydown",function(e){
+      if(e.key==="Escape"&&!mobileNav.hasAttribute("hidden")){mobileNav.setAttribute("hidden","");navBtn.setAttribute("aria-expanded","false");}
+    });
+  }
+  var copyBtn=document.getElementById("share-copy");
+  if(copyBtn){copyBtn.addEventListener("click",function(){
+    var url=copyBtn.getAttribute("data-url");
+    if(navigator.clipboard){navigator.clipboard.writeText(url).then(function(){copyBtn.classList.add("copied");setTimeout(function(){copyBtn.classList.remove("copied");},1600);});}
+  });}
+})();
+</script>
 </body>
 </html>

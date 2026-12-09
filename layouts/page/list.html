@@ -1,60 +1,77 @@
 {{ partial "header.html" . }}
 
-{{if .Params.cover}}
-  {{if or (eq (substr .Params.cover 0 7) "http://") (eq (substr .Params.cover 0 8) "https://")}}
-	<header class="main-header tag-head" style="background-image: url({{.Params.cover}})">
-  {{ else }}
-  <header class="main-header tag-head" style="background-image: url({{.Params.cover | relURL}})">
-  {{ end }}
-{{else if .Site.Params.cover}}
-	{{if or (eq (substr .Site.Params.cover 0 7) "http://") (eq (substr .Site.Params.cover 0 8) "https://")}}
-  <header class="main-header tag-head" style="background-image: url({{.Site.Params.cover}})">
-  {{ else }}
-  <header class="main-header tag-head" style="background-image: url({{.Site.Params.cover | relURL}})">
-  {{ end }}
-{{else}}
-	<header class="main-header tag-head no-cover">
-{{end}}
-    <nav class="main-nav overlay clearfix">
-      {{ if .Site.Params.logo }}
-        <a class="blog-logo" href="{{.Site.BaseURL}}"><img src="{{ .Site.Params.logo | relURL }}" alt="wilfauzy blog" width="180" height="180"/></a>
-      {{end}}
-      {{ if .Site.Menus.main }}
-          <a class="menu-button" href="#"><span class="burger">&#9776;</span><span class="word">Menu</span></a>
-      {{else}}
-        {{ if .Site.Params.RSSLink}}
-          <a class="menu-button icon-feed" href="{{.Site.Params.RSSLink }}">&nbsp;&nbsp;Subscribe</a>
-        {{else}}
-          <a class="menu-button icon-feed" href="{{ .RSSLink }}">&nbsp;&nbsp;Subscribe</a>
-        {{end}}
-      {{end}}
-    </nav>
-    <div class="vertical">
-        <div class="main-header-content inner">
-            <h1 class="page-title">{{.Title}}</h1>
-            <h2 class="page-description">
-                {{if .Params.description}}
-                    {{.Params.description}}
-                {{end}}
-            </h2>
-        </div>
+{{ if .IsHome }}
+<section class="hero" id="top">
+  <div class="hero-inner">
+    <h1 class="hero-title">{{ .Site.Title }}</h1>
+    <p class="hero-desc">{{ .Site.Params.description }}</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="#artikel">Baca Artikel</a>
+      <a class="btn btn-ghost" href="https://perpus.fauzy.eu.org" rel="noopener">PerpusDigital</a>
     </div>
-</header>
+  </div>
+</section>
 
-<main class="content" role="main">
-    {{ $paginator := .Paginator }}
-
-	<div class="extra-pagination inner">
-    {{ partial "pagination.html" $paginator }}
-	</div>
-
-	{{ range $index, $page := $paginator.Pages }}
-	   {{ partial "li.html" . }}
-	{{ end }}
-
-	{{ partial "pagination.html" $paginator }}
+<main class="container" id="artikel">
+  {{ $posts := where .Site.RegularPages "Section" "post" }}
+  {{ $paginator := .Paginate $posts 9 }}
+  {{ if eq $paginator.PageNumber 1 }}
+  {{ with index $paginator.Pages 0 }}
+  <article class="featured">
+    <a class="featured-media" href="{{ .RelPermalink }}">
+      {{ if .Params.image }}
+      <img src="{{ .Params.image | relURL }}" alt="" />
+      {{ else }}
+      <span class="card-fallback"><span>{{ substr .Title 0 1 }}</span></span>
+      {{ end }}
+    </a>
+    <div class="featured-body">
+      <div class="card-meta">
+        <span class="featured-badge">Terbaru</span>
+        <time datetime="{{ .Date.Format "2006-01-02" }}">{{ partial "date-id.html" . }}</time>
+        {{ with .Params.tags }}{{ with index . 0 }}<span class="card-tag">{{ . }}</span>{{ end }}{{ end }}
+      </div>
+      <h2 class="featured-title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+      {{ $sum := .Summary | plainify }}
+      {{ if hasPrefix $sum .Title }}{{ $sum = trim (substr $sum (len .Title)) " ,.:;—-" }}{{ end }}
+      <p class="card-excerpt">{{ $sum | truncate 220 }}</p>
+      <a class="card-more" href="{{ .RelPermalink }}">Baca selengkapnya &rarr;</a>
+    </div>
+  </article>
+  {{ end }}
+  <div class="grid">
+    {{ range $i, $p := $paginator.Pages }}
+    {{ if gt $i 0 }}{{ partial "card.html" $p }}{{ end }}
+    {{ end }}
+  </div>
+  {{ else }}
+  <div class="grid">
+    {{ range $paginator.Pages }}{{ partial "card.html" . }}{{ end }}
+  </div>
+  {{ end }}
+  {{ partial "pagination.html" . }}
 </main>
-
-
+{{ else }}
+<main class="container" id="top">
+  <header class="list-header">
+    <h1 class="list-title">{{ if eq .Kind "term" }}Topik: {{ .Title }}{{ else if eq .Kind "taxonomy" }}Semua Topik{{ else }}{{ .Title }}{{ end }}</h1>
+    {{ if eq .Kind "taxonomy" }}
+    <div class="tag-cloud">
+      {{ range .Data.Terms.Alphabetical }}
+      <a class="tag-chip" href="{{ .Page.RelPermalink }}">{{ .Page.Title }} ({{ .Count }})</a>
+      {{ end }}
+    </div>
+    {{ end }}
+  </header>
+  {{ if eq .Kind "taxonomy" }}
+  {{ else }}
+  {{ $paginator := .Paginate .Pages 9 }}
+  <div class="grid">
+    {{ range $paginator.Pages }}{{ partial "card.html" . }}{{ end }}
+  </div>
+  {{ partial "pagination.html" . }}
+  {{ end }}
+</main>
+{{ end }}
 
 {{ partial "footer.html" . }}
