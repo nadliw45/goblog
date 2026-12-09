@@ -8,8 +8,8 @@
 <title>{{ if ne .RelPermalink "/" }}{{ .Title }} - {{ end }}{{ .Site.Title }}</title>
 <meta name="description" content="{{ if .IsPage }}{{ .Description | default (substr (.Summary | plainify) 0 160) }}{{ else }}{{ .Site.Params.description }}{{ end }}" />
 <link rel="canonical" href="{{ .Permalink }}" />
-<link rel="shortcut icon" href="{{ "gambar/logo.png" | relURL }}" />
-<link rel="apple-touch-icon" href="{{ "gambar/logo.png" | relURL }}" />
+<link rel="shortcut icon" href="{{ "gambar/logo-wf.png" | relURL }}" />
+<link rel="apple-touch-icon" href="{{ "gambar/logo-wf.png" | relURL }}" />
 <link rel="stylesheet" type="text/css" href="{{ "css/style.css" | relURL }}" />
 <meta name="yandex-verification" content="ac8af3747e569b06" />
 <meta name="yandex-verification" content="23300a2a18a79066" />
@@ -65,7 +65,7 @@
 <body>
 <header class="topbar">
   <div class="topbar-inner">
-    <a class="wordmark" href="{{ .Site.BaseURL }}">Wildan<span class="wordmark-accent">Fauzy</span></a>
+    <a class="wordmark" href="{{ .Site.BaseURL }}"><img class="brand-logo" src="{{ "gambar/logo-wf.png" | relURL }}" alt="Logo Wildan Fauzy" width="36" height="36" />Wildan<span class="wordmark-accent">Fauzy</span></a>
     <nav class="topnav" aria-label="Utama">
       {{ range first 4 .Site.Menus.main }}
       <a href="{{ .URL }}"{{ if hasPrefix .URL "http" }} rel="noopener"{{ end }}>{{ .Name }}</a>
