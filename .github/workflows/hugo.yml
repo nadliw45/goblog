@@ -1,6 +1,8 @@
 name: Build and Deploy Hugo to GitHub Pages (manual)
 # Backup source Wildan Fauzy Blog. Workflow ini TIDAK jalan otomatis;
 # jalankan manual dari tab Actions bila ingin deploy ke GitHub Pages.
+# Versi GitHub Pages: baseURL ditimpa saat build saja, config.toml utama
+# (wildan.fauzy.eu.org) tidak diubah. Tanpa CNAME agar pakai github.io.
 on:
   workflow_dispatch:
 permissions:
@@ -19,10 +21,8 @@ jobs:
       - name: Decode gambar biner (.b64)
         run: |
           find static -name '*.b64' | while read f; do base64 -d "$f" > "${f%.b64}"; done
-      - name: Build site
-        run: hugo --minify
-      - name: Add CNAME file
-        run: cp CNAME public/CNAME
+      - name: Build site (GitHub Pages baseURL)
+        run: hugo --minify --baseURL https://nadliw45.github.io/goblog/
       - name: Deploy to GitHub Pages
         uses: peaceiris/actions-gh-pages@v4
         with:
