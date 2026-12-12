@@ -1,7 +1,7 @@
 +++
 author = "WilFauzy"
 date = 2021-03-28T10:00:00Z
-image = "/img/pexels-cátia-matos-1072179_arnckz.jpg"
+image = "/img/pexels-cátia-matos-1072179_arnckz.webp"
 tags = ["note"]
 title = "Kelaparan Terjebak Hujan"
 +++

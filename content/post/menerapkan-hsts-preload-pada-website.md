@@ -1,8 +1,8 @@
 ---
 author: pemuda malkis
 date: 2020-08-22T08:38:49.000+00:00
-guid: https://wildanfauzy.com/?p=7182
-image: "/wp-content/uploads/2020/07/google-chrome.jpg"
+guid: https://wildan.fauzy.eu.org/?p=7182
+image: "/wp-content/uploads/2020/07/google-chrome.webp"
 header-mask: "0.4"
 id: "7182"
 tags:
@@ -42,6 +42,6 @@ Syarat agar website masuk list hsts preload ada tiga pertama mempunyai sertifika
 
 Jika sudah memenuhi sarat silakan submit ke hstspreload dan tunggu beberapa hari cek kembali apakah sudah masuk listh atau belum.<figure class="wp-block-image size-large">
 
-<img loading="lazy" width="768" height="791" src="https://i2.wp.com/wildanfauzy.com/wp-content/uploads/2020/08/20200822_083056.jpg?resize=768%2C791&ssl=1" alt="" class="wp-image-7186" data-recalc-dims="1" /> </figure>
+<img loading="lazy" width="768" height="791" src="https://i2.wp.com/wildan.fauzy.eu.org/wp-content/uploads/2020/08/20200822_083056.webp?resize=768%2C791&ssl=1" alt="" class="wp-image-7186" data-recalc-dims="1" /> </figure>
 
 Sudah berhasil, maka website kalian lebih aman, ada kekurangan jika sertifikat ssl tidak valid maka akan error dan website kalian tidak bisa diakses pastikan sertifikat valid dan masa berlakunya masih panjang agar tidak error.

@@ -3,12 +3,12 @@ author: Redaksi
 tags:
 - Share
 date: 2020-07-15T08:25:52Z
-image: /wp-content/uploads/2020/07/pexels-photo-298842.jpeg
+image: /wp-content/uploads/2020/07/pexels-photo-298842.webp
 title: Terlalu Lama Di Rumah Menyebabkan
 url: /terlalu-lama-di-rumah-menyebabkan/
 ---
 
-**Wildanfauzy.com** &#8211; Sudah hampir empat bulan diam di rumah, memang sejatinya tempat kembali adalah rumah, tidak ada tempat yang nyaman selain itu, tetapi jika terlalu lama menyebabkan rasa bosan yang tidak tertolong, kegiatan hanya _hardolin_ _(dahar modol ulin)._
+**Wildan.fauzy.eu.org** &#8211; Sudah hampir empat bulan diam di rumah, memang sejatinya tempat kembali adalah rumah, tidak ada tempat yang nyaman selain itu, tetapi jika terlalu lama menyebabkan rasa bosan yang tidak tertolong, kegiatan hanya _hardolin_ _(dahar modol ulin)._
 
 Jika hanya beberapa hari mungkin menyenangkan, melewati berbulan-bulan rasanya yah seperti biasa, pada dasarnya bisa karena terbiasa, lebih sering bangun pagi hari dan tidur tidak terlalu malam, makan, terus main dan tidur.
 

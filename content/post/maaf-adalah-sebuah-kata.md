@@ -3,8 +3,8 @@ author: Redaksi
 tags:
 - Note
 date: 2020-10-09T21:28:38Z
-guid: https://wildanfauzy.com/maaf-adalah-sebuah-kata/
-image: /wp-content/uploads/2020/10/kata-maaf.jpg
+guid: https://wildan.fauzy.eu.org/maaf-adalah-sebuah-kata/
+image: /wp-content/uploads/2020/10/kata-maaf.webp
 header-mask: 0.4
 id: 8374
 title: Maaf Adalah Sebuah Kata

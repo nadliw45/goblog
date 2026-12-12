@@ -3,7 +3,7 @@ author: Redaksi
 tags:
 - Share
 date: 2013-09-24T19:03:00Z
-image: /wp-content/uploads/2013/09/fb769-c0319-screenshot_1.png
+image: /wp-content/uploads/2013/09/fb769-c0319-screenshot_1.webp
 title: Ada yang Baru di Blogger Loh
 url: /ada-yang-baru-di-blogger-loh/
 ---

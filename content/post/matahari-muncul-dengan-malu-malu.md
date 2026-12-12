@@ -1,7 +1,7 @@
 ---
 author: Redaksi
 date: 2020-01-04T08:12:53Z
-image: /img/5528d-blurred-background-close-up-clouds-1752806.jpg
+image: /img/5528d-blurred-background-close-up-clouds-1752806.webp
 tags:
 - cerpen
 title: Matahari muncul dengan malu-malu

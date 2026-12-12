@@ -2,7 +2,7 @@
 author: pemuda malkis
 catalog: true
 date: 2020-12-20T02:57:00.000+00:00
-image: "/img/pexels-leah-kelley-952594_r7cgtt.jpg"
+image: "/img/pexels-leah-kelley-952594_r7cgtt.webp"
 header-mask: "0.4"
 tags:
 - forestry.io
@@ -22,7 +22,7 @@ Cara kedua dengan bantuan pihak ketiga, ada banyak layanan sebenarnya namun hany
 
 ## CMS CloudCannon Untuk Jekyll
 
-![cloudcanon](https://i0.wp.com/wildanfauzy.com/img/cloudcannon.png "cms jekyll")
+![cloudcanon](https://i0.wp.com/wildan.fauzy.eu.org/img/cloudcannon.webp "cms jekyll")
 
 *The Cloud CMS for Jekyll,* layanan yang satu ini memang sangat berfokus pada jekyll, paket lengkap lah pokoknya, mulai dari hosting , layanan optimisasi asset, dan multi bahasa, serta front matter secara otomatis.
 

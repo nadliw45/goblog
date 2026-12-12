@@ -2,8 +2,8 @@
 author: pemuda malkis
 catalog: true
 date: 2020-11-18T19:27:57Z
-guid: https://wildanfauzy.com/?p=8635
-image: /wp-content/uploads/2020/11/serverless-cloudflare-workers.png
+guid: https://wildan.fauzy.eu.org/?p=8635
+image: /wp-content/uploads/2020/11/serverless-cloudflare-workers.webp
 header-mask: "0.4"
 id: 8635
 tags:
@@ -66,7 +66,7 @@ Percobaan kali ini dengan blog static yang pernah saya buat dengan Jekyll, pilih
     event.respondWith(handleRequest(event.request))
     })
 
-<img loading="lazy" width="768" height="432" src="https://i2.wp.com/wildanfauzy.com/wp-content/uploads/2020/11/workers-site.png?resize=768%2C432&ssl=1" alt="" class="wp-image-8642" srcset="https://i2.wp.com/wildanfauzy.com/wp-content/uploads/2020/11/workers-site.png?resize=1024%2C576&ssl=1 1024w, https://i2.wp.com/wildanfauzy.com/wp-content/uploads/2020/11/workers-site.png?resize=300%2C169&ssl=1 300w, https://i2.wp.com/wildanfauzy.com/wp-content/uploads/2020/11/workers-site.png?resize=150%2C84&ssl=1 150w, https://i2.wp.com/wildanfauzy.com/wp-content/uploads/2020/11/workers-site.png?resize=768%2C432&ssl=1 768w, https://i2.wp.com/wildanfauzy.com/wp-content/uploads/2020/11/workers-site.png?resize=373%2C210&ssl=1 373w, https://i2.wp.com/wildanfauzy.com/wp-content/uploads/2020/11/workers-site.png?w=1366&ssl=1 1366w" sizes="(max-width: 768px) 100vw, 768px" data-recalc-dims="1" /> </figure>
+<img loading="lazy" width="768" height="432" src="https://i2.wp.com/wildan.fauzy.eu.org/wp-content/uploads/2020/11/workers-site.webp?resize=768%2C432&ssl=1" alt="" class="wp-image-8642" srcset="https://i2.wp.com/wildan.fauzy.eu.org/wp-content/uploads/2020/11/workers-site.webp?resize=1024%2C576&ssl=1 1024w, https://i2.wp.com/wildan.fauzy.eu.org/wp-content/uploads/2020/11/workers-site.webp?resize=300%2C169&ssl=1 300w, https://i2.wp.com/wildan.fauzy.eu.org/wp-content/uploads/2020/11/workers-site.webp?resize=150%2C84&ssl=1 150w, https://i2.wp.com/wildan.fauzy.eu.org/wp-content/uploads/2020/11/workers-site.webp?resize=768%2C432&ssl=1 768w, https://i2.wp.com/wildan.fauzy.eu.org/wp-content/uploads/2020/11/workers-site.webp?resize=373%2C210&ssl=1 373w, https://i2.wp.com/wildan.fauzy.eu.org/wp-content/uploads/2020/11/workers-site.webp?w=1366&ssl=1 1366w" sizes="(max-width: 768px) 100vw, 768px" data-recalc-dims="1" /> </figure>
 
 Lalu test dengan klik send dan sampai mendapatkan repon 200 OK, halaman berhasil, lalu klik save and deploy, sudah workers berhasil dibuat.
 
@@ -78,10 +78,10 @@ Sebagai contoh disini saya membuat halaman workers di alamat https://idan.aep.wo
 
 Dan hasilnya cukup memuaskan ketika cek di pagesepeed, kebetulan blog jekyll tanpa optimisasi awalnya cukup lama jadi cepat.<figure class="wp-block-image size-large">
 
-<img loading="lazy" width="768" height="432" src="https://i0.wp.com/wildanfauzy.com/wp-content/uploads/2020/11/serverless.png?resize=768%2C432&ssl=1" alt="" class="wp-image-8637" srcset="https://i0.wp.com/wildanfauzy.com/wp-content/uploads/2020/11/serverless.png?resize=1024%2C576&ssl=1 1024w, https://i0.wp.com/wildanfauzy.com/wp-content/uploads/2020/11/serverless.png?resize=300%2C169&ssl=1 300w, https://i0.wp.com/wildanfauzy.com/wp-content/uploads/2020/11/serverless.png?resize=150%2C84&ssl=1 150w, https://i0.wp.com/wildanfauzy.com/wp-content/uploads/2020/11/serverless.png?resize=768%2C432&ssl=1 768w, https://i0.wp.com/wildanfauzy.com/wp-content/uploads/2020/11/serverless.png?resize=373%2C210&ssl=1 373w, https://i0.wp.com/wildanfauzy.com/wp-content/uploads/2020/11/serverless.png?w=1366&ssl=1 1366w" sizes="(max-width: 768px) 100vw, 768px" data-recalc-dims="1" /> </figure>
+<img loading="lazy" width="768" height="432" src="https://i0.wp.com/wildan.fauzy.eu.org/wp-content/uploads/2020/11/serverless.webp?resize=768%2C432&ssl=1" alt="" class="wp-image-8637" srcset="https://i0.wp.com/wildan.fauzy.eu.org/wp-content/uploads/2020/11/serverless.webp?resize=1024%2C576&ssl=1 1024w, https://i0.wp.com/wildan.fauzy.eu.org/wp-content/uploads/2020/11/serverless.webp?resize=300%2C169&ssl=1 300w, https://i0.wp.com/wildan.fauzy.eu.org/wp-content/uploads/2020/11/serverless.webp?resize=150%2C84&ssl=1 150w, https://i0.wp.com/wildan.fauzy.eu.org/wp-content/uploads/2020/11/serverless.webp?resize=768%2C432&ssl=1 768w, https://i0.wp.com/wildan.fauzy.eu.org/wp-content/uploads/2020/11/serverless.webp?resize=373%2C210&ssl=1 373w, https://i0.wp.com/wildan.fauzy.eu.org/wp-content/uploads/2020/11/serverless.webp?w=1366&ssl=1 1366w" sizes="(max-width: 768px) 100vw, 768px" data-recalc-dims="1" /> </figure>
 
 Berikut konsumsi cpu time pada workers<figure class="wp-block-image size-large">
 
-<img loading="lazy" width="768" height="432" src="https://i0.wp.com/wildanfauzy.com/wp-content/uploads/2020/11/workers.png?resize=768%2C432&ssl=1" alt="" class="wp-image-8638" srcset="https://i0.wp.com/wildanfauzy.com/wp-content/uploads/2020/11/workers.png?resize=1024%2C576&ssl=1 1024w, https://i0.wp.com/wildanfauzy.com/wp-content/uploads/2020/11/workers.png?resize=300%2C169&ssl=1 300w, https://i0.wp.com/wildanfauzy.com/wp-content/uploads/2020/11/workers.png?resize=150%2C84&ssl=1 150w, https://i0.wp.com/wildanfauzy.com/wp-content/uploads/2020/11/workers.png?resize=768%2C432&ssl=1 768w, https://i0.wp.com/wildanfauzy.com/wp-content/uploads/2020/11/workers.png?resize=373%2C210&ssl=1 373w, https://i0.wp.com/wildanfauzy.com/wp-content/uploads/2020/11/workers.png?w=1366&ssl=1 1366w" sizes="(max-width: 768px) 100vw, 768px" data-recalc-dims="1" /> </figure>
+<img loading="lazy" width="768" height="432" src="https://i0.wp.com/wildan.fauzy.eu.org/wp-content/uploads/2020/11/workers.png?resize=768%2C432&ssl=1" alt="" class="wp-image-8638" srcset="https://i0.wp.com/wildan.fauzy.eu.org/wp-content/uploads/2020/11/workers.png?resize=1024%2C576&ssl=1 1024w, https://i0.wp.com/wildan.fauzy.eu.org/wp-content/uploads/2020/11/workers.png?resize=300%2C169&ssl=1 300w, https://i0.wp.com/wildan.fauzy.eu.org/wp-content/uploads/2020/11/workers.png?resize=150%2C84&ssl=1 150w, https://i0.wp.com/wildan.fauzy.eu.org/wp-content/uploads/2020/11/workers.png?resize=768%2C432&ssl=1 768w, https://i0.wp.com/wildan.fauzy.eu.org/wp-content/uploads/2020/11/workers.png?resize=373%2C210&ssl=1 373w, https://i0.wp.com/wildan.fauzy.eu.org/wp-content/uploads/2020/11/workers.png?w=1366&ssl=1 1366w" sizes="(max-width: 768px) 100vw, 768px" data-recalc-dims="1" /> </figure>
 
 Selanjutnya mau coba bikin workers site denga wrangler, mungkin cukup sekian membahas tentang workers dan serverless, terima kasih.

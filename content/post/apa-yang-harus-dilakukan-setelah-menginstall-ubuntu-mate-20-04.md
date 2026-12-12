@@ -3,8 +3,8 @@ author: Linux Mania
 tags:
 - Linux
 date: 2020-07-02T18:30:37Z
-guid: https://wildanfauzy.com/?p=4756
-image: /wp-content/uploads/2020/07/ubuntu-mate.png
+guid: https://wildan.fauzy.eu.org/?p=4756
+image: /wp-content/uploads/2020/07/ubuntu-mate.webp
 title: Apa Yang Harus Dilakukan Setelah Menginstall Ubuntu Mate 20.04?
 url: /apa-yang-harus-dilakukan-setelah-menginstall-ubuntu-mate-20-04/
 ---
@@ -15,7 +15,7 @@ Menginstall ubuntu mate sebenarnya sudah terpasang aplikasi yang cukup untuk men
 
 ## Menginstall Google Chrome
 
-![](https://wilfauzy.com/wp-content/uploads/2020/07/google-chrome.jpg?resize=642%2C345&#038;ssl=1)
+![](https://wilfauzy.com/wp-content/uploads/2020/07/google-chrome.webp?resize=642%2C345&#038;ssl=1)
 
 Browser bawaan dari ubuntu mate adalah firefox, sebenarnya tidak ada masalah dengan firefox, jika kalian sudah terlanjur nyaman dengan sinkronisasi halaman web favorit atau bookmark pada browser chrome mobile di android kalian, menggunakan google chrome sangat berguna dan memudahkan sinkronisasi data di chrome mobie dan chrome yang terpasang di laptop.
 
@@ -44,7 +44,7 @@ sudo apt install ttf-mscorefonts-installer
 ```
 Sebelum microsoft font terpasang kalian harus menyetujui perpanjian Eula gitu lah pokoknya kli oke aja, tapi kalian mau baca juga engga apa-apa.
 
-![](https://wilfauzy.com/wp-content/uploads/2020/07/font-microft.png?resize=768%2C432&#038;ssl=1)
+![](https://wilfauzy.com/wp-content/uploads/2020/07/font-microft.webp?resize=768%2C432&#038;ssl=1)
 
 Klik Ok terus muncul licence terms, the &#8220;Truetype core fonts for the web EULA&#8221; klik yes untuk meanjutkan instalasi, terus tunggu sampe selesai, udah deh, akhirnya bisa mengunakan font time new roman dan kawan-kawan di libreoffice.
 

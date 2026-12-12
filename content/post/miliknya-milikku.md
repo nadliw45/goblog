@@ -3,7 +3,7 @@ author: needhugpls
 tags:
 - NSFW
 date: 2020-09-01T00:02:15Z
-image: /wp-content/uploads/2020/09/pexels-john-rocha-230986.jpg
+image: /wp-content/uploads/2020/09/pexels-john-rocha-230986.webp
 title: Miliknya, Milikku
 url: /miliknya-milikku/
 ---

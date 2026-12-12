@@ -3,7 +3,7 @@ author: Redaksi
 tags:
 - Share
 date: 2019-11-06T22:39:16Z
-image: /img/0f15c-human-hands-illustrations-3354675-scaled-1.jpg
+image: /img/0f15c-human-hands-illustrations-3354675-scaled-1.webp
 title: Nanananana Bananana Nana
 url: /banana/
 ---

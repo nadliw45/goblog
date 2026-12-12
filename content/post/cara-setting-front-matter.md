@@ -2,7 +2,7 @@
 author: pemuda malkis
 catalog: true
 date: 2020-12-04T02:08:00.000+00:00
-image: "/img/tentang.jpg"
+image: "/img/tentang.webp"
 header-mask: "0.4"
 tags:
 - hugo

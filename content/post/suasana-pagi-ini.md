@@ -3,7 +3,7 @@ author: Redaksi
 tags:
 - Note
 date: 2015-04-24T20:30:00Z
-image: /wp-content/uploads/2015/05/5cbbc-b136e-wp_20150521_012.jpg
+image: /wp-content/uploads/2015/05/5cbbc-b136e-wp_20150521_012.webp
 title: Suasana Pagi Ini
 url: /suasana-pagi-ini/
 ---

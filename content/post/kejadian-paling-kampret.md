@@ -3,7 +3,7 @@ author: Redaksi
 tags:
 - Note
 date: 2013-10-02T04:42:00Z
-image: /img/Mara-shooting.jpg
+image: /img/Mara-shooting.webp
 title: Kejadian Paling Kampret
 url: /kejadian-paling-kampret/
 ---

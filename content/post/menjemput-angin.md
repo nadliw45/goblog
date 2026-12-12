@@ -3,7 +3,7 @@ author: WilFauzy
 tags:
 - Cerita Pendek
 date: 2020-08-29T17:23:11Z
-image: /wp-content/uploads/2020/08/angin.jpg
+image: /wp-content/uploads/2020/08/angin.webp
 title: Menjemput Angin
 url: /menjemput-angin/
 ---

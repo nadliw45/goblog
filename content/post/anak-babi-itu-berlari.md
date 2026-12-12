@@ -4,7 +4,7 @@ tags:
 - Funny
 - Internet
 date: 2020-07-24T22:48:57Z
-guid: https://wildanfauzy.com/anak-babi-itu-berlari/
+guid: https://wildan.fauzy.eu.org/anak-babi-itu-berlari/
 image: /img/babi.jpeg
 title: Anak Babi Itu Berlari
 url: /anak-babi-itu-berlari/

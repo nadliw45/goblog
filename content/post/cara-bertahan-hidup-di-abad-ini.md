@@ -3,7 +3,7 @@ author: Redaksi
 tags:
 - Share
 date: 2019-04-29T09:04:00Z
-image: /img/20210327_151218.jpg
+image: /img/20210327_151218.webp
 title: Cara Bertahan Hidup di Abad Ini
 url: /cara-bertahan-hidup-di-abad-ini/
 ---

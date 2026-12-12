@@ -1,7 +1,7 @@
 ---
 author: brek gaming
 date: 2020-07-27T12:28:19Z
-image: /wp-content/uploads/2020/07/screen-6-1.jpg
+image: /wp-content/uploads/2020/07/screen-6-1.webp
 tags:
 - game
 - mobile legends
@@ -9,7 +9,7 @@ title: Mobile Legends Game Yang Bikin Emosi
 url: /mobile-legends-game-yang-bikin-emosi/
 ---
 
-**Wildanfauzy.com** &#8211; Salah satu game yang paling populer di asia tenggara adalah mobile legends, game strategi dimainkan berlima, tentunya sangat seru jika mabar, tapi sangat sial main dengan mode solo dan bertemu dengan pemain random.&nbsp;
+**Wildan.fauzy.eu.org** &#8211; Salah satu game yang paling populer di asia tenggara adalah mobile legends, game strategi dimainkan berlima, tentunya sangat seru jika mabar, tapi sangat sial main dengan mode solo dan bertemu dengan pemain random.&nbsp;
 
 Tujuan dari game ini adalah menghancurkan turret lawan sampai ke base, percuma banyak kill tadi turret musuh masih utuh sedangkan turret tim sudah gundul, dengan mudah kalah dalam permainan.&nbsp;
 
@@ -19,7 +19,7 @@ Mobile Legends adalah game yang bikin emosi dan darah tinggi naik ketika bermain
 
 ## Pemain AFK
 
-<img loading="lazy" width="640" height="360" alt="" src="https://i0.wp.com/wildanfauzy.com/wp-content/uploads/2020/07/Screenshot_20190903-222525_Mobile_Legends_Bang_Bang-1.jpg?resize=640%2C360&#038;ssl=1" class="aligncenter snax-figure-content attachment-large size-large" data-recalc-dims="1" /> 
+<img loading="lazy" width="640" height="360" alt="" src="https://i0.wp.com/wildan.fauzy.eu.org/wp-content/uploads/2020/07/Screenshot_20190903-222525_Mobile_Legends_Bang_Bang-1.webp?resize=640%2C360&#038;ssl=1" class="aligncenter snax-figure-content attachment-large size-large" data-recalc-dims="1" /> 
 
 Sering dijumpai ketika bermain solo rank, selain bikin beban pemain yang afk atau keluar dari game memang pantas dibully, selain merugikan pemain seperti ini harus dihindari.&nbsp;
 

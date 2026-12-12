@@ -3,7 +3,7 @@ author: WilFauzy
 tags:
 - Note
 date: 2020-08-01T22:57:57Z
-image: /wp-content/uploads/2020/08/tidur-di-lift.jpeg
+image: /wp-content/uploads/2020/08/tidur-di-lift.webp
 title: Tidur Di Lift
 url: /tidur-di-lift/
 ---

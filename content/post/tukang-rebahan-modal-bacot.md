@@ -3,8 +3,8 @@ author: Redaksi
 tags:
 - Note
 date: 2020-06-17T22:04:49Z
-guid: https://wildanfauzy.com/tukang-rebahan-modal-bacot/
-image: /wp-content/uploads/2020/06/modal-bacot.jpg
+guid: https://wildan.fauzy.eu.org/tukang-rebahan-modal-bacot/
+image: /wp-content/uploads/2020/06/modal-bacot.webp
 header-mask: 0.4
 id: 4076
 mashsb_jsonshares:

@@ -3,7 +3,7 @@ author: Redaksi
 tags:
 - Travel
 date: 2015-02-23T04:10:00Z
-image: /wp-content/uploads/2015/02/d282f-2b8e1-ptdc0013.jpg
+image: /wp-content/uploads/2015/02/d282f-2b8e1-ptdc0013.webp
 title: Bersepeda Ke lingkar Luar Nagreg
 url: /bersepeda-ke-lingkar-luar-nagreg/
 ---
@@ -20,14 +20,14 @@ Perjalanan dari cibiru ke lingkar luar nagreg cukup jauh juga sih kalo naik sepe
 
 Ceritanya gue udah sampai nagreg nih, gue poto dulu bray di jembatan kereta api yang menurut gue ini keren bro, karena kemarin gue ketinggalan kereta sebagai gantinya gue poto di jembatan kereta.
 
-![](//wp-content/uploads/2015/02/d282f-2b8e1-ptdc0013.jpg)
+![](//wp-content/uploads/2015/02/d282f-2b8e1-ptdc0013.webp)
 
 Gue keliatan kecil udah gitu item lagi , setelah gue udah beres poto dengan jembatan kereta api di nagreg gue lanjut gas sepeda ke lingkar luar nagreg yang jaraknya berdekatan dengan jembatan kereta tapi treknya lumayan nanjak bro jadi dengkul gue linu, akhirnya sampai di lingkar luar nagreg dan berpoto dengan background yang kece.
 
-![](//wp-content/uploads/2015/02/8ed26-26e85-ptdc0027.jpg)
+![](//wp-content/uploads/2015/02/8ed26-26e85-ptdc0027.webp)
 
 Gue suka sama tulisannya bro _my life my adventure_, salah satu slogan iklan rokok dalam negeri, dan guepun nongkrong dulu di warung deket situ sambil memesan kopi dan menghisap asap putih setelah ngaso berasa cukup gue lanjut buat memasuki terowongan.
 
-![](//wp-content/uploads/2015/02/6cfb7-c78d4-ptdc0030.jpg)
+![](//wp-content/uploads/2015/02/6cfb7-c78d4-ptdc0030.webp)
 
 Setalah gue masuk ke terowongan yang banyak celah diatasnya, ternyata banyak yang pacaran di dalamnya asem banget gue, sedangkan gue hanya sendirian gak sih kan sama sih putih alias sepeda gue, biar mata gue gak sepet liatin orang yang pacaran guepun gaspoll sepeda gue, setelah sampe jalan by pass yang banyak turunanya jadi cepet sampe untuk pulang ke habitat gue, sampe cileunyi jam setengan dua siang gue putusin buat makan dulu karena cacing di perut gue udah pada kesurupan sampai di asrama jam dua dan gue langsung rebahan ngelurusin badan dan guepun terbuai oleh angin di siang hari pada akhirnya gue tertidur, Wassalam.

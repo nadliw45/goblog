@@ -5,7 +5,7 @@ tags:
 date: 2014-01-17T21:43:00Z
 title: Kembali Ke Kandang
 url: /kembali-ke-kandang/
-image: /wp-content/uploads/2014/01/c1068-background-blank-craft-301703.jpg
+image: /wp-content/uploads/2014/01/c1068-background-blank-craft-301703.webp
 ---
 
 Udah pada tahukan sekarang hari apa? Yah bener banget sekarang hari minggu otomatis besok hari senin, berarti udah pada mulai aktif berangkat sekolah lagi dan liburan akan sirna ditelan oleh waktu.

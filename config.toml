@@ -1,42 +1,25 @@
+ignoreLogs = ["warning-goldmark-raw-html"]
 baseurl = "https://wildan.fauzy.eu.org"
 #copyright = " © Hak Cipta Sebagian."
-disqusshortname = ""
-languagecode = "id-ID"
-paginate = 8
+locale = "id-ID"
 summaryLength = 25
-title = "Wildan Fauzy"
-[[menu.main]]
-name = "Jurnal"
-url = "https://medium.com/jurnal"
-weight = 5
-[[menu.main]]
-name = "Notes"
-url = "https://notes.fauzy.eu.org"
-weight = 4
-[[menu.main]]
-name = "Status"
-url = "https://status.fauzy.eu.org"
-weight = 6
+title = "Wildan Fauzy Blog"
+[pagination]
+  pagerSize = 8
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
 [[menu.main]]
 name = "Perpus"
 url = "https://perpus.fauzy.eu.org"
 weight = 8
 [[menu.main]]
-name = "Porto"
-url = "https://porto.fauzy.eu.org"
-weight = 7
-[[menu.main]]
 name = "Cari"
-url = "https://search.fauzy.eu.org/"
+url = "/cari/"
 weight = 1
 [[menu.main]]
 name = "About Us"
 url = "https://wildan.fauzy.eu.org/tentang"
 weight = 8
-[[menu.main]]
-name = "About me"
-url = "https://about.fauzy.eu.org"
-weight = 10
 [params]
 RSSLink = "https://news.google.com/publications/CAAqBwgKMKm2lQswupqrAw"
 author = "wilfauzy"
@@ -49,7 +32,7 @@ disableHugoGeneratorInject = true
 githubName = "wilfauzy"
 hideHUGOSupport = true
 hjsStyle = "default"
-logo = "/gambar/logo.png"
+logo = "/gambar/logo.webp"
 pinterestName = "wilfauzy"
 twitterName = "wilfauzy"
 [params.social]
@@ -62,3 +45,41 @@ post = "/:slug/"
 changefreq = "monthly"
 filename = "sitemap.xml"
 priority = 0.5
+[params.giscus]
+repo = "nadliw45/goblog"
+repoId = "R_kgDONL30rQ"
+category = "Announcements"
+categoryId = "DIC_kwDONL30rc4DNCWg"
+
+# Hugo Pipes: static tetap diterbitkan apa adanya (URL lama aman),
+# sekaligus tersedia sebagai assets untuk minify/fingerprint + olah gambar.
+[module]
+  [[module.mounts]]
+    source = "content"
+    target = "content"
+  [[module.mounts]]
+    source = "data"
+    target = "data"
+  [[module.mounts]]
+    source = "layouts"
+    target = "layouts"
+  [[module.mounts]]
+    source = "archetypes"
+    target = "archetypes"
+  [[module.mounts]]
+    source = "static"
+    target = "static"
+  [[module.mounts]]
+    source = "static"
+    target = "assets"
+[imaging]
+  resampleFilter = "Lanczos"
+  [imaging.webp]
+    quality = 80
+[caches]
+  [caches.images]
+    dir = ":resourceDir/_gen"
+    maxAge = -1
+  [caches.assets]
+    dir = ":resourceDir/_gen"
+    maxAge = -1

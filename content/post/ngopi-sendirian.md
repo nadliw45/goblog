@@ -1,14 +1,7 @@
----
-_template: post
----
-
-
-
-
 +++
 author = "WilFauzy"
 date = 2022-01-04T09:00:00.000Z
-image = "/gambar/ngopi-sendirian.jpg"
+image = "/gambar/ngopi-sendirian.webp"
 tags = [ "note" ]
 title = "Ngopi Sendirian"
 +++
@@ -21,7 +14,7 @@ Membasuh muka, minum beberapa gelas air mineral, dan duduk dipojokan sambil ngah
 
 Seketika perut terasa lapar, akhirnya mengeluarkan motor dan memanaskan, untung suara dari knalpot motor lumayan bising jadi lumayan bisa menyaingi suara dari mesin las dari tetangga depan.
 
-![](/gambar/ngopi-sendirian-1-scaled.jpg)
+![](/gambar/ngopi-sendirian-1-scaled.webp)
 
 Setelah itu keluar rumah untuk mencari makan, melewati jembatan tol yang cukup ramai di siang menuju sore ini, ada warung kopi dadakan, niat ku sepertinya enak ngopi sendirian di samping jembatan tol.
 
@@ -33,4 +26,4 @@ Habis dua batang sambil menulis postingan ini rasanya kurang cocok ngopi sendiri
 
 Setelah habiskan kopi lebih baik pulang ke rumah dan lanjut ngopi bersama mangaep, memang ngopi sendirian itu tidak begitu mengasikan apalagi dikerumuni remaja yang sedang pacaran, kaburrr.
 
-![](/gambar/hola.jpg)
+![](/gambar/hola.webp)

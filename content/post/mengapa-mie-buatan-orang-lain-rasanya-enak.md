@@ -3,8 +3,8 @@ author: brek gaming
 tags:
 - Funny
 date: 2020-09-17T20:46:10Z
-guid: https://wildanfauzy.com/?p=8125
-image: /wp-content/uploads/2020/09/mengapa-mie-wakop-enak.jpg
+guid: https://wildan.fauzy.eu.org/?p=8125
+image: /wp-content/uploads/2020/09/mengapa-mie-wakop-enak.webp
 header-mask: 0.4
 id: 8125
 title: Mengapa Mie Buatan Orang Lain Rasanya Enak

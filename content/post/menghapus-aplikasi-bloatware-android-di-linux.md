@@ -1,8 +1,8 @@
 ---
 author: Linux Mania
 date: 2020-09-17T16:59:40.000+00:00
-guid: https://wildanfauzy.com/?p=8108
-image: "/wp-content/uploads/2020/09/cara-uninstall-aplikasi-bawaan-android.jpg"
+guid: https://wildan.fauzy.eu.org/?p=8108
+image: "/wp-content/uploads/2020/09/cara-uninstall-aplikasi-bawaan-android.webp"
 header-mask: "0.4"
 id: "8108"
 tags:
@@ -25,7 +25,7 @@ Selanjutnya mendownload adb (Android debug bride), silakan download [disini](htt
 
 ## Extract File Adb
 
-![](https://blog.wildanfauzy.com/wp-content/uploads/2020/09/unzip-adb.png)
+![](https://blog.wildan.fauzy.eu.org/wp-content/uploads/2020/09/unzip-adb.webp)
 
 Setelah mendownload file adb selanjutnya unzip di folder kesukaan kalian, sampai terdapat nama folder /platform-tools/ buka folder tersebut.
 
@@ -53,7 +53,7 @@ Maka akan masuk ke shell tampilan di terminal akan berubah dengan kode ponsel ka
 
 Masukan nama paket android dengan aplikasi bawaan atau blootware yang hendak diinstal kurang lebih seperti ini.<figure class="wp-block-image size-large">
 
-![](https://blog.wildanfauzy.com/wp-content/uploads/2020/09/Screenshot-pada-2020-09-17-16-37-12.png)
+![](https://blog.wildan.fauzy.eu.org/wp-content/uploads/2020/09/Screenshot-pada-2020-09-17-16-37-12.webp)
 
 Untuk mengathui kode paket aplikasi android bisa dengan aplikasi _app inspector_ bisa didownload di play store atau download secara langsung [disono](https://apkpure.com/id/app-inspector/bg.projectoria.appinspector/download?from=details "download") melalui toko aplikasi apkpure.
 

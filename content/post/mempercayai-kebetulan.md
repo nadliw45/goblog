@@ -3,8 +3,8 @@ author: WilFauzy
 tags:
 - Share
 date: 2020-08-19T07:53:30Z
-guid: https://wildanfauzy.com/?p=7088
-image: /wp-content/uploads/2020/08/kebetulan.jpg
+guid: https://wildan.fauzy.eu.org/?p=7088
+image: /wp-content/uploads/2020/08/kebetulan.webp
 header-mask: 0.4
 id: 7088
 snax_approval_data:

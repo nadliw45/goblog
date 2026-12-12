@@ -3,8 +3,8 @@ author: WilFauzy
 tags:
 - NSFW
 date: 2020-08-13T11:30:14Z
-guid: https://wildanfauzy.com/?p=6907
-image: /wp-content/uploads/2020/08/bulu-transparan.jpg
+guid: https://wildan.fauzy.eu.org/?p=6907
+image: /wp-content/uploads/2020/08/bulu-transparan.webp
 header-mask: 0.4
 id: 6907
 snax_approval_data:

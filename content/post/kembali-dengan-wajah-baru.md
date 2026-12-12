@@ -3,7 +3,7 @@ author: Redaksi
 tags:
 - Note
 date: 2013-11-08T12:18:00Z
-guid: https://wildanfauzy.com/index.php/2013/11/08/kembali-dengan-wajah-baru/
+guid: https://wildan.fauzy.eu.org/index.php/2013/11/08/kembali-dengan-wajah-baru/
 id: 80
 nb_of_words:
 - "294"

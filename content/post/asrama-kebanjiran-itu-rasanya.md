@@ -3,7 +3,7 @@ author: Redaksi
 tags:
 - Note
 date: 2015-04-18T16:29:00Z
-image: /wp-content/uploads/2015/04/95d84-66e10-ptdc0019.jpg
+image: /wp-content/uploads/2015/04/95d84-66e10-ptdc0019.webp
 title: Asrama Kebanjiran Itu Rasanya
 url: /asrama-kebanjiran-itu-rasanya/
 ---

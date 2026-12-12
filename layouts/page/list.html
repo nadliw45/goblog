@@ -1,51 +1,37 @@
 {{ partial "header.html" . }}
 
 {{ if .IsHome }}
-<section class="hero" id="top">
-  <div class="hero-inner">
-    <h1 class="hero-title">{{ .Site.Title }}</h1>
-    <p class="hero-desc">{{ .Site.Params.description }}</p>
-    <div class="hero-actions">
-      <a class="btn btn-primary" href="#artikel">Baca Artikel</a>
-      <a class="btn btn-ghost" href="https://perpus.fauzy.eu.org" rel="noopener">PerpusDigital</a>
-    </div>
-  </div>
-</section>
-
-<main class="container" id="artikel">
-  {{ $posts := where .Site.RegularPages "Section" "post" }}
-  {{ $paginator := .Paginate $posts 9 }}
+{{ $posts := where .Site.RegularPages "Section" "post" }}
+{{ $paginator := .Paginate $posts 9 }}
+<main class="wrap container" id="artikel">
   {{ if eq $paginator.PageNumber 1 }}
   {{ with index $paginator.Pages 0 }}
   <article class="featured">
-    <a class="featured-media" href="{{ .RelPermalink }}">
-      {{ if .Params.image }}
-      <img src="{{ .Params.image | relURL }}" alt="" />
-      {{ else }}
-      <span class="card-fallback"><span>{{ substr .Title 0 1 }}</span></span>
-      {{ end }}
+    <a class="featured-media" href="{{ .RelPermalink }}" aria-label="Baca artikel: {{ .Title }}">
+      {{ if .Params.image }}{{ partial "gambar-responsif.html" (dict "src" .Params.image "alt" "" "sizes" "(max-width: 760px) 100vw, 560px" "widths" (slice 480 800) "loading" "eager") }}{{ else }}<span class="card-fallback"><span>{{ substr .Title 0 1 }}</span></span>{{ end }}
     </a>
     <div class="featured-body">
-      <div class="card-meta">
-        <span class="featured-badge">Terbaru</span>
-        <time datetime="{{ .Date.Format "2006-01-02" }}">{{ partial "date-id.html" . }}</time>
-        {{ with .Params.tags }}{{ with index . 0 }}<span class="card-tag">{{ . }}</span>{{ end }}{{ end }}
-      </div>
+      <p class="card-meta"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ partial "date-id.html" . }}</time>{{ with .Params.tags }}{{ with index . 0 }}<span aria-hidden="true">·</span><a class="card-tag" href="{{ "/tags/" | relURL }}{{ . | urlize }}/">{{ . }}</a>{{ end }}{{ end }}</p>
       <h2 class="featured-title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
       {{ $sum := .Summary | plainify }}
       {{ if hasPrefix $sum .Title }}{{ $sum = trim (substr $sum (len .Title)) " ,.:;—-" }}{{ end }}
       <p class="card-excerpt">{{ $sum | truncate 220 }}</p>
-      <a class="card-more" href="{{ .RelPermalink }}">Baca selengkapnya &rarr;</a>
+      <p class="byline"><img src="{{ "gambar/avatar-redaksi.webp" | relURL }}" alt="" width="36" height="36"><span class="byline-text"><b>Redaksi</b><span class="byline-podcast">dengarkan juga di podcast Redaksi Membaca</span></span></p>
     </div>
   </article>
   {{ end }}
-  <div class="grid">
-    {{ range $i, $p := $paginator.Pages }}
-    {{ if gt $i 0 }}{{ partial "card.html" $p }}{{ end }}
-    {{ end }}
+  <div class="section-head"><h2>Terbaru dari redaksi</h2><a href="/post/">Semua artikel</a></div>
+  <div class="rows grid">
+    {{ range $i, $p := $paginator.Pages }}{{ if gt $i 0 }}{{ partial "card.html" $p }}{{ end }}{{ end }}
   </div>
+  <section class="podcast-band">
+    <h2>Redaksi Membaca</h2>
+    <p>Setiap artikel baru punya episodenya sendiri. Dengar review buku sambil jalan, masak, atau rebahan, di Spotify, YouTube, dan RSS.</p>
+    <a class="listen" href="https://podcast.fauzy.eu.org" rel="noopener">▶ Dengarkan podcast</a>
+  </section>
   {{ else }}
-  <div class="grid">
+  <div class="section-head"><h2>Artikel</h2></div>
+  <div class="rows grid">
     {{ range $paginator.Pages }}{{ partial "card.html" . }}{{ end }}
   </div>
   {{ end }}
@@ -66,7 +52,7 @@
   {{ if eq .Kind "taxonomy" }}
   {{ else }}
   {{ $paginator := .Paginate .Pages 9 }}
-  <div class="grid">
+  <div class="rows grid">
     {{ range $paginator.Pages }}{{ partial "card.html" . }}{{ end }}
   </div>
   {{ partial "pagination.html" . }}

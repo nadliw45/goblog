@@ -6,7 +6,7 @@ tags:
 - Review Buku
 - Jostein Gaarder
 date: 2026-12-09T09:22:00+07:00
-image: /gambar/dunia-sophie-novel-filsafat-untuk-pemula.png
+image: /gambar/dunia-sophie-novel-filsafat-untuk-pemula.webp
 title: Dunia Sophie, Pintu Masuk Paling Ramah ke Dunia Filsafat
 draft: false
 url: /dunia-sophie-novel-filsafat-untuk-pemula

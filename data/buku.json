@@ -1,0 +1,142 @@
+{
+ "1984-george-orwell": [
+  {
+   "judul": "1984 - George Orwell",
+   "rak": "George Orwell",
+   "path": "George-Orwell/1984-George-Orwell.pdf",
+   "cover": "e9968e0700f0.jpg",
+   "halaman": 600,
+   "ukuran": 6231343
+  }
+ ],
+ "5-buku-filsafat-untuk-pemula": [
+  {
+   "judul": "Dunia Sophie, Jostein Gaarder",
+   "rak": "Filsafat",
+   "path": "Filsafat/Dunia-Sophie,-Jostein-Gaarder.pdf",
+   "cover": "70658141d869.jpg",
+   "halaman": 566,
+   "ukuran": 21596070
+  },
+  {
+   "judul": "Albert Camus - Orang Asing",
+   "rak": "Albert Camus",
+   "path": "Albert-Camus/Albert-Camus-Orang-Asing.pdf",
+   "cover": "56c2b276585f.jpg",
+   "halaman": 134,
+   "ukuran": 2549775
+  },
+  {
+   "judul": "Discourse on the Method of Rightly Conducting the Reason and Seeking Truth in the Sciences by Rene Descartes 1637 - Version 1",
+   "rak": "Thinking",
+   "path": "Thinking/Discourse-on-the-Method-of-Rightly-Conducting-the-Reason-and-Seeking-Truth-in-the-Sciences-by-Rene-Descartes-1637-Version-1.pdf",
+   "cover": "862e11871fa8.jpg",
+   "halaman": 59,
+   "ukuran": 1220967
+  },
+  {
+   "judul": "Sejarah Tuhan, Karen Amstrong",
+   "rak": "Filsafat",
+   "path": "Filsafat/Sejarah-Tuhan,-Karen-Amstrong.pdf",
+   "cover": "89ee8ec5c938.jpg",
+   "halaman": 280,
+   "ukuran": 3520686
+  },
+  {
+   "judul": "Richard Dawkins The God Delusion",
+   "rak": "Filsafat",
+   "path": "Filsafat/Richard-Dawkins-The-God-Delusion.pdf",
+   "cover": "2e7fa7d3b04d.jpg",
+   "halaman": 530,
+   "ukuran": 9025666
+  },
+  {
+   "judul": "Sampar - Albert Camus",
+   "rak": "Albert Camus",
+   "path": "Albert-Camus/Sampar-Albert-Camus.pdf",
+   "cover": "dde89d2c2602.jpg",
+   "halaman": 385,
+   "ukuran": 1757494
+  }
+ ],
+ "arus-balik-pramoedya-ananta-toer": [
+  {
+   "judul": "Arus Balik - Pramoedya Ananta Toer",
+   "rak": "Pramoedya Ananta Toer",
+   "path": "Pramoedya Ananta Toer/Arus-Balik-Pramoedya-Ananta-Toer.pdf",
+   "cover": "425978a20874.jpg",
+   "halaman": 934,
+   "ukuran": 5044570
+  }
+ ],
+ "dunia-sophie-novel-filsafat-untuk-pemula": [
+  {
+   "judul": "Dunia Sophie, Jostein Gaarder",
+   "rak": "Filsafat",
+   "path": "Filsafat/Dunia-Sophie,-Jostein-Gaarder.pdf",
+   "cover": "70658141d869.jpg",
+   "halaman": 566,
+   "ukuran": 21596070
+  }
+ ],
+ "laut-bercerita-leila-s-chudori": [
+  {
+   "judul": "Laut Bercerita - Leila S. Chudori",
+   "rak": "Leila S. Chudori",
+   "path": "Leila-S.-Chudori/Laut-Bercerita-Leila-S.-Chudori.pdf",
+   "cover": "87d91f6f7493.jpg",
+   "halaman": 391,
+   "ukuran": 2722553
+  }
+ ],
+ "philosophy-of-social-science-mark-risjord": [
+  {
+   "judul": "Philosophy of Social Science A Contemporary Introduction - Mark Risjord",
+   "rak": "Sosial",
+   "path": "Sosial/Mark-Risjord-Philosophy-of-Social-Science_-A-Contemporary-Introduction-Routledge-2014.pdf",
+   "cover": "9dc91cf54368.jpg",
+   "halaman": 303,
+   "ukuran": 1577424
+  }
+ ],
+ "reorganising-power-in-indonesia-richard-robison-vedi-r-hadiz": [
+  {
+   "judul": "Hadiz 2004 Reorganising Power in Indonesia The Politics of Oligarchy in an Age of Markets - Richard Robison Vedi R.",
+   "rak": "Politik",
+   "path": "Politik/Richard-Robison-_-Vedi-R.-Hadiz-2004-Reorganising-Power-in-Indonesia-The-Politics-of-Oligarchy-in-an-Age-of-Markets.pdf",
+   "cover": "c9b8d46a49a8.jpg",
+   "halaman": 325,
+   "ukuran": 1302295
+  }
+ ],
+ "sapiens-yuval-noah-harari": [
+  {
+   "judul": "Sapiens A Brief History Of Humankind - Yuval Noah Harari",
+   "rak": "Sejarah",
+   "path": "Sejarah/Sapiens-A-Brief-History-Of-Humankind-Yuval-Noah-Harari.pdf",
+   "cover": "f053e540ab2f.jpg",
+   "halaman": 439,
+   "ukuran": 7048151
+  }
+ ],
+ "the-bottom-billion-paul-collier": [
+  {
+   "judul": "The Bottom Billion Why the Poorest Countries are Failing and What Can Be Done About It - Paul Collier",
+   "rak": "Development",
+   "path": "Development/Paul-Collier-The-Bottom-Billion_-Why-the-Poorest-Countries-are-Failing-and-What-Can-Be-Done-About-It-2007.pdf",
+   "cover": "db645ab64c7a.jpg",
+   "halaman": 222,
+   "ukuran": 1086139
+  }
+ ],
+ "the-end-of-history-and-the-last-man-francis-fukuyama": [
+  {
+   "judul": "The End of History and the Last Man - Francis Fukuyama",
+   "rak": "Politik",
+   "path": "Politik/Francis-Fukuyama-1992-The-End-of-History-and-the-Last-Man.pdf",
+   "cover": "86b5bbcac21f.jpg",
+   "halaman": 446,
+   "ukuran": 3228678
+  }
+ ]
+}

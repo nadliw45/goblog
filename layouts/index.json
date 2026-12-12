@@ -1,0 +1,3 @@
+[{{ range $i, $p := where .Site.RegularPages "Section" "post" }}{{ if $i }},{{ end }}
+{"title":{{ $p.Title | jsonify }},"url":{{ $p.RelPermalink | jsonify }},"date":{{ $p.Date.Format "2006-01-02" | jsonify }},"tags":{{ $p.Params.tags | jsonify }},"image":{{ $p.Params.image | jsonify }},"text":{{ ($p.Plain | truncate 4000) | jsonify }}}
+{{ end }}]

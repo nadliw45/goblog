@@ -1,7 +1,7 @@
 +++
 author = "WilFauzy"
 date = 2021-03-23T03:48:00Z
-image = "/img/20210227_005757.jpg"
+image = "/img/20210227_005757.webp"
 tags = ["bacotan"]
 title = "Akibat Sering Mager"
 
@@ -10,13 +10,13 @@ Sejak pagi udara memang sudah sejuk, berganti menjadi panas bukan main ketika me
 
 Lantas dari pagi sampai sore hanya mager dan rebahan, sampai badan ini berontak, terutama cacing dalam perut karena sudah merasa kelaparan, wajar saja dari pagi belum makan. 
 
-![](/img/IMG_20200507_170507.jpg)
+![](/img/IMG_20200507_170507.webp)
 
 Hari semakin gelap, tapi belum terlalu sore, nyatanya sudah mendung, keburu hujan besar, memutuskan untuk keluar rumah membeli nasi uduk dan beberapa perbekalan untuk melanjutkan hidup di planet bumi ini. 
 
 Memanaskan motor, gas berangkat, tukang nasi uduk sudaj buka, niatnya mau beli nasgor tapi tau diri lah, biasanya tukang nasgor bukannya habis magrib. 
 
-![](/img/IMG_20200629_212002.jpg)
+![](/img/IMG_20200629_212002.webp)
 
 Setelah berhasil memesan satu bungkus nasi uduk beserta lauk pauknya, niatnya mau beli air minum, kopi dan udud agar kalo hujan nanti bisa rebahan dengan nyaman. 
 
@@ -30,10 +30,10 @@ Coba saja tadi tidak menuruti perintah cacing, jalab beberapa langka ke warung d
 
 > dasar cacing
 
-![](/img/IMG_20200513_101545.jpg)
+![](/img/IMG_20200513_101545.webp)
 
 Yah sudah akhirnya nunggu sampe tiga jam, hingga hujan benar-benar reda, sepertinya cacing di dalam perut sedang menertawakan diri saya ini yang bodoh. 
 
-![](/img/IMG_20200513_172340.jpg)
+![](/img/IMG_20200513_172340.webp)
 
 Sekian lah, akibat keasikan rebahan sama mager enggak baik buat hidup di planet bumi, entar aja kalo udah pindah ke mars.

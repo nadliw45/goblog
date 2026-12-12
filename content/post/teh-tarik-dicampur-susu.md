@@ -3,8 +3,8 @@ author: WilFauzy
 tags:
 - WOW
 date: 2020-10-12T09:41:18Z
-guid: https://wildanfauzy.com/?p=8382
-image: /wp-content/uploads/2020/10/teh-tarik-susu.jpg
+guid: https://wildan.fauzy.eu.org/?p=8382
+image: /wp-content/uploads/2020/10/teh-tarik-susu.webp
 id: 8382
 title: Teh Tarik Dicampur Susu
 url: /teh-tarik-dicampur-susu/

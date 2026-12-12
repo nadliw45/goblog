@@ -3,12 +3,12 @@ author: Redaksi
 tags:
 - Note
 date: 2020-07-04T10:41:03Z
-image: /wp-content/uploads/2020/07/pexels-photo-395196.jpeg
+image: /wp-content/uploads/2020/07/pexels-photo-395196.webp
 title: Mampus Kau! Tertipu Oleh Mendung
 url: /mampus-kau-tertipu-oleh-mendung/
 ---
 
-**Wildanfauzy.com** &#8211; Sepertinya sudah memasuki musim kemarau, hampir lebih tiga minggu hujan tidak turun lagi, cuaca panas sudah menjadi sahabat saat di rumah, pasir berhampuran, dan debu melayang layang di pinggir jalan.
+**Wildan.fauzy.eu.org** &#8211; Sepertinya sudah memasuki musim kemarau, hampir lebih tiga minggu hujan tidak turun lagi, cuaca panas sudah menjadi sahabat saat di rumah, pasir berhampuran, dan debu melayang layang di pinggir jalan.
 
 Tetapi tidak untuk kemarin dan hari ini, matahari tidak muncul di permukaan, terasa sedikit sejuk, mendung seharian, tetapi tidak turun hujan, memang benar kata pepatah mendung bukan berarti hujan,
 

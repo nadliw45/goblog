@@ -3,7 +3,7 @@ author: Redaksi
 tags:
 - Note
 date: 2014-03-05T20:57:00Z
-image: /wp-content/uploads/2014/03/4e37a-education-exam-hand-249360.jpg
+image: /wp-content/uploads/2014/03/4e37a-education-exam-hand-249360.webp
 title: Habis TO terbitlah UAMBN
 url: /habis-to-terbitlah-uambn/
 ---

@@ -3,7 +3,7 @@ author: Redaksi
 tags:
 - Share
 date: 2015-04-08T14:36:00Z
-guid: https://wildanfauzy.com/index.php/2015/04/08/bingung-mau-nulis-apa/
+guid: https://wildan.fauzy.eu.org/index.php/2015/04/08/bingung-mau-nulis-apa/
 id: 43
 nb_of_words:
 - "386"

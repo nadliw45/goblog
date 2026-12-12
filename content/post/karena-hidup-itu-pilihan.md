@@ -3,7 +3,7 @@ author: Redaksi
 tags:
 - Note
 date: 2015-05-21T18:17:00Z
-image: /wp-content/uploads/2015/05/73713-6e195-salar_uyuni_200701-800x600-1.jpg
+image: /wp-content/uploads/2015/05/73713-6e195-salar_uyuni_200701-800x600-1.webp
 title: Karena Hidup Itu Pilihan?
 url: /karena-hidup-itu-pilihan/
 ---

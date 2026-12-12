@@ -1,8 +1,8 @@
 ---
 author: Linux Mania
 date: 2020-10-03T18:03:40Z
-guid: https://wildanfauzy.com/?p=8357
-image: /wp-content/uploads/2020/10/lubuntu.jpg
+guid: https://wildan.fauzy.eu.org/?p=8357
+image: /wp-content/uploads/2020/10/lubuntu.webp
 header-mask: 0.4
 id: 8357
 tags:
@@ -28,7 +28,7 @@ Kesan awal menggunakan lubuntu adalah cepat dan minimalis, yah tidak seperti dis
 
 ## Aplikasi Lubuntu
 
-![](https://wildanfauzy.com/wp-content/uploads/2020/10/aplikasi-lubuntu.jpg)
+![](https://wildan.fauzy.eu.org/wp-content/uploads/2020/10/aplikasi-lubuntu.webp)
 
 Toko aplikasi di lubuntu bernama Discover, satu hal yang menjadi pembeda dengan turunan disto ubuntu lainnya, banyak aplikasi yang berbasis KDE dan Qt bukan gnome ini yang menjadi pembeda dengan saudaranya.
 
@@ -60,7 +60,7 @@ Toko aplikasi di lubuntu bernama Discover, satu hal yang menjadi pembeda dengan 
 
 ## Tampilan Sederhana Nan Mempesona
 
-![](https://wildanfauzy.com/wp-content/uploads/2020/10/tampilan-lubuntu.jpg)
+![](https://wildan.fauzy.eu.org/wp-content/uploads/2020/10/tampilan-lubuntu.webp)
 
 Pada awalnya lubuntu dirancang untuk laptop jadul tapi semenjak negara api menyerang lubuntu 20.04 hanya tersedia versi 64 bit, walaupun demikian tampilan lubuntu sederhana dan menawan tema bawaan arc dan ikon papirus, bikin saya males untuk ngoprek masalah penampilan.
 

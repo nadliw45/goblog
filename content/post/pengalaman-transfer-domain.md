@@ -1,8 +1,8 @@
 ---
 author: pemuda malkis
 date: 2020-09-15T17:22:12Z
-guid: https://wildanfauzy.com/?p=8066
-image: /wp-content/uploads/2020/09/cara-tranfer-domain.jpg
+guid: https://wildan.fauzy.eu.org/?p=8066
+image: /wp-content/uploads/2020/09/cara-tranfer-domain.webp
 header-mask: 0.4
 id: 8066
 tags:
@@ -29,13 +29,13 @@ Membuat blog dengan blogger, masih ada sampai sekerang blognya hehehe, tidak tau
 
 ## Sejarah Domain 
 
-Beranjak sma mulai mengenal apa itu hosting dan domain, sebenarnya domain wildanfauzy.com sudah didaftarkan sejak 2012 ketika itu membeli domain lewat orang ketiga di fjb kaskus seharga 25rb rupiah.
+Beranjak sma mulai mengenal apa itu hosting dan domain, sebenarnya domain wildan.fauzy.eu.org sudah didaftarkan sejak 2012 ketika itu membeli domain lewat orang ketiga di fjb kaskus seharga 25rb rupiah.
 
 Pembayaran dengan pulsa kartu tri wkkwwk, masih ingat wkwkwk, tahun kedua tidak diperpanjang karena bukan beli langsung, masalah perpanjangan domain terkendala.
 
 Setelah masuk perkuliahan dan mempunyai kartu atm sendiri, akhirnya mencoba kembali mengakses domain yang dulu pernah didaftarkan, ternyata masih avaliable.
 
-Mencari register yang ramah kantong, akhirnya domain kesayangan bisa didaftarkan pada tahun 2019 domain wildanfauzy.com aktif kembali tidak ada yang mengambil.
+Mencari register yang ramah kantong, akhirnya domain kesayangan bisa didaftarkan pada tahun 2019 domain wildan.fauzy.eu.org aktif kembali tidak ada yang mengambil.
 
 Ketika hendak memperpanjang pada tahun kedua harga jadi naik dua kali lipat, kesel juga sih bisa cepet banget naiknya.
 
@@ -57,4 +57,4 @@ Selanjutnya mulai transfer ke register baru dengan memasukan kode eep yang sudah
 
 Hari ke-lima mendapatkan email notifikasi bahwa proses tranfer domain sukses, alhamdulillah tidak ada kemdala selama proses perpindahan domain, tidak ada yang berubah pada pengaturan nameserver masih dengan nameserver cloudflare.
 
-Penasaran soalnya melihat pengalaman orang yang sudah melakukan pindah domain mengalami errors, akhirnya mengecek monitor website di <https://status.wildanfauzy.com> uptime masih lancar tidak ada yang down.
+Penasaran soalnya melihat pengalaman orang yang sudah melakukan pindah domain mengalami errors, akhirnya mengecek monitor website di <https://status.wildan.fauzy.eu.org> uptime masih lancar tidak ada yang down.

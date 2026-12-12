@@ -1,7 +1,7 @@
 +++
 author = "pemuda malkis"
 date = 2021-03-14T21:00:00Z
-image = "/img/gatsby-prismjs-cover-1-2.png"
+image = "/img/gatsby-prismjs-cover-1-2.webp"
 tags = ["gatsby"]
 title = "Ngeblog dengan Ghost dan Gatsby"
 aliases = [
@@ -21,7 +21,7 @@ Mencari lagi akhirnya ada yang lumayan sinkron yaitu jamify, yah walaupun apa fi
 
 Untuk masalah cdn awalnya pake netlify tapi kok kureng gitu, terus nyoba cloudflare pages buset lama banget, pilihan yang paling tepat yah gatsbyjs cloud, build time-nya bisa cepet.
 
-![](/img/ghost_-blogging_platform-_screenshot_-2013.png)
+![](/img/ghost_-blogging_platform-_screenshot_-2013.webp)
 
 Tampilan ghost memang sederhana dan menyenangkan seperti medium namun hal ini juga yang membuat menyebalkan. 
 
@@ -37,15 +37,15 @@ Ketiga enggak ada sistem default komentar, padahal enggak bisa dibilang statis b
 
 Dari semua kekurangan diatas, pengalaman menggunakan ghost cms menyenangkan, bener-bener bikin fokus nulis dah, tapi bagi saya yang pemalas tetap saja 😂
 
-![](/img/screenshot_2021-03-15-18-48-04-499_com-android-chrome.jpg)
+![](/img/screenshot_2021-03-15-18-48-04-499_com-android-chrome.webp)
 
 Tampilan mode menulis di ghost, simple smooth dan keren, rasanya Gutenberg milik WordPress keliatan sangat ribet wkwk
 
-![](/img/screenshot_2021-03-15-18-47-57-955_com-android-chrome.jpg)
+![](/img/screenshot_2021-03-15-18-47-57-955_com-android-chrome.webp)
 
 Tampilan semua postingan bisa diatur berdasarkan penulis dan tags, tapi tetep enggak ada fitur pencarian itu yang bikin gemes. 
 
-![](/img/screenshot_2021-03-15-18-48-14-951_com-android-chrome.jpg)
+![](/img/screenshot_2021-03-15-18-48-14-951_com-android-chrome.webp)
 
 Menu Pengaturan yang minimalis namun menyangkut hal-hal yang mendasar seperti mengganti tema, menambah kode header dan footer, serta integrasi yang lumayan bisa diatur lewat pengaturan. 
 

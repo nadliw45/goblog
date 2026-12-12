@@ -3,7 +3,7 @@ author: Redaksi
 tags:
 - Share
 date: 2025-04-29T08:50:16Z
-image: /gambar/near.png
+image: /gambar/near.webp
 title: Mengenal Near lebih dekat
 url: /near
 draft: true

@@ -1,16 +1,15 @@
 <!DOCTYPE html>
-<html lang="{{ .Site.LanguageCode }}" data-theme="light">
+<html lang="{{ .Site.Language.Locale }}" data-theme="light">
 <head>
 <meta charset="utf-8" />
 <meta http-equiv="X-UA-Compatible" content="IE=edge" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<meta name="theme-color" content="#0e7a6d" />
+<meta name="theme-color" content="#7c4a21" />
 <title>{{ if ne .RelPermalink "/" }}{{ .Title }} - {{ end }}{{ .Site.Title }}</title>
 <meta name="description" content="{{ if .IsPage }}{{ .Description | default (substr (.Summary | plainify) 0 160) }}{{ else }}{{ .Site.Params.description }}{{ end }}" />
 <link rel="canonical" href="{{ .Permalink }}" />
-<link rel="shortcut icon" href="{{ "gambar/logo-wf.png" | relURL }}" />
-<link rel="apple-touch-icon" href="{{ "gambar/logo-wf.png" | relURL }}" />
-<link rel="stylesheet" type="text/css" href="{{ "css/style.css" | relURL }}" />
+<link rel="shortcut icon" href="{{ "gambar/logo.svg" | relURL }}" />
+{{ with resources.Get "css/style.css" }}{{ $css := . | minify | fingerprint }}<link rel="stylesheet" type="text/css" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}" crossorigin="anonymous" />{{ else }}<link rel="stylesheet" type="text/css" href="{{ "css/style.css" | relURL }}" />{{ end }}
 <meta name="yandex-verification" content="ac8af3747e569b06" />
 <meta name="yandex-verification" content="23300a2a18a79066" />
 <meta name="p:domain_verify" content="845923c5fea72f40ab7ec6b74215607b" />
@@ -20,7 +19,7 @@
 <link rel="me" href="https://twitter.com/wilfauzy" />
 <link rel="me" href="https://github.com/wilfauzy" />
 <link rel="me" href="mailto:me@wildan.fauzy.eu.org" />
-<meta property="og:site_name" content="{{ .Site.Title }}" />
+<meta property="og:site_name" content="Wildan Fauzy Blog" />
 <meta property="og:title" content="{{ if ne .RelPermalink "/" }}{{ .Title }} - {{ end }}{{ .Site.Title }}" />
 <meta property="og:url" content="{{ .Permalink }}" />
 {{ if .IsPage }}
@@ -50,12 +49,12 @@
 {{ end }}
 {{ if .IsHome }}
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "WebSite", "name": "{{ .Site.Title }}", "url": "{{ .Site.BaseURL }}"}
+{"@context": "https://schema.org", "@type": "WebSite", "name": "Wildan Fauzy Blog", "url": "{{ .Site.BaseURL }}"}
 </script>
 {{ end }}
 {{ if and .IsPage (eq .Section "post") }}
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "BlogPosting", "headline": {{ .Title | jsonify }}, "datePublished": "{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}", "author": {"@type": "Person", "name": "Wildan Fauzy", "url": "https://about.fauzy.eu.org"}, "publisher": {"@type": "Person", "name": "Wildan Fauzy"}{{ if .Params.image }}, "image": "https://wildan.fauzy.eu.org{{ .Params.image | relURL }}"{{ end }}, "mainEntityOfPage": "{{ .Permalink }}"}
+{"@context": "https://schema.org", "@type": "BlogPosting", "headline": {{ .Title | jsonify | safeJS }}, "datePublished": "{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}", "author": {"@type": "Organization", "name": "Redaksi", "url": "https://about.fauzy.eu.org"}, "publisher": {"@type": "Person", "name": "Wildan Fauzy"}{{ if .Params.image }}, "image": "https://wildan.fauzy.eu.org{{ .Params.image | relURL }}"{{ end }}, "mainEntityOfPage": "{{ .Permalink }}"}
 </script>
 {{ end }}
 <script>
@@ -63,27 +62,44 @@
 </script>
 </head>
 <body>
-<header class="topbar">
-  <div class="topbar-inner">
-    <a class="wordmark" href="{{ .Site.BaseURL }}" aria-label="Wildan Fauzy, kembali ke beranda"><img class="brand-logo" src="{{ "gambar/logo-wf.png" | relURL }}" alt="Logo Wildan Fauzy" width="40" height="40" /></a>
-    <nav class="topnav" aria-label="Utama">
-      {{ range first 4 .Site.Menus.main }}
-      <a href="{{ .URL }}"{{ if hasPrefix .URL "http" }} rel="noopener"{{ end }}>{{ .Name }}</a>
-      {{ end }}
+<header class="navbar" id="top">
+  <div class="nav-inner">
+    <a class="brand" href="{{ .Site.BaseURL }}" aria-label="Wildan Fauzy Blog, beranda">wildan<span class="accent">fauzy</span></a>
+    <nav class="nav-links" aria-label="Utama">
+      <a href="/privacy-policy/">Privasi</a>
+      <a href="/kontak/">Kontak</a>
+      <a href="/tentang/">About Us</a>
+      <a href="https://perpus.fauzy.eu.org" rel="noopener">Perpus</a>
+      <a href="/tersimpan/">Tersimpan</a>
+      <a href="#" class="acak-link">Artikel Acak</a>
     </nav>
-    <div class="topbar-actions">
+    <div class="nav-actions">
+      <form class="nav-search" role="search" action="/cari/" method="get">
+        <input type="search" name="q" placeholder="Cari artikel…" aria-label="Cari artikel" autocomplete="off">
+        <button type="submit" aria-label="Cari"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg></button>
+      </form>
       <button class="icon-btn" id="theme-toggle" type="button" aria-label="Ganti mode gelap atau terang" title="Mode gelap / terang">
         <svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
         <svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>
       </button>
-      <button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="mobile-nav">
-        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
-      </button>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="mobile-nav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     </div>
   </div>
-  <nav class="mobile-nav" id="mobile-nav" aria-label="Menu seluler" hidden>
-    {{ range .Site.Menus.main }}
-    <a href="{{ .URL }}"{{ if hasPrefix .URL "http" }} rel="noopener"{{ end }}>{{ .Name }}</a>
-    {{ end }}
-  </nav>
+  <div class="drawer-overlay" id="drawer-overlay" hidden></div>
+  <div class="nav-panel drawer" id="mobile-nav" aria-hidden="true">
+    <form class="nav-search" role="search" action="/cari/" method="get">
+      <input type="search" name="q" placeholder="Cari artikel…" aria-label="Cari artikel" autocomplete="off">
+      <button type="submit" aria-label="Cari"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg></button>
+    </form>
+    <nav aria-label="Menu seluler">
+      <a href="/cari/">Cari</a>
+      <a href="/privacy-policy/">Privasi</a>
+      <a href="/kontak/">Kontak</a>
+      <a href="/tentang/">About Us</a>
+      <a href="https://perpus.fauzy.eu.org" rel="noopener">Perpus</a>
+      <a href="/tersimpan/">Tersimpan</a>
+      <a href="#" class="acak-link">Artikel Acak</a>
+    </nav>
+    <button class="drawer-close-hidden" id="drawer-close" type="button" aria-label="Tutup menu" hidden></button>
+  </div>
 </header>

@@ -3,7 +3,7 @@ author: Redaksi
 tags:
 - Note
 date: 2014-07-31T13:58:00Z
-image: /wp-content/uploads/2014/07/66bf6-disallowed-forbidden-no-smoking-11840.jpg
+image: /wp-content/uploads/2014/07/66bf6-disallowed-forbidden-no-smoking-11840.webp
 title: Genap Satu Bulan Berhenti Merokok
 url: /genap-satu-bulan-berhenti-merokok/
 ---

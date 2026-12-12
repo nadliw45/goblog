@@ -1,8 +1,8 @@
 ---
 author: Redaksi
 date: 2020-06-23T17:21:06Z
-guid: https://wildanfauzy.com/?p=4250
-image: /wp-content/uploads/2020/06/pexels-photo-1076999.jpeg
+guid: https://wildan.fauzy.eu.org/?p=4250
+image: /wp-content/uploads/2020/06/pexels-photo-1076999.webp
 header-mask: 0.4
 id: 4250
 tags:

@@ -1,8 +1,8 @@
 ---
 author: pemuda malkis
 date: 2020-09-15T20:56:11.000+00:00
-guid: https://wildanfauzy.com/?p=8079
-image: "/wp-content/uploads/2020/09/cara-menghapus-jquey-di-wordpress.jpg"
+guid: https://wildan.fauzy.eu.org/?p=8079
+image: "/wp-content/uploads/2020/09/cara-menghapus-jquey-di-wordpress.webp"
 header-mask: "0.4"
 id: "8079"
 tags:
@@ -43,7 +43,7 @@ Tambahkan kode dibawah ini untuk memperbarui versi ke paling baru dari versi def
 
 Setelah menghapus jquery akhirnya menggunakan Vanilla JS, jika kalian mengunduh library vanilla js sama dengan bercanda wkwkwk
 
-![](/wp-content/uploads/2020/09/20200915_204752.jpg)
+![](/wp-content/uploads/2020/09/20200915_204752.webp)
 
 Maka ketika kalian menceklis semua dan mengunduh ketika membuka files yang kalian dapatkan adalah baris kode yang kosong wkwkwk.
 

@@ -3,7 +3,7 @@ author: Redaksi
 tags:
 - Note
 date: 2020-01-02T19:44:59Z
-image: /img/e6730-person-standing-by-an-old-train-in-a-train-stop-close-to-a-319331868450527-1.jpg
+image: /img/e6730-person-standing-by-an-old-train-in-a-train-stop-close-to-a-319331868450527-1.webp
 title: Kereta Jalur Selatan Jawa dan Sesuatu di Jogja
 url: /java-south-line-train-and-something-in-jogja/
 ---

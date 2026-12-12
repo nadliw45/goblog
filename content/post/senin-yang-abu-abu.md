@@ -2,7 +2,7 @@
 author: Redaksi
 tags:
 - Note
-image: /img/abc88-about-2.jpg
+image: /img/abc88-about-2.webp
 date: 2020-01-06T14:09:55Z
 title: Senin yang abu-abu
 url: /senin-yang-abu-abu/

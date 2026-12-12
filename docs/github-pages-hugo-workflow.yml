@@ -1,0 +1,31 @@
+name: Build and Deploy Hugo to GitHub Pages (manual)
+# Backup source Wildan Fauzy Blog. Workflow ini TIDAK jalan otomatis;
+# jalankan manual dari tab Actions bila ingin deploy ke GitHub Pages.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+      - name: Setup Hugo
+        uses: peaceiris/actions-hugo@v3
+        with:
+          hugo-version: '0.172.1'
+          extended: true
+      - name: Decode gambar biner (.b64)
+        run: |
+          find static -name '*.b64' | while read f; do base64 -d "$f" > "${f%.b64}"; done
+      - name: Build site
+        run: hugo --minify
+      - name: Add CNAME file
+        run: cp CNAME public/CNAME
+      - name: Deploy to GitHub Pages
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./public
+          publish_branch: gh-pages

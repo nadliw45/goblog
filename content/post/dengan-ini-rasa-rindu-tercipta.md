@@ -3,7 +3,7 @@ author: Redaksi
 tags:
 - Note
 date: 2015-12-30T14:45:00Z
-guid: https://wildanfauzy.com/index.php/2015/12/30/dengan-ini-rasa-rindu-tercipta/
+guid: https://wildan.fauzy.eu.org/index.php/2015/12/30/dengan-ini-rasa-rindu-tercipta/
 id: 2192
 nb_of_words:
 - "256"

@@ -3,7 +3,7 @@ author: Redaksi
 tags:
 - travel
 date: 2015-03-18T09:07:00Z
-image: /wp-content/uploads/2015/03/d7878-9a398-ptdc0079.jpg
+image: /wp-content/uploads/2015/03/d7878-9a398-ptdc0079.webp
 title: Pengalaman Pertama Kali Naik Kereta
 url: /pengalaman-pertama-kali-naik-kereta/
 ---
@@ -24,6 +24,6 @@ Setelah sekian lamanya di dalam kereta akhirnya kitapun sampai di statiun plered
 
 Mata gue tertuju pada satu bangunan yang beda dari yang lainnya yaitu kantor kecamatan plered, awalnya gue kira degung dprd tapi ternyata kantor kecamatan, gila kantor kecamatan di desa gue aja kecil ini lumayan gede bro, langsung aja ini penampakan kecamatan plered dari pinggir jalan.
 
-![](/wp-content/uploads/2015/03/29b7b-e3c1a-ptdc0089.jpg)
+![](/wp-content/uploads/2015/03/29b7b-e3c1a-ptdc0089.webp)
 
 Gue nantangain buat jalan kaki kerumah temen gue itu, dan dia mengiyakan kitapun jalan sambil keringat bercucuran mengakibatkan banjir di daerah plered karena daerahnya panas hampir menyerupai kampung halaman gue, dan akhirnya gue terlenyap dalam perjalanan. Wassalam

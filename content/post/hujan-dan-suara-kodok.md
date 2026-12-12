@@ -3,7 +3,7 @@ author: Redaksi
 tags:
 - Note
 date: 2019-12-27T19:18:02Z
-image: /img/20211023_000622.jpg
+image: /img/20211023_000622.webp
 title: Hujan dan Suara Kodok
 url: /hujan-dan-suara-kodok/
 ---

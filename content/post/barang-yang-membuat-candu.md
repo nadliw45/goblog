@@ -3,7 +3,7 @@ author: Redaksi
 tags:
 - buku
 date: 2015-09-17T19:00:00Z
-image: /img/c8e66-2d150-6tag_170915-173308255b1255d.jpg
+image: /img/c8e66-2d150-6tag_170915-173308255b1255d.webp
 title: Barang Yang Membuat Candu?
 url: /barang-yang-membuat-candu/
 ---

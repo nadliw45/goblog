@@ -1,9 +1,7 @@
 ---
 author: Redaksi
-tags:
-- Share
 date: 2017-02-06T13:14:00Z
-image: /wp-content/uploads/2017/02/Pramoedya-Ananta-Toer.jpg
+image: /wp-content/uploads/2017/02/Pramoedya-Ananta-Toer.webp
 tags:
 - pramoedya
 title: HBD Kakek Pram

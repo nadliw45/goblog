@@ -3,7 +3,7 @@ author: Redaksi
 tags:
 - Travel
 date: 2014-05-15T07:43:00Z
-image: /wp-content/uploads/2014/05/0a17b-8618d-img-20140427-00110.jpg
+image: /wp-content/uploads/2014/05/0a17b-8618d-img-20140427-00110.webp
 title: Papandayan oh papandayan
 url: /papandayan-oh-papandayan/
 ---
@@ -12,11 +12,11 @@ Apa kabar semua? setelah ngerjain UN (ujian nasional) gue jadi pengangguran iya 
 
 Kita berangkat tanggal 25-4-2014&nbsp; tepatnya jam setengah delapan malam berangkat dari markas&nbsp;<a rel="noreferrer noopener" href="http://twitter.com/goeboekderita" target="_blank">Gubuk Derita</a> ke Palimanan trus nunggu mobil elf menuju cileunyi, jalanan macet beroh di daerah sumedang akhirnya sampai di cileunyi jam 12 malam, dan bermalam di masjid 😀 bangun trus sholat subuh, langsung mejeng dipinggir jalan bukan ditengah jalan 😀 nunggu mobil elf lagi jurusan cileunyi-cisurupan, sampai di cisurupan kira-kira jam setengah sepuluan istirahat dulu depan warung, mendaki aja belum udah istirahat aja :D. &nbsp; 
 
-![](/wp-content/uploads/2014/05/2abd3-6acd7-img-20140426-00070.jpg)
+![](/wp-content/uploads/2014/05/2abd3-6acd7-img-20140426-00070.webp)
 
 Akhirnya setelah bernegoisasi dengan supir colbak dan cukup memakan banyak waktu, dikarenakan duit mulai menipis haha, ujungnya juga susah ditawar dengan perasaan senang bercampur cemas kerena dompet mulai kempes, grenggg greng mobil mulai melaju dengan kecepatan penuh. 
 
-![](/wp-content/uploads/2014/05/7484d-b3dbb-photo0571.jpg)
+![](/wp-content/uploads/2014/05/7484d-b3dbb-photo0571.webp)
 
 Lumayan lama juga nih naik colbak, tapi ujung-ujungnya nyampe juga di pintu masuk kawasan wisata alam gunung papandayan, kita daftar dulu ke pos setelah berbincang-bincang akhirnya kita lanjutkan perjalanan. &nbsp; 
 
@@ -28,13 +28,13 @@ Mulai pendakian nih 😀 &nbsp; Jalan terus bro & sis semangat 🙂 &nbsp; &nbsp
 
 Tendah ditancapkan 😀 dan gue sama temen-temen cowok bikin saluran air disekitar tenda biar tenda gak kebanjiran yah, walaupun hujan turun kena air juga tuh isi tenda 😀 tapi menyenangkan gue basah basahan oke gue skip aja. &nbsp; Ceritanya udah pagi aja deh 😀 kita berangkat ke hutan mati bersama rombongan yang lainnya maklum kita-kita gak tau jalan jadi mengikuti jejaknya. &nbsp; Menikmati matahari terbit di hutan mati rasanya seperti melayang bersama layangan trus tersangkut di kabel tiang listrik 😀 pokoknya mantep banget dehh beroh. &nbsp; &nbsp; &nbsp; &nbsp; 
 
-![](/wp-content/uploads/2014/05/831c3-4bb94-img-20140426-00090.jpg)
+![](/wp-content/uploads/2014/05/831c3-4bb94-img-20140426-00090.webp)
 
-![](/wp-content/uploads/2014/05/87d6e-c547f-img-20140427-00153.jpg)
+![](/wp-content/uploads/2014/05/87d6e-c547f-img-20140427-00153.webp)
 
-![](/wp-content/uploads/2014/05/0a17b-8618d-img-20140427-00110.jpg)
+![](/wp-content/uploads/2014/05/0a17b-8618d-img-20140427-00110.webp)
 
-![](/wp-content/uploads/2014/05/05773-228e3-img-20140427-00125.jpg)
+![](/wp-content/uploads/2014/05/05773-228e3-img-20140427-00125.webp)
 
 <blockquote class="wp-block-quote">
   <p>

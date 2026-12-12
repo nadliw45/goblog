@@ -3,7 +3,7 @@ author: Redaksi
 tags:
 - Share
 date: 2014-06-27T08:55:00Z
-image: /wp-content/uploads/2014/06/729b9-afe43-johnny-depp-1-jpg.jpg
+image: /wp-content/uploads/2014/06/729b9-afe43-johnny-depp-1-jpg.webp
 title: Tips Agar Terlihat Cool
 url: /tips-agar-terlihat-cool/
 ---

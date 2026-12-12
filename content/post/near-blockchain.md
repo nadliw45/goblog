@@ -5,7 +5,7 @@ tags:
 - NEAR Protocol
 - Teknologi
 date: 2025-09-03T08:00:00Z 
-image: /gambar/near-blockchain.png
+image: /gambar/near-blockchain.webp
 title: Memahami Cara Kerja NEAR Protocol Blockchain Secara Mendalam
 draft: true
 ---

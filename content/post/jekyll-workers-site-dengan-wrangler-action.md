@@ -2,7 +2,7 @@
 author: pemuda malkis
 catalog: true
 date: 2021-02-05T14:00:00Z
-image: /img/workers-social.png
+image: /img/workers-social.webp
 header-mask: "0.4"
 tags:
 - jekyll
@@ -15,7 +15,7 @@ Setelah penghujung akhir tahun blog ini pindah dari wordpress ke jekyll lalu dih
 
 ## Belajar cloudflare workers
 
-Percobaan yang panjang belajar tentang workers, pertama hanya menggunakan konsol javascript dengan fungsi untuk mengalihkan alamat lama ke alamat baru dengan massal [bulk redirect](https://wildanfauzy.com/bulk-redirect-domain-dengan-workers/ "bulk redirect").
+Percobaan yang panjang belajar tentang workers, pertama hanya menggunakan konsol javascript dengan fungsi untuk mengalihkan alamat lama ke alamat baru dengan massal [bulk redirect](https://wildan.fauzy.eu.org/bulk-redirect-domain-dengan-workers/ "bulk redirect").
 
 Masa transisi ke static site memang cukup menyita banyak waktu. mulai dari meng-convert semua postingan ke format yang baru, sialnya jumlah postingan dari 2012 sampai sekarang banyak yang tidak singkron.
 
@@ -39,7 +39,7 @@ Pertama mencoba dengan wrangler CLI, namun proses instalasi wrangler di laptop c
 
 Percobaan deploy local di komputer tetapi membutuhkan waktu yang cukup lama karena harus mendeploy jekyll sebelumnya lalu publih ke KV namespace menggunakan wrangler.
 
-Lalu Percobaan kedua dengan landing page menggunakan gatsby yang saya sudah posting [deploy gatsby ke cloudflare workers](https://wildanfauzy.com/deploy-gatsby-website-di-cloudflare-workers/ "deploy gatsby to workers") namun car tersebut kurang efesien jika kalian mengupdate postingan setiap hari.
+Lalu Percobaan kedua dengan landing page menggunakan gatsby yang saya sudah posting [deploy gatsby ke cloudflare workers](https://wildan.fauzy.eu.org/deploy-gatsby-website-di-cloudflare-workers/ "deploy gatsby to workers") namun car tersebut kurang efesien jika kalian mengupdate postingan setiap hari.
 
 ## Deploy dan Publish dengan Wrangler Github Action
 
@@ -140,4 +140,4 @@ Hasil akhir mendapatkan build time satu menit sampai berhasil publish ke cloudfl
 
 Setelah itu berhasil menggunakan workers-site dengan build time yang efesien, selanjutnya membuat konfigurasi wrangler.toml dan akhirnya bisa memilih bucket ke _site setelah build jekyll dengan docker.
 
-Selamat mencoba, jika ingin melihat repo gihub blog ini bisa dilihat di bagiang footer dan klik ([view source](https://github.com/NgopiBrek/WildanFauzy.com "jekyll workers")) untuk melihat pengaturan yang saya gunakan dengan wrangler github action, terinspirasi oleh repostory [vences/hugo-workers](https://github.com/vences/hugo-workers "hugo workers")
+Selamat mencoba, jika ingin melihat repo gihub blog ini bisa dilihat di bagiang footer dan klik ([view source](https://github.com/NgopiBrek/Wildan.fauzy.eu.org "jekyll workers")) untuk melihat pengaturan yang saya gunakan dengan wrangler github action, terinspirasi oleh repostory [vences/hugo-workers](https://github.com/vences/hugo-workers "hugo workers")

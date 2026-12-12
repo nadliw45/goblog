@@ -3,12 +3,12 @@ author: Redaksi
 tags:
 - Note
 date: 2012-03-24T15:35:00Z
-image: /wp-content/uploads/2012/03/24839-blur-close-up-environment-401213.jpg
+image: /wp-content/uploads/2012/03/24839-blur-close-up-environment-401213.webp
 title: Malam Minggu
 url: /malam-minggu/
 ---
 
-**Wildanfauzy.com** &#8211; assalamualaikum, kawan semoga kalian sehat wal afiyat ,minggu ini gue galau banget pengen rasanya update status di facebook galau2 tingkat tinggi , so dari pada galau yang gak ketulungan mending ane nge-post dimari biar rasa galau dan bimbang hilang menurut lho arti &#8220;MALAM MINGGU&#8221; tuh apa? malam yang panjang, menurut gw adalah malam yang boring coz banyak tugas wajar aja yah, gan liburnya hari jum&#8217;at ,udah ngerjain tapi hasilnya wkwkwk (gatot) 17 , asal usul gw galau ni,
+**Wildan.fauzy.eu.org** &#8211; assalamualaikum, kawan semoga kalian sehat wal afiyat ,minggu ini gue galau banget pengen rasanya update status di facebook galau2 tingkat tinggi , so dari pada galau yang gak ketulungan mending ane nge-post dimari biar rasa galau dan bimbang hilang menurut lho arti &#8220;MALAM MINGGU&#8221; tuh apa? malam yang panjang, menurut gw adalah malam yang boring coz banyak tugas wajar aja yah, gan liburnya hari jum&#8217;at ,udah ngerjain tapi hasilnya wkwkwk (gatot) 17 , asal usul gw galau ni,
 
   * Sedikit menghilangkan kebiasaan gw
   * Mencoba hal yang belum gw biasain

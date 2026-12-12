@@ -3,7 +3,7 @@ author: Redaksi
 tags:
 - Note
 date: 2020-06-24T07:31:40Z
-image: /wp-content/uploads/2020/06/red-school-blur-factory.jpg
+image: /wp-content/uploads/2020/06/red-school-blur-factory.webp
 title: Rabu dan Sabtu
 ---
 

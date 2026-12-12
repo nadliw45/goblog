@@ -5,7 +5,7 @@ tags:
 date: 2013-12-20T06:49:00Z
 title: Tercium Bau Kemalasan
 url: /tercium-bau-kemalasan/
-image :  /wp-content/uploads/2013/12/639d3-adorable-animal-animal-photography-1646198.jpg
+image :  /wp-content/uploads/2013/12/639d3-adorable-animal-animal-photography-1646198.webp
 ---
 
 <p class="has-drop-cap">

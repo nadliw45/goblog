@@ -3,7 +3,7 @@ author: WilFauzy
 tags:
 - Internet
 date: 2020-08-08T08:00:34Z
-image: /wp-content/uploads/2020/08/pexels-ylanite-koppens-1445416-1.jpg
+image: /wp-content/uploads/2020/08/pexels-ylanite-koppens-1445416-1.webp
 title: Tinggal Di Dalam Gentong
 url: /tinggal-di-dalam-gentong/
 ---

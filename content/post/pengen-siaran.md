@@ -3,7 +3,7 @@ author: Redaksi
 tags:
 - Share
 date: 2019-05-08T00:27:00Z
-image: /img/2c7ab-screenshot_20190507-202343.png
+image: /img/2c7ab-screenshot_20190507-202343.webp
 title: Pingin Siaran, Pengen-pengen.
 url: /pengen-siaran/
 ---

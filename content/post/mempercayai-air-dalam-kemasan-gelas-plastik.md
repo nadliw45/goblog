@@ -3,8 +3,8 @@ atap_auto_post:
 - "no"
 author: WilFauzy
 date: 2020-08-14T11:26:52Z
-guid: https://wildanfauzy.com/?p=6927
-image: /wp-content/uploads/2020/08/gelas-kopi.jpg
+guid: https://wildan.fauzy.eu.org/?p=6927
+image: /wp-content/uploads/2020/08/gelas-kopi.webp
 header-mask: 0.4
 id: 6927
 snax_approval_data:

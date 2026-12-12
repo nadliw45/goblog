@@ -1,7 +1,7 @@
 +++
 author = "WilFauzy"
 date = 2023-04-29T03:35:00.000Z
-image = "/gambar/kopi-mangaep.jpg"
+image = "/gambar/kopi-mangaep.webp"
 tags = [ "Share" ]
 title = "Kembali Ngopi di Mang aep"
 +++

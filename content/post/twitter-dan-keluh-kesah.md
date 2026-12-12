@@ -3,8 +3,8 @@ author: smolcomrade
 tags:
 - Share
 date: 2020-09-12T01:03:42Z
-guid: https://wildanfauzy.com/?p=8009
-image: /wp-content/uploads/2020/09/pexels-mikotoraw-3367850.jpg
+guid: https://wildan.fauzy.eu.org/?p=8009
+image: /wp-content/uploads/2020/09/pexels-mikotoraw-3367850.webp
 header-mask: 0.4
 id: 8009
 title: Twitter dan Keluh Kesah

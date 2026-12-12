@@ -1,7 +1,7 @@
 +++
 author = "WilFauzy"
 date = 2021-02-13T17:25:00Z
-image = "/img/20211023_001001.jpg"
+image = "/img/20211023_001001.webp"
 tags = ["note"]
 title = "Hari Kasih Sayang Katanya "
 

@@ -1,7 +1,7 @@
 +++
 author = "WilFauzy"
 date = 2021-11-02T04:05:00Z
-image = "/img/pexels-alexander-zvir-2792141_qtjavg.jpg"
+image = "/img/pexels-alexander-zvir-2792141_qtjavg.webp"
 tags = ["note"]
 title = "Bangun Tidur Pengen Ngopi"
 

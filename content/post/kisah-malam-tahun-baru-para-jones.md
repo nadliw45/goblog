@@ -5,7 +5,7 @@ tags:
 date: 2014-01-02T13:55:00Z
 title: Kisah Malam Tahun Baru Para Jones
 url: /kisah-malam-tahun-baru-para-jones/
-image :  /wp-content/uploads/2014/01/2826d-caffeine-coffee-cup-641038.jpg
+image :  /wp-content/uploads/2014/01/2826d-caffeine-coffee-cup-641038.webp
 ---
 
 <figure class="wp-block-image size-large">[<img src="https://wildanfauzyart.files.wordpress.com/2014/01/2826d-caffeine-coffee-cup-641038.jpg?w=768" alt="Kisah Malam Tahun Baru Para Jones" title="Kisah Malam Tahun Baru Para Jones" data-recalc-dims="1" />](https://wildanfauzyart.files.wordpress.com/2014/01/2826d-caffeine-coffee-cup-641038.jpg?w=768)</figure> 

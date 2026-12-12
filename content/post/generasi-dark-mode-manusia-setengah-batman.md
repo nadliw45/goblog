@@ -1,8 +1,8 @@
 ---
 author: pemuda malkis
 date: 2020-08-16T16:14:52Z
-guid: https://wildanfauzy.com/?p=6990
-image: /wp-content/uploads/2020/08/darkmode.jpg
+guid: https://wildan.fauzy.eu.org/?p=6990
+image: /wp-content/uploads/2020/08/darkmode.webp
 header-mask: 0.4
 id: 6990
 snax_approval_data:

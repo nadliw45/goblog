@@ -3,13 +3,13 @@ author: Redaksi
 tags:
 - Note
 date: 2013-07-12T23:25:00Z
-image: /wp-content/uploads/2013/07/2eecb-book-stack-books-bookshop-264635.jpg
+image: /wp-content/uploads/2013/07/2eecb-book-stack-books-bookshop-264635.webp
 title: Jalan jalan ke Gramedia
 url: /jalan-jalan-ke-gramedia/
 ---
 
 <div class="wp-block-image">
-  <figure class="aligncenter"><a href="http://wildanfauzyart.files.wordpress.com/2013/07/2eecb-book-stack-books-bookshop-264635.jpg"><img src="https://wildanfauzyart.files.wordpress.com/2020/04/7ed08-book-stack-books-bookshop-264635.jpg?w=768" alt="Jalan jalan ke Gramedia" data-recalc-dims="1" /></a><figcaption><a href="https://wildanfauzy.com/jalan-jalan-ke-gramedia/">buku tumpukan</a></figcaption></figure>
+  <figure class="aligncenter"><a href="http://wildanfauzyart.files.wordpress.com/2013/07/2eecb-book-stack-books-bookshop-264635.jpg"><img src="https://wildanfauzyart.files.wordpress.com/2020/04/7ed08-book-stack-books-bookshop-264635.jpg?w=768" alt="Jalan jalan ke Gramedia" data-recalc-dims="1" /></a><figcaption><a href="https://wildan.fauzy.eu.org/jalan-jalan-ke-gramedia/">buku tumpukan</a></figcaption></figure>
 </div>
 
 Assalamualaikum wb wb apa kabar ? pasti sehat wal afiat kan, gimana puasanya masih bertahan? haha minggu kemarin gue di ajak temen gue ke **Gramedia**, abis acara Demo eskul akhirnya gue ikut ajakan temen gue ke toko gramedia, dari pada nganggur di rumah yang ujungnya molor.

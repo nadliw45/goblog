@@ -3,7 +3,7 @@ author: Redaksi
 tags:
 - Note
 date: 2012-04-06T13:34:00Z
-image: /wp-content/uploads/2012/04/1771f-c3dde-img01396-20120417-1015.jpg
+image: /wp-content/uploads/2012/04/1771f-c3dde-img01396-20120417-1015.webp
 title: Weeldone GOes To PARE
 url: /weeldone-goes-to-pare/
 ---

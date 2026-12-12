@@ -1,14 +1,7 @@
----
-_template: post
----
-
-
-
-
 +++
 author = "WilFauzy"
 date = 2022-01-13T03:35:00.000Z
-image = "/gambar/pexels-francesco-paggiaro-2294342.jpg"
+image = "/gambar/pexels-francesco-paggiaro-2294342.webp"
 tags = [ "Share" ]
 title = "Mitos Baju Terbalik"
 +++

@@ -3,14 +3,14 @@ author: Redaksi
 tags:
 - Share
 date: 2019-07-10T18:15:30Z
-image: /wp-content/uploads/2020/06/pexels-photo-272887.jpeg
+image: /wp-content/uploads/2020/06/pexels-photo-272887.webp
 url: /ngopi-senja-tai/
 title: "Ngopi Senja Tai"
 ---
 
 Mengapa aktifitas ngopi selalu dikaitkan dengan oleh sebagian orang, saya tidak tahu betul apa yang sebenarnya terjadi akhir-akhir ini, kalo mau ngopi ya ngopi aja enggak usah nungguin senja entar keburu magrib disuruh pulang sama mamah hehh.<figure class="wp-block-image size-large">
 
-<img src="https://i0.wp.com/wildanfauzy.com/wp-content/uploads/2020/01/neve-museum-07.jpg?w=768&#038;ssl=1" alt="" class="wp-image-4537" data-recalc-dims="1" /> </figure> 
+<img src="https://i0.wp.com/wildan.fauzy.eu.org/wp-content/uploads/2020/01/neve-museum-07.jpg?w=768&#038;ssl=1" alt="" class="wp-image-4537" data-recalc-dims="1" /> </figure> 
 
 Mungkin banyak yang melakukan kegiatan ngopi sambil menunggu senja, sah-sah saja sih, terserah kalian lah, yang penting saya mau ngopi kapan saja itu semau saya, sebelum kopi dilarang oleh bnn, sebenarnya kopi itu bikin ketagihan loh, kenapa masih legal yahh.
 

@@ -1,7 +1,7 @@
 ---
 author: WIlFauzy
 date: 2021-01-24T09:49:00Z
-image: /img/img_20210106_232233.jpg
+image: /img/img_20210106_232233.webp
 tags:
 - kopi
 title: Kopi Hitam dan Susu Coklat

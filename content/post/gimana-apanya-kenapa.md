@@ -3,7 +3,7 @@ author: Redaksi
 tags:
 - Share
 date: 2020-01-02T13:33:26Z
-image: /img/20211023_000644.jpg
+image: /img/20211023_000644.webp
 title: Gimana apanya kenapa?
 url: /gimana-apanya-kenapa/
 ---

@@ -3,14 +3,14 @@ author: Redaksi
 tags:
 - Share
 date: 2013-05-30T12:56:00Z
-image: /img/cegah-praktik-korupsi.jpg
+image: /img/cegah-praktik-korupsi.webp
 title: Korupsi
 url: /korupsi/
 ---
 
 Ketemu lagi dengan saya wildan fauzy pada postingan yang gak bermutu, kali ini saya mau berbagi aja hasil terjemahan tugas bahasa inggris tentang korupsi, tepatnya terjemahan bahasa inggris ke indonesia hehe dah tau pelajaran bahasa inggris minta di terjemain ke bahasa indo, keknya gurunya gak bisa bahasa indonesia kali langsung saja cekibrot<figure class="wp-block-image size-large">
 
-<img src="https://i1.wp.com/wildanfauzy.com/wp-content/uploads/2019/05/0b89e-bank-notes-blur-close-up-164474.jpg?w=768&#038;ssl=1" alt="bank notes blur close up 164474" class="wp-image-132" data-recalc-dims="1" /> <figcaption>korupsi </figcaption></figure> 
+<img src="https://i1.wp.com/wildan.fauzy.eu.org/wp-content/uploads/2019/05/0b89e-bank-notes-blur-close-up-164474.jpg?w=768&#038;ssl=1" alt="bank notes blur close up 164474" class="wp-image-132" data-recalc-dims="1" /> <figcaption>korupsi </figcaption></figure> 
 
 Apalah kamu tahu arti dari korupsi?
 

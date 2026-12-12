@@ -1,8 +1,8 @@
 ---
 author: Linux Mania
 date: 2020-10-23T13:45:49Z
-guid: https://wildanfauzy.com/?p=8542
-image: /wp-content/uploads/2020/10/imagic-memcached-litepspeed.png
+guid: https://wildan.fauzy.eu.org/?p=8542
+image: /wp-content/uploads/2020/10/imagic-memcached-litepspeed.webp
 header-mask: 0.4
 id: 8542
 tags:
@@ -34,7 +34,7 @@ Tunggu hingga proses update selesai, tambahkan perintah dibawah untuk melihat pa
 
 	sudo apt-cache search lsphp
 
-![](https://wilfauzy.com/wp-content/uploads/2020/10/imagick-litespeed.png?resize=768%2C432&#038;ssl=1)
+![](https://wilfauzy.com/wp-content/uploads/2020/10/imagick-litespeed.webp?resize=768%2C432&#038;ssl=1)
 
 ## Install Imagick
 
@@ -57,7 +57,7 @@ Memcached adalah sistem cache memori terdistribusi untuk tujuan umum. sering dig
 
 Setelah berhasil menginstall memcached, lakuka restart php kembali, setelah itu masuk ke dashboad wordpress lalu mengatur object cache di litespeed cache -> cache -> object, klik on dan pilih memcached.
 
-![](https://wilfauzy.com/wp-content/uploads/2020/10/memcached.png?resize=768%2C432&#038;ssl=1)
+![](https://wilfauzy.com/wp-content/uploads/2020/10/memcached.webp?resize=768%2C432&#038;ssl=1)
 
 ## Debug
 

@@ -3,7 +3,7 @@ author: Redaksi
 tags:
 - Note
 date: 2016-03-10T05:36:00Z
-image: /img/pagi-apa-ini.jpeg
+image: /img/pagi-apa-ini.webp
 title: Pagi apa ini
 url: /pagi-apa-ini/
 ---

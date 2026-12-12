@@ -1,7 +1,7 @@
 +++
 author = "pemuda malkis"
 date = 2021-10-29T17:00:00Z
-image = "/img/stairs-lights-abstract-bubbles1.jpg"
+image = "/img/stairs-lights-abstract-bubbles1.webp"
 tags = ["hugo"]
 title = "Rombak Total Tampilan Blog ke Mode Dark Mode"
 

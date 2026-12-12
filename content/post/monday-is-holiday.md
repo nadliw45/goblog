@@ -3,7 +3,7 @@ author: Redaksi
 tags:
 - Note
 date: 2015-02-17T14:39:00Z
-image: /wp-content/uploads/2015/02/5b7db-beach-blur-camper-386000.jpg
+image: /wp-content/uploads/2015/02/5b7db-beach-blur-camper-386000.webp
 title: Monday Is Holiday
 url: /monday-is-holiday/
 ---

@@ -3,8 +3,8 @@ author: WilFauzy
 tags:
 - Internet
 date: 2020-08-20T20:47:52Z
-guid: https://wildanfauzy.com/?p=7131
-image: /wp-content/uploads/2020/08/pexels-toa-heftiba-sinca-1194420-1.jpg
+guid: https://wildan.fauzy.eu.org/?p=7131
+image: /wp-content/uploads/2020/08/pexels-toa-heftiba-sinca-1194420-1.webp
 header-mask: 0.4
 id: 7131
 jnews_social_counter_last_update:

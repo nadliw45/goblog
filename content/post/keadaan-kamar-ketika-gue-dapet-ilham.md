@@ -3,7 +3,7 @@ author: Redaksi
 tags:
 - Share
 date: 2015-04-18T16:24:00Z
-image: /wp-content/uploads/2015/04/ea942-d6d18-ptdc0001.jpg
+image: /wp-content/uploads/2015/04/ea942-d6d18-ptdc0001.webp
 title: Keadaan Kamar Ketika Gue Dapet Ilham
 url: /keadaan-kamar-ketika-gue-dapet-ilham/
 ---
@@ -14,6 +14,6 @@ Gambar di atas adalah keadaan kamar gue, ketika sebelum mendapat ilham, dan keti
 
 Dengan sedikit inovasi menata ulang posisi lemari yang kebanyakan, pemilik lemari pada kabur entah kemana, jadi gue posisikan menjadi seperti gambar di bawah ini.
 
-![](/wp-content/uploads/2015/04/24ac1-a11d8-ptdc0016.jpg)
+![](/wp-content/uploads/2015/04/24ac1-a11d8-ptdc0016.webp)
 
 Menurut gue sih lumayan rapi tapi gak tau menurut kalian :D. Wassalam.

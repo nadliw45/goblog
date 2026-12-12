@@ -3,7 +3,7 @@ author: Redaksi
 tags:
 - Note
 date: 2013-11-21T09:13:00Z
-image: /wp-content/uploads/2013/11/2abe9-acting-actors-adult-1049746.jpg
+image: /wp-content/uploads/2013/11/2abe9-acting-actors-adult-1049746.webp
 title: After Show Up Seasons 7th
 url: /after-show-up-seasons-7th/
 ---

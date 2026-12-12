@@ -3,7 +3,7 @@ author: Redaksi
 tags:
 - Note
 date: 2014-06-26T15:15:00Z
-image: /wp-content/uploads/2014/06/78a44-chill-chilling-hammock-92870.jpg
+image: /wp-content/uploads/2014/06/78a44-chill-chilling-hammock-92870.webp
 title: Jadi Pengangguran Itu
 url: /jadi-pengangguran-itu/
 ---

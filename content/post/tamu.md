@@ -1,8 +1,8 @@
 ---
 author: smolcomrade
 date: 2020-09-01T22:56:29Z
-guid: https://wildanfauzy.com/?p=7814
-image: /wp-content/uploads/2020/09/pexels-hey-karan-1694663-1.jpg
+guid: https://wildan.fauzy.eu.org/?p=7814
+image: /wp-content/uploads/2020/09/pexels-hey-karan-1694663-1.webp
 tags:
 - cerpen
 title: (Cerpen) Tamu

@@ -3,7 +3,7 @@ author: Redaksi
 tags:
 - Note
 date: 2015-09-18T14:00:00Z
-image: /wp-content/uploads/2015/09/42293-abandoned-room-7007.jpg
+image: /wp-content/uploads/2015/09/42293-abandoned-room-7007.webp
 title: Kata Manusia Ini Bingung?
 url: /kata-manusia-ini-bingung/
 ---

@@ -1,6 +1,6 @@
 ---
 author: Redaksi
-image: /img/20211022_013410.jpg
+image: /img/20211022_013410.webp
 tags:
 - Note
 date: 2020-01-03T04:24:01Z

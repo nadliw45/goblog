@@ -19,7 +19,7 @@ faq_question_4340:
 - a:0:{}
 feed_element_4340:
 - a:0:{}
-guid: https://wildanfauzy.com/?p=826
+guid: https://wildan.fauzy.eu.org/?p=826
 howto_step_4340:
 - a:0:{}
 howto_supply_4340:
@@ -27,7 +27,7 @@ howto_supply_4340:
 howto_tool_4340:
 - a:0:{}
 id: 826
-image: /wp-content/uploads/2020/10/gutenberg.png
+image: /wp-content/uploads/2020/10/gutenberg.webp
 image_object_exif_data_4340:
 - a:0:{}
 itemlist_item_4340:
@@ -88,7 +88,7 @@ tvseries_season_4340:
 url: /gutenberg/
 ---
 
-<div class="wp-block-cover has-background-dim" style="background-image:url(https://wildanfauzy.com/wp-content/uploads/2020/09/cara-tranfer-domain.jpg)">
+<div class="wp-block-cover has-background-dim" style="background-image:url(https://wildan.fauzy.eu.org/wp-content/uploads/2020/09/cara-tranfer-domain.webp)">
   <div class="wp-block-cover__inner-container">
     <p class="has-text-align-center has-large-font-size">
       Mencoba Block Editor Untuk Pertama Kalinya
@@ -131,10 +131,10 @@ Banyak plugin yang mendukung blok editor atau gutenberg ini, di tema genesis sen
 
 <ul class="blocks-gallery-grid">
   <li class="blocks-gallery-item">
-    <figure><img src="https://wildanfauzyart.files.wordpress.com/2020/04/fceab-animal-cat-face-close-up-416160.jpg?w=768&#038;h=683" alt="" data-id="128" data-link="https://wildanfauzy.com/cara-bertahan-hidup-di-abad-ini/animal-cat-face-close-up-416160-jpg/" class="wp-image-128" data-recalc-dims="1" /></figure>
+    <figure><img src="https://wildanfauzyart.files.wordpress.com/2020/04/fceab-animal-cat-face-close-up-416160.jpg?w=768&#038;h=683" alt="" data-id="128" data-link="https://wildan.fauzy.eu.org/cara-bertahan-hidup-di-abad-ini/animal-cat-face-close-up-416160-jpg/" class="wp-image-128" data-recalc-dims="1" /></figure>
   </li>
   <li class="blocks-gallery-item">
-    <figure><img src="https://wildanfauzyart.files.wordpress.com/2020/04/61cd0-celebrate-celebration-cheers-1268558.jpg?w=768&#038;h=684" alt="" data-id="127" data-link="https://wildanfauzy.com/cara-bertahan-hidup-di-abad-ini/celebrate-celebration-cheers-1268558-jpg/" class="wp-image-127" data-recalc-dims="1" /></figure>
+    <figure><img src="https://wildanfauzyart.files.wordpress.com/2020/04/61cd0-celebrate-celebration-cheers-1268558.jpg?w=768&#038;h=684" alt="" data-id="127" data-link="https://wildan.fauzy.eu.org/cara-bertahan-hidup-di-abad-ini/celebrate-celebration-cheers-1268558-jpg/" class="wp-image-127" data-recalc-dims="1" /></figure>
   </li>
 </ul></figure> 
 

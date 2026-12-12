@@ -3,7 +3,7 @@ author: Redaksi
 tags:
 - Note
 date: 2019-07-07T03:24:55Z
-image: /img/unsplash-image-11.jpg
+image: /img/unsplash-image-11.webp
 title: Di Malam Ini
 url: /di-malam-ini/
 ---

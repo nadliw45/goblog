@@ -1,13 +1,7 @@
----
-_template: post
----
-
-
-
 +++
 author = "pemuda malkis"
 date = 2021-12-23T02:18:00.000Z
-image = "/gambar/vanity-nameserver.png"
+image = "/gambar/vanity-nameserver.webp"
 tags = [ "dns", "internet" ]
 title = "Membuat Vanity Nameserver "
 +++
@@ -62,11 +56,11 @@ Jika sudah mengganti nameserver dengan milik he maka buka dns manager di he.net 
 
 disini domain sudah tervalidasi selanjutnya membuat private ns di register domain seperti ini.
 
-![](/gambar/privete-ns.png)
+![](/gambar/privete-ns.webp)
 
 Jika sudah membuat privete ns, selanjutnya ganti nameserver dengan private ns yang tadi dibuat.
 
-![](/gambar/ns.png)
+![](/gambar/ns.webp)
 
 Cara diatas dengan menambahkan private ns dengan ipv4 milik ns he.net seperti ini daftar ip address.
 
@@ -82,7 +76,7 @@ Silakan ganti dengan nameserver dengan domain kalian.
 
 Jika sudah membuat private ns dan mengganti nameserver selanjutnya masuk ke dns.he untuk mengganti nameserver dan menambahkan ip di dns manager, seperti ini.
 
-![](/gambar/nameserver-sendiri.png)
+![](/gambar/nameserver-sendiri.webp)
 
 Ganti nameserver dengan private ns yang sudah kalian buat, tidak lupa menambahkan ip address ke privete ns, kalian juga bisa menambahkan ipv6.
 
@@ -92,7 +86,7 @@ Jika sudah maka namaserver dengan nama domain kalian bisa digunakan, perlu diing
 
 Caranya hampir sama dengan he.net namun cukup lebih mudah, pertama mengganti nameserver di digital ocean
 
-![](/gambar/nameserver-digitalocean.png)
+![](/gambar/nameserver-digitalocean.webp)
 
 * pertama membuat domain di do, lalu ganti ns dengan private nameserver kalian.
 * kedua menambahkan ip address dari ns digital ocean

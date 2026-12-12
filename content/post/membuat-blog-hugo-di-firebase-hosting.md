@@ -1,7 +1,7 @@
 +++
 author = "pemuda malkis"
 date = 2021-03-24T00:00:00Z
-image = "/img/firebase-hosting.jpeg"
+image = "/img/firebase-hosting.webp"
 tags = ["jamstack", "hugo"]
 title = "Membuat Blog Hugo di Firebase Hosting"
 
@@ -24,7 +24,7 @@ Maka setelah login akan diarahkan ke browser dan masuk menggunakan akun Google k
 
 Masuk ke folder source code blog hugo kalian semisal cd my-site, setelah itu lakukan firebaase init, untuk memulai projek di firebase, pilih firebase hosting.
 
-![](/img/img_20210324_193402.jpg)
+![](/img/img_20210324_193402.webp)
 
 Setelah itu berhasil menginisiasi dengan firebase dan akan ada file baru firebase.json .firebaserc dan foleder .firebase maka selanjutnya tinggal deploy dan relax.
 

@@ -1,8 +1,8 @@
 {{ if not .Params.noauthor }}
-{{$.Scratch.Set "author" .Site.Author}}
+{{$.Scratch.Set "author" dict}}
 {{if .Params.author }}
-    {{if isset .Site.Data.authors (.Params.author | lower)}}
-        {{$author := index .Site.Data.authors (.Params.author | lower) }}
+    {{if isset hugo.Data.authors (.Params.author | lower)}}
+        {{$author := index hugo.Data.authors (.Params.author | lower) }}
         {{$.Scratch.Set "author" $author}}
     {{end}}
 {{end}}

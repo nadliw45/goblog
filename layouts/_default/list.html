@@ -14,7 +14,7 @@
   {{ if eq .Kind "taxonomy" }}
   {{ else }}
   {{ $paginator := .Paginate .Pages 9 }}
-  <div class="grid">
+  <div class="rows grid">
     {{ range $paginator.Pages }}{{ partial "card.html" . }}{{ end }}
   </div>
   {{ partial "pagination.html" . }}

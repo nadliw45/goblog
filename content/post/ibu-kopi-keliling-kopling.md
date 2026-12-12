@@ -1,8 +1,8 @@
 ---
 author: Redaksi
 date: 2020-08-03T19:26:45Z
-guid: https://wildanfauzy.com/?p=6203
-image: /wp-content/uploads/2020/06/pexels-photo-272887.jpeg
+guid: https://wildan.fauzy.eu.org/?p=6203
+image: /wp-content/uploads/2020/06/pexels-photo-272887.webp
 tags:
 - kopi keliling
 - kopling

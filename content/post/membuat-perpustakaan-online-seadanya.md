@@ -3,7 +3,7 @@ author: Redaksi
 tags:
 - Share
 date: 2020-09-23T20:45:30Z
-image: /wp-content/uploads/2020/09/membuat-Perpustakaan-Digital.jpg
+image: /wp-content/uploads/2020/09/membuat-Perpustakaan-Digital.webp
 title: Membuat Perpustakaan Online Seadanya
 url: /membuat-perpustakaan-online-seadanya/
 ---
@@ -22,7 +22,7 @@ Masuk ke cpanel baru nyadar pake inodes bukan meteran storage, istilah marketing
 
 Pertama harus mempunyai storage yang bisa diakses online, namanya juga perpus online bukan fisik, jadi haeus punya storage online atau hosting.
 
-Disini saya membuat dengan subdomain di <https://perpus.wildanfauzy.com> karena beda ip address harus mengatur dns A ke server yang tadi dqpet gratis.
+Disini saya membuat dengan subdomain di <https://perpus.wildan.fauzy.eu.org> karena beda ip address harus mengatur dns A ke server yang tadi dqpet gratis.
 
 Enggak tau kenapa, proses bikin subdomain kayaknya lama mungkin karena domain utama bukan di hosting sini.
 
@@ -44,7 +44,7 @@ Menggunakan script dari ivanweiler yaitu _indian bisa di download <a rel="norefe
 
 Hasilnya kaya gini 
 
-![](https://wildanfauzy.com/wp-content/uploads/2020/09/20200923_203403.jpg?resize=768%2C577&#038;ssl=1)
+![](https://wildan.fauzy.eu.org/wp-content/uploads/2020/09/20200923_203403.webp?resize=768%2C577&#038;ssl=1)
 
 Iya cuma gitu doang kumpulan folder sama file, enggak ada judul, cuma index of. bisa langsung dicek di <https://perpus.wildan.fauzy.eu.org/> simple bisa langsung dibaca lewat pdf viewer online kalo lewat desktop.
 

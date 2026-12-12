@@ -3,7 +3,7 @@ author: Redaksi
 tags:
 - Note
 date: 2014-06-29T08:30:00Z
-image: /wp-content/uploads/2014/06/7c996-architecture-art-building-415752.jpg
+image: /wp-content/uploads/2014/06/7c996-architecture-art-building-415752.webp
 title: Kegiatan Di Bulan Puasa
 url: /kegiatan-di-bulan-puasa/
 ---

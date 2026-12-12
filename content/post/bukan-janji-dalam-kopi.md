@@ -3,7 +3,7 @@ author: smolcomrade
 tags:
 - Share
 date: 2020-08-29T18:24:05Z
-image: /wp-content/uploads/2020/08/pexels-ketut-subiyanto-4349727.jpg
+image: /wp-content/uploads/2020/08/pexels-ketut-subiyanto-4349727.webp
 title: Bukan Janji Dalam Kopi
 url: /bukan-janji-dalam-kopi/
 ---

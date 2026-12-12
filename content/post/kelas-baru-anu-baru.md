@@ -5,7 +5,7 @@ tags:
 date: 2013-07-15T13:19:00Z
 gnpub_modified_count:
 - "2"
-guid: https://wildanfauzy.com/index.php/2013/07/15/kelas-baru-anu-baru/
+guid: https://wildan.fauzy.eu.org/index.php/2013/07/15/kelas-baru-anu-baru/
 id: 95
 nb_of_words:
 - "342"

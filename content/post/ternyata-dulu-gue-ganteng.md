@@ -3,7 +3,7 @@ author: Redaksi
 tags:
 - Note
 date: 2015-04-29T18:04:00Z
-image: /wp-content/uploads/2015/04/b21e7-77358-11146555_10206083312709176_1948852097446303289_n.jpg
+image: /wp-content/uploads/2015/04/b21e7-77358-11146555_10206083312709176_1948852097446303289_n.webp
 title: Ternyata Dulu Gue Ganteng
 url: /ternyata-dulu-gue-ganteng/
 ---

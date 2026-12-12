@@ -1,7 +1,7 @@
 +++
 author = "WilFauzy"
 date = 2021-03-06T17:00:00Z
-image = "/img/shutterstock_1067156342-780x440.jpg"
+image = "/img/shutterstock_1067156342-780x440.webp"
 tags = ["cerpen"]
 title = "Nasi Goreng di Siang Hari"
 

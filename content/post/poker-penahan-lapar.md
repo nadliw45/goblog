@@ -3,7 +3,7 @@ author: Redaksi
 tags:
 - Note
 date: 2013-07-25T09:05:00Z
-image: /img/o-POKER-facebook.jpg
+image: /img/o-POKER-facebook.webp
 title: poker penahan lapar
 url: /poker-penahan-lapar/
 ---

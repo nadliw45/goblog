@@ -3,8 +3,8 @@ author: WilFauzy
 tags:
 - Note
 date: 2020-09-21T07:54:59Z
-guid: https://wildanfauzy.com/?p=8198
-image: /wp-content/uploads/2020/09/menyambut-kesendirian.jpg
+guid: https://wildan.fauzy.eu.org/?p=8198
+image: /wp-content/uploads/2020/09/menyambut-kesendirian.webp
 header-mask: 0.4
 id: 8198
 title: Menyambut Kesendirian

@@ -1,15 +1,16 @@
 <footer class="site-footer">
   <div class="footer-inner">
     <div class="footer-col footer-about">
-      <a class="wordmark" href="{{ .Site.BaseURL }}">Wildan<span class="wordmark-accent">Fauzy</span></a>
+      <a class="wordmark" href="{{ .Site.BaseURL }}">wildan<span class="wordmark-accent">fauzy</span></a>
       <p>{{ .Site.Params.description }}</p>
     </div>
     <div class="footer-col">
       <h3>Jelajahi</h3>
       <ul>
-        {{ range .Site.Menus.main }}
-        <li><a href="{{ .URL }}"{{ if hasPrefix .URL "http" }} rel="noopener"{{ end }}>{{ .Name }}</a></li>
-        {{ end }}
+        <li><a href="https://perpus.fauzy.eu.org" rel="noopener">PerpusDigital</a></li>
+        <li><a href="/tentang/">Tentang</a></li>
+        <li><a href="/pgp/">PGP PubKey</a></li>
+        <li><a href="/address/">PubKey Address</a></li>
       </ul>
     </div>
     <div class="footer-col">
@@ -34,18 +35,50 @@
     var cur=document.documentElement.getAttribute("data-theme")==="dark"?"light":"dark";
     document.documentElement.setAttribute("data-theme",cur);
     try{localStorage.setItem("goblog-theme",cur);}catch(e){}
+    var gf=document.querySelector("iframe.giscus-frame");
+    if(gf){gf.contentWindow.postMessage({giscus:{setConfig:{theme:cur}}},"https://giscus.app");}
   });}
   var navBtn=document.getElementById("nav-toggle");
-  var mobileNav=document.getElementById("mobile-nav");
-  if(navBtn&&mobileNav){
-    navBtn.addEventListener("click",function(){
-      var open=mobileNav.hasAttribute("hidden");
-      if(open){mobileNav.removeAttribute("hidden");}else{mobileNav.setAttribute("hidden","");}
+  var drawer=document.getElementById("mobile-nav");
+  var overlay=document.getElementById("drawer-overlay");
+  var drawerClose=document.getElementById("drawer-close");
+  if(navBtn&&drawer&&overlay){
+    var setDrawer=function(open){
+      drawer.classList.toggle("open",open);
+      drawer.setAttribute("aria-hidden",open?"false":"true");
       navBtn.setAttribute("aria-expanded",open?"true":"false");
-    });
+      document.body.classList.toggle("drawer-lock",open);
+      if(open){overlay.removeAttribute("hidden");requestAnimationFrame(function(){overlay.classList.add("show");});}
+      else{overlay.classList.remove("show");setTimeout(function(){overlay.setAttribute("hidden","");},250);}
+    };
+    navBtn.addEventListener("click",function(){setDrawer(!drawer.classList.contains("open"));});
+    if(drawerClose){drawerClose.addEventListener("click",function(){setDrawer(false);});}
+    overlay.addEventListener("click",function(){setDrawer(false);});
     document.addEventListener("keydown",function(e){
-      if(e.key==="Escape"&&!mobileNav.hasAttribute("hidden")){mobileNav.setAttribute("hidden","");navBtn.setAttribute("aria-expanded","false");}
+      if(e.key==="Escape"&&drawer.classList.contains("open")){setDrawer(false);}
     });
+    if(location.hash==="#menu"){setDrawer(true);}
+  }
+  document.querySelectorAll(".acak-link").forEach(function(link){
+    link.addEventListener("click",function(ev){
+      ev.preventDefault();
+      fetch("/artikel.json").then(function(r){return r.json();}).then(function(list){
+        var here=location.pathname;
+        var pool=list.filter(function(u){return u!==here;});
+        if(pool.length){location.href=pool[Math.floor(Math.random()*pool.length)];}
+      }).catch(function(){});
+    });
+  });
+  /* PWA sudah dihapus: lepas service worker lama + bersihkan cache pengunjung */
+  if("serviceWorker" in navigator){
+    navigator.serviceWorker.getRegistrations().then(function(regs){
+      regs.forEach(function(r){r.unregister();});
+    }).catch(function(){});
+  }
+  if(window.caches){
+    caches.keys().then(function(keys){
+      keys.forEach(function(k){caches.delete(k);});
+    }).catch(function(){});
   }
   var copyBtn=document.getElementById("share-copy");
   if(copyBtn){copyBtn.addEventListener("click",function(){
@@ -54,5 +87,33 @@
   });}
 })();
 </script>
+<script>
+/* saran pencarian live di navbar (api.fauzy.eu.org) */
+(function(){
+  var inputs=document.querySelectorAll(".nav-search input[name=q]");
+  if(!inputs.length||!window.fetch)return;
+  var dl=document.createElement("datalist");dl.id="saran-nav";document.body.appendChild(dl);
+  inputs.forEach(function(inp){
+    inp.setAttribute("list","saran-nav");
+    var t=null;
+    inp.addEventListener("input",function(){
+      clearTimeout(t);
+      var q=inp.value.trim(),kata=q.split(/\s+/).pop();
+      if(!kata||kata.length<2){dl.innerHTML="";return;}
+      t=setTimeout(function(){
+        fetch("https://api.fauzy.eu.org/suggest?filter=Blog&q="+encodeURIComponent(kata))
+          .then(function(r){return r.json();})
+          .then(function(j){
+            var awal=q.slice(0,q.length-kata.length);
+            dl.innerHTML=(j.saran||[]).map(function(x){
+              return '<option value="'+(awal+x).replace(/"/g,"&quot;")+'">';
+            }).join("");
+          }).catch(function(){});
+      },250);
+    });
+  });
+})();
+</script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "93764320cb684add9d01670e21132654"}'></script>
 </body>
 </html>

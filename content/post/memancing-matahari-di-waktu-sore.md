@@ -1,14 +1,14 @@
 ---
 author: Redaksi
 date: 2020-07-03T17:35:30Z
-image: /wp-content/uploads/2020/07/pexels-photo-349727.jpeg
+image: /wp-content/uploads/2020/07/pexels-photo-349727.webp
 tags:
 - cerpen
 title: Memancing Matahari di Waktu Sore
 url: /memancing-matahari-di-waktu-sore/
 ---
 
-Wildanfauzy.com &#8211; Mondar mandir, lapig kebingungan siang hari masih panas, berdiam diri di kamar, matahari sedang manja, dia telanjang percis di tengah langit, sedangkan lapig mencoba mendinginkan badan, terjun di bak mandi.
+Wildan.fauzy.eu.org &#8211; Mondar mandir, lapig kebingungan siang hari masih panas, berdiam diri di kamar, matahari sedang manja, dia telanjang percis di tengah langit, sedangkan lapig mencoba mendinginkan badan, terjun di bak mandi.
 
 Minum es hanya mampu bertahan beberapa menit, tenggorokan kering lagi, bibir pecah-pecah, mata kering, niatnya siang ini mau memancing di balong pak sugeng.
 

@@ -3,7 +3,7 @@ author: Redaksi
 tags:
 - Note
 date: 2014-09-25T15:50:00Z
-image: /wp-content/uploads/2014/09/3cfdb-aa92b-maba.png
+image: /wp-content/uploads/2014/09/3cfdb-aa92b-maba.webp
 title: Sebuah Kata Mahasiswa
 url: /sebuah-kata-mahasiswa/
 ---

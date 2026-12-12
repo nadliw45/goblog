@@ -1,7 +1,7 @@
 ---
 author: Linux Mania
 date: 2020-10-30T16:57:17Z
-image: /wp-content/uploads/2020/10/vpnkonekkevps.jpeg
+image: /wp-content/uploads/2020/10/vpnkonekkevps.webp
 tags:
 - openvpn
 - ubuntu
@@ -30,7 +30,7 @@ wget git.io/vpn --no-check-certificate -O openvpn-install.sh; bash openvpn-insta
 ```
 
 
-![](/wp-content/uploads/2020/10/20201030_165125.jpg?resize=768%2C892&#038;ssl=1)
+![](/wp-content/uploads/2020/10/20201030_165125.webp?resize=768%2C892&#038;ssl=1)
 
 Maka akan muncul pilihan konfigurasi, tinggal next-next aja terakhir silakan masukan nama client openvpn sampe muncul konfigurasi. ovpn
 
@@ -40,12 +40,12 @@ Selanjutnya tinggal install aplikasi client openvpn cari aja di play store pake 
 
 Jika sudah terinstall langsung buka dan pilih tombol plus masukan file konfigurasi ovpn yang sudah di download tadi seperti ini.
 
-![](/wp-content/uploads/2020/10/20201030_163545.jpg?resize=768%2C1209&#038;ssl=1)
+![](/wp-content/uploads/2020/10/20201030_163545.webp?resize=768%2C1209&#038;ssl=1)
 
 
 Tinggal klik import langsung jadi deh, tinggal konekin aja vpn nya tadi, udah deh nyambung ke vps, jadi secara otomatis ketik berselancar di internet menggunakan ip dari vps dan jaringannya.
 
-![](/wp-content/uploads/2020/10/20201030_163738.jpg?resize=768%2C1199&#038;ssl=1)
+![](/wp-content/uploads/2020/10/20201030_163738.webp?resize=768%2C1199&#038;ssl=1)
 
 
 Jadi vpn itu ibarat terowongan, seolah-olah kita berada di tempat servernya berada, misalnya vps saya ada di Singapura maka terdetek lokasinya di singapura, bebas dari segala sensor yang ada di indonesia wkwkwk.

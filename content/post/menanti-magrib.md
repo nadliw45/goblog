@@ -1,7 +1,7 @@
 ---
 author: WilFauzy
 date: 2020-07-28T18:22:58Z
-image: /wp-content/uploads/2020/07/800px-Senja_di_Lubuk_Buaya.jpg
+image: /wp-content/uploads/2020/07/800px-Senja_di_Lubuk_Buaya.webp
 tags:
 - cerpen
 - magrib

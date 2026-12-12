@@ -3,7 +3,7 @@ author: Redaksi
 tags:
 - Travel
 date: 2015-02-20T20:20:00Z
-image: /img/e430f-778e9-ptdc0072.jpg
+image: /img/e430f-778e9-ptdc0072.webp
 title: Menunggu Senja Di Taman Film Dan Sekitarnya
 url: /menunggu-senja-di-taman-film-dan-sekitarnya/
 ---

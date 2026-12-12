@@ -1,7 +1,7 @@
 ---
 author: Redaksi
 date: 2019-04-19T23:30:00Z
-image: /img/f2c09-book-pages-chapter-dark-5834.jpg
+image: /img/f2c09-book-pages-chapter-dark-5834.webp
 tags:
 - cerpen
 title: Jangan Membaca Buku

@@ -2,7 +2,7 @@
 author: pemuda malkis
 catalog: true
 date: 2021-01-31T00:35:00Z
-image: /img/gatsby-website.png
+image: /img/gatsby-website.webp
 header-mask: "0.4"
 tags:
 - gatsby
@@ -48,15 +48,15 @@ Namun sebelumnya memerlukan akses token github kalian, cara mendapatkan akses to
 
 Selanjutnya simpan akses token tersebut di pengaturan repo lalu pilih secret seperti ini.
 
-![](https://i0.wp.com/wildanfauzy.com/img/token.png)Jika sudah lakukan push ke repostory untuk mentriger github-action yang sudah dibuat lalu tunggu beberapa detik sampai gatsby website kalian berhasil dibuat dan mendapatkan branch baru dengan hasil dari output tadi seperti ini.
+![](https://i0.wp.com/wildan.fauzy.eu.org/img/token.webp)Jika sudah lakukan push ke repostory untuk mentriger github-action yang sudah dibuat lalu tunggu beberapa detik sampai gatsby website kalian berhasil dibuat dan mendapatkan branch baru dengan hasil dari output tadi seperti ini.
 
-![](https://i0.wp.com/wildanfauzy.com/img/gatsby.png)Selamat website dengan framework gatsby kalian berhasil dibuat, selanjutnya kalian bisa menggunakan dengan github pages atau yang lainnya, namun karena disini saya ingin menggunakan cloudflare workers.
+![](https://i0.wp.com/wildan.fauzy.eu.org/img/gatsby.webp)Selamat website dengan framework gatsby kalian berhasil dibuat, selanjutnya kalian bisa menggunakan dengan github pages atau yang lainnya, namun karena disini saya ingin menggunakan cloudflare workers.
 
 ## Deploy gatsby website ke workers
 
 Selanjutnya mendeploy gatsby website ke cloudflare workers dengan github action, hal yang perlu diperhatikan kalian harus membuat api token cloudflare workers, bisa dibuat di profil cloudflare lalu pilih api token dan sesuaikan dengan akses ke workers, seperti ini.
 
-![](https://i0.wp.com/wildanfauzy.com/img/api-workers.png)Pilih template "edit cloudflare workers" setelah berhasil membuat api cloudflare workers, simpan api token itu dengan baik-baik jangan sampai lupa, selanjutnya menyimpan api token tersebut di secret repostrory kalian.
+![](https://i0.wp.com/wildan.fauzy.eu.org/img/api-workers.webp)Pilih template "edit cloudflare workers" setelah berhasil membuat api cloudflare workers, simpan api token itu dengan baik-baik jangan sampai lupa, selanjutnya menyimpan api token tersebut di secret repostrory kalian.
 
 Jika sudah menyimpan api token, sebelumnya membuat pengaturan wrangler.toml sesuai dengan info akun cloudflare kalian, seperti zona id dan account id, bisa kalian dapatkan di dashboard cloudflare, konfigurasi wrangler.toml seperti ini.
 
@@ -97,7 +97,7 @@ Simpan konfigurasi wrangler.toml tersebut di branch dimana hasil output gatsby w
 
 Simpan pengaturan github-action itu sesuka kalian bisa di master atau branch hasil output build gatsby, dengan membuat workflows di folder ".github/workflows/cloudflare-workers.yml" lalu tunggu beberapa detik sampai proses deploy ke workers selesai.
 
-![](https://i0.wp.com/wildanfauzy.com/img/worker.png)Jika berhasil selamat gatsby website kalian berhasil diupload ke workers, maka akan menghasilkan alamat webite dengan nama projek yang kalian buat dengan subdomain workers.dev, seperti disini hasil workers websitenya menghasilkan alamat warkop.aku.workers.dev seperti itu.
+![](https://i0.wp.com/wildan.fauzy.eu.org/img/worker.webp)Jika berhasil selamat gatsby website kalian berhasil diupload ke workers, maka akan menghasilkan alamat webite dengan nama projek yang kalian buat dengan subdomain workers.dev, seperti disini hasil workers websitenya menghasilkan alamat warkop.aku.workers.dev seperti itu.
 
 ## Route website workers ke alamat domain
 
@@ -105,7 +105,7 @@ Setelah berhasil mendeploy, kalian mendapatkan alamat website dengan subdomain w
 
 Petama masuk ke dashboard cloudflare lalu klik tab workes, selanjutnya add route untuk mengbungkan ke alamat domain kalian.
 
-![](https://i0.wp.com/wildanfauzy.com/img/route.png)
+![](https://i0.wp.com/wildan.fauzy.eu.org/img/route.webp)
 
 Seperti gambar diatas, sambungkan alamat domain dengan workers yang sudah kalian buat, perlu diingat awan orange di dns harus diaktifkan agar workers berjalan.
 

@@ -13,7 +13,7 @@ _Diperbarui pada 21 agustus 2020 pukul 14:33_
 
 ## Siapa kita
 
-Alamat situs web kami adalah: [https://wildan.fauzy.eu.org](https://wildanfauzy.eu.org "https://wildan.fauzy.eu.org")
+Alamat situs web kami adalah: [https://wildan.fauzy.eu.org](https://wildan.fauzy.eu.org "https://wildan.fauzy.eu.org")
 
 ## Data pribadi apa yang kami kumpulkan dan mengapa kami mengumpulkannya
 
@@ -63,4 +63,4 @@ Komentar pengunjung dapat diperiksa melalui layanan deteksi spam otomatis.
 
 Situs kami sudah menerapkan HSTS preloading secara otomatis meningkatkan pengambilan ke HTTPS dalam situasi ketika domain memiliki konten campuran. Keamanan yang lebih baik secara umum: Sebuah browser yang kompatibel dengan **HSTS** membatalkan koneksi ke server yang sesuai dengan **HSTS** setiap kali keamanan sertifikat tidak dapat dikonfirmasi.
 
-Secara umum data yang dikirim dari pihak ketiga tersimpan di database situs kami, jika anda meminta penghapusan data anda bisa meminta kepada kami ke [admin@wildanfauzy.com](mailto:admin@wildanfauzy.com) atau mengunjungi halaman [kontak kami](https://wildanfauzy.gtsb.io/kontak/)
+Secara umum data yang dikirim dari pihak ketiga tersimpan di database situs kami, jika anda meminta penghapusan data anda bisa meminta kepada kami ke [wildan@fauzy.eu.org](mailto:wildan@fauzy.eu.org) atau mengunjungi halaman [kontak kami](https://wildan.fauzy.eu.org/kontak/)

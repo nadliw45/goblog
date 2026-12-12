@@ -1,7 +1,7 @@
 +++
 author = "pemuda malkis"
 date = 2021-12-12T16:00:00Z
-image = "/img/aws-logo.png"
+image = "/img/aws-logo.webp"
 tags = ["vps"]
 title = "Setelah Mencoba AWS Amazon Free Tier"
 
@@ -14,7 +14,7 @@ Wah manarik juga, akhirnya langsung meluncur ke website aws, cara daftarnya luma
 
 Hanya kendala di bagian payment, tapi anehnya langsung terverifikasi kartu debit-nya biasanya dulu pernah daftar ke digital ocean verifikasi kartu dipotong satu dollar terus dibalikin lagi, tapi pas daftar di aws enggak ada daftar transaksi dipotong satu dollar.
 
-![](/img/aws-free-tier.png)
+![](/img/aws-free-tier.webp)
 
 Setelah berhasil daftar langung dapat email bahwa akun aws free tier bisa digunakan, banyak sumber daya yang bisa digunakan secara gratis, diantaranya;
 

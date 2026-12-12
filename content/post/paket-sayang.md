@@ -3,8 +3,8 @@ author: smolcomrade
 tags:
 - Share
 date: 2020-08-27T16:19:52Z
-guid: https://wildanfauzy.com/?p=7282
-image: /wp-content/uploads/2020/08/pexels-karolina-grabowska-4498125.jpg
+guid: https://wildan.fauzy.eu.org/?p=7282
+image: /wp-content/uploads/2020/08/pexels-karolina-grabowska-4498125.webp
 header-mask: 0.4
 id: 7282
 title: Paket Sayang

@@ -3,8 +3,8 @@ author: smolcomrade
 tags:
 - Cerita Pendek
 date: 2020-09-15T23:34:48Z
-guid: https://wildanfauzy.com/?p=8074
-image: /wp-content/uploads/2020/09/pexels-ivan-oboleninov-935777.jpg
+guid: https://wildan.fauzy.eu.org/?p=8074
+image: /wp-content/uploads/2020/09/pexels-ivan-oboleninov-935777.webp
 header-mask: 0.4
 id: 8074
 title: Jalan-Jalan di Malam Hari

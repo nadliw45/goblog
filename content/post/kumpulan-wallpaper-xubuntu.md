@@ -1,8 +1,8 @@
 +++
 author = "pemuda malkis"
 date = 2021-03-13T22:00:00Z
-image = "/img/xubuntu-bionic.png"
-tags = ["xubuntu ", "linux"]
+image = "/img/xubuntu-bionic.webp"
+tags = ["xubuntu", "linux"]
 title = "Kumpulan Wallpaper Xubuntu "
 
 +++
@@ -12,17 +12,17 @@ Xubuntu adalah sebuah distribusi Linux dan varian resmi yang berbasiskan Ubuntu 
 
 > wallpaper ubuntu
 
-![](/img/xubuntu-zesty.png)
+![](/img/xubuntu-zesty.webp)
 
-![](/img/xubuntu-yakkety.png)
+![](/img/xubuntu-yakkety.webp)
 
-![](/img/xubuntu-xenial.png)
+![](/img/xubuntu-xenial.webp)
 
-![](/img/xubuntu-wallpaper.png)
+![](/img/xubuntu-wallpaper.webp)
 
-![](/img/xubuntu-development.png)
+![](/img/xubuntu-development.webp)
 
-![](/img/xubuntu-artful.png)
+![](/img/xubuntu-artful.webp)
 
 Xubuntu ditujukan untuk pengguna yang menggunakan komputer dengan kinerja rendah atau mereka yang mencari lingkungan desktop yang lebih efisien pada komputer dengan kinerja tinggi.
 

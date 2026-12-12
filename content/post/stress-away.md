@@ -3,7 +3,7 @@ author: Redaksi
 tags:
 - Note
 date: 2013-08-31T17:15:00Z
-image: /img/bangsatkau.jpg
+image: /img/bangsatkau.webp
 title: Stress Away
 url: /stress-away/
 ---

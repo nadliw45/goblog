@@ -3,7 +3,7 @@ author: Redaksi
 tags:
 - Note
 date: 2013-11-20T02:35:00Z
-image: /wp-content/uploads/2013/11/6a3c8-building-ceiling-classroom-373488.jpg
+image: /wp-content/uploads/2013/11/6a3c8-building-ceiling-classroom-373488.webp
 title: Cerita di jam siang
 url: /cerita-di-jam-siang/
 ---

@@ -5,8 +5,6 @@ noauthor = true
 share = false
 title = "PGP PubKey"
 type = "page"
-[menu.main]
-weight = 11
 
 +++
     -----BEGIN PGP PUBLIC KEY BLOCK-----

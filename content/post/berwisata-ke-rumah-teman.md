@@ -3,7 +3,7 @@ author: Redaksi
 tags:
 - Note
 date: 2013-08-14T16:16:00Z
-image: /wp-content/uploads/2013/08/8ac50-eabf0-4148612_20130813091849.jpg
+image: /wp-content/uploads/2013/08/8ac50-eabf0-4148612_20130813091849.webp
 title: Berwisata ke rumah teman
 url: /berwisata-ke-rumah-teman/
 ---

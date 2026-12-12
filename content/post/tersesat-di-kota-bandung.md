@@ -3,7 +3,7 @@ author: Redaksi
 tags:
 - Travel
 date: 2014-09-28T15:36:00Z
-image: /wp-content/uploads/2014/09/3ebfa-46249-foto0471.jpg
+image: /wp-content/uploads/2014/09/3ebfa-46249-foto0471.webp
 title: Tersesat Di Kota Bandung
 url: /tersesat-di-kota-bandung/
 ---
@@ -18,11 +18,11 @@ Setelah udah pada kumpul langsung berangkat naik bus damri dengan ongkos anak ma
 
 Niat turun di kimia farma, kita kelewatan jadi turun di halte asia-afrika jadi lumayan jalan dulu menuju musium konferensi asia-afrika, dan akhirnya sampe juga sih.
 
-![](/wp-content/uploads/2014/09/28729-6ceb3-foto0400.jpg)
+![](/wp-content/uploads/2014/09/28729-6ceb3-foto0400.webp)
 
 Setelah sampe di depan musium konferensi asia-afrika, langsung masuk tanpa basa-basi tentunya gratis brow, abis masuk gue langsung selpi sama bung karno jarang-jarang ada orang yang bisa selpi sama bapak proklamator 😀
 
-![](/wp-content/uploads/2014/09/db306-2e8d7-foto0517.jpg)
+![](/wp-content/uploads/2014/09/db306-2e8d7-foto0517.webp)
 
 Habis keliling musium sampe bolak-balik terus, gue sama temen-temen mutusin buat melanjutkan perjalanan ke jalan braga yang katanya tempatnya kaya di luar negeri, ini mah katanya.
 

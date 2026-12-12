@@ -1,13 +1,7 @@
----
-_template: post
----
-
-
-
 +++
 author = "Redaksi"
 date = 2022-01-01T05:00:00.000Z
-image = "/gambar/pexels-photo-1766604.jpeg"
+image = "/gambar/pexels-photo-1766604.webp"
 tags = [ "note" ]
 title = "Menulis Itu Melelahkan"
 +++

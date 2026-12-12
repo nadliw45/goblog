@@ -3,7 +3,7 @@ author: Redaksi
 tags:
 - Note
 date: 2013-09-21T08:18:00Z
-image: /wp-content/uploads/2013/11/9ace6-antique-blog-blogger-1898254.jpg
+image: /wp-content/uploads/2013/11/9ace6-antique-blog-blogger-1898254.webp
 title: Puisi karya Gue
 url: /puisi-karya-gue/
 ---

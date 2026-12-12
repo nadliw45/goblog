@@ -3,7 +3,7 @@ author: Redaksi
 date: 2019-04-20T23:30:00Z
 tags:
 - cerpen
-image: /img/cb584-dan-truong-1480334-unsplash.jpg
+image: /img/cb584-dan-truong-1480334-unsplash.webp
 title: Tidur dan Bandrek
 url: /tidur-dan-bandrek/
 ---

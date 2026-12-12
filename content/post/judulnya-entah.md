@@ -3,7 +3,7 @@ author: Redaksi
 tags:
 - Share
 date: 2019-03-05T06:24:00Z
-image: /img/a67a0-anita-austvika-1482622-unsplash.jpg
+image: /img/a67a0-anita-austvika-1482622-unsplash.webp
 title: Judulnya Entah
 url: /judulnya-entah/
 wps_subtitle:
@@ -16,4 +16,4 @@ sudah hampir setahun lebih saya tidak menulis di blog ini, rasanya ingin sedikit
 
 entah saya tidak tahu mau dibawa kemana hidupku ini, saya mencoba mengumpulkan harapan-harapan yang masih terpikirkan di kepala, perut ku mulai lapar dan kebetulan teman satu kosan datang membawa makanan, sepertinya sampai disini dulu saya berkeluh kesah, mungkin sehabis makan saya akan mencoba untuk kembali melihat dunia untuk kedepannya.
 
-Baja Juga! [Tentang Umur](https://wildanfauzy.com/sudah-16th-kumelangkah/)
+Baja Juga! [Tentang Umur](https://wildan.fauzy.eu.org/sudah-16th-kumelangkah/)

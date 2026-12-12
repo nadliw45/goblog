@@ -3,7 +3,7 @@ author: Redaksi
 tags:
 - Share
 date: 2013-11-28T14:30:00Z
-image: /wp-content/uploads/2013/11/9ace6-antique-blog-blogger-1898254.jpg
+image: /wp-content/uploads/2013/11/9ace6-antique-blog-blogger-1898254.webp
 title: Ngeblog lewat hp? Why Not!!
 url: /ngeblog-lewat-hp-why-not/
 ---

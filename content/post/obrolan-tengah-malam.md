@@ -1,7 +1,7 @@
 +++
 author = "WilFauzy"
 date = 2021-02-23T20:35:00Z
-image = "/img/pexels-christina-morillo-1181268.jpg"
+image = "/img/pexels-christina-morillo-1181268.webp"
 tags = ["bacotan"]
 title = "Obrolan Tengah Malam"
 
@@ -16,13 +16,13 @@ Melihat ke cermin kumis sama jenggot sudah berwarna merah saja, kenapa engga sek
 
 Namun dipikir-pikir kaya kurang keren aja, enggak berasa lebih muda aja gitu, akhirnya lanjut potong kali ini dengan cukuran kumis biar gundul nih kumis, biar berasa lebih muda aja. 
 
-![](/img/20210217_144212.jpg)
+![](/img/20210217_144212.webp)
 
 Namun satu hari kemudian muncul jerawat di dagu seperti biasanya kalo dipotong sampe abis si jenggot, entah apa penyebabnya, kayaknya sih sensitif mirip pantat bayi. 
 
 Cepet banget gedenya kayaknya bukan jerawat lagi deh tapi bisul dari bentuknya enggak tau dah, males juga kalo dipikir. 
 
-![](/img/20210212_213332.jpg)
+![](/img/20210212_213332.webp)
 
 Tapi kalo dipikir jadi enggak bisa tidur, sudah jam tiga malam enggak bisa tidur, kalo dipaksa tidur pun malah enggak enak, akhirnya ke luar rumah untuk berkunjung ke warung, membeli satu bungkus rokok surya dan minuman dingin. 
 

@@ -3,18 +3,18 @@ author: pemuda malkis
 tags:
 - Share
 date: 2020-07-04T21:30:57Z
-image: /wp-content/uploads/2020/07/Quic-Cloud-Content-Delivery-Network-Gratis.png
+image: /wp-content/uploads/2020/07/Quic-Cloud-Content-Delivery-Network-Gratis.webp
 title: Menggabungkan Quic Cloud dengan Cloudflare
 url: /menggabungkan-quic-cloud-dengan-cloudflare/
 ---
 
-**Wildanfauzy.com &#8211;** Setelah kemarin menggunakan full dari quic cloud dan meninggalkan cloudflare, masalah datang secara teratur, untuk memverifikasi cname quic cloud harus menggunakan root domain, dimana hal tersebut akan mengalami error karena SOA domain.
+**Wildan.fauzy.eu.org &#8211;** Setelah kemarin menggunakan full dari quic cloud dan meninggalkan cloudflare, masalah datang secara teratur, untuk memverifikasi cname quic cloud harus menggunakan root domain, dimana hal tersebut akan mengalami error karena SOA domain.
 
 Cara termudah jika ada masalah dengan root domain adalah menggunakan www atau subdomain, tentu hal sebut merubah domain alias dari yang sudah terbiasa menggunakan naked domain, cara kedua dengan cname flattening, harus menggunakan layanan dns manager pihak ketiga.
 
 Mengubah nameserver kembali dengan ns milik cloudflare dan akhirnya bisa dengan cname flattening, pada akhirnya tidak bisa benar-benar lepas dengan cloudflare yhahaha.
 
-![](/wp-content/uploads/2020/09/cname-flattening-cloudflare.png)
+![](/wp-content/uploads/2020/09/cname-flattening-cloudflare.webp)
 
 Pertama membuat pengaturan baru di dns manager, mengatur origin ip server, dan menambah cname di root domain dengan cname quic cloud, jika menggunakan domain alias tambahkan juga cname untuk www agar tidak ada masalah dengan origin ip, untuk lebih lanjut bisa membaca <a rel="noreferrer noopener" href="https://docs.litespeedtech.com/products/lscdn/onboarding/#step3-configure-dns-records-and-verify" target="_blank">disini</a>
 

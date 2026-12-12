@@ -3,7 +3,7 @@ author: Redaksi
 tags:
 - Note
 date: 2015-04-18T06:39:00Z
-image: /wp-content/uploads/2015/04/e62e9-021ce-ptdc0006.jpg
+image: /wp-content/uploads/2015/04/e62e9-021ce-ptdc0006.webp
 title: Sepedaku yang malang
 url: /sepedaku-yang-malang/
 ---
@@ -16,7 +16,7 @@ Gue cek dan ternyata rantai sepeda masuk ke ban dan jari-jari copot satu, akhirn
 
 Pas sampe bengkel ternyata tutup apis banget gue, dari pada tambah malang gue pulang aja ke habitat langsung skip aja ceritanya bengkelnya udah buka dan sepeda gue mulai dibedah sama tukang bengkel, ternyata gear juga kena bukan rd doang
 
-![](/wp-content/uploads/2015/04/e62e9-021ce-ptdc0006.jpg)
+![](/wp-content/uploads/2015/04/e62e9-021ce-ptdc0006.webp)
 
 Sambil nunggu sepeda kesayangan gue dirukyah gue nongkrong di bengkel sambil mengamati perbatasan kota bandung yang semakin hari semakin macet dan tentunya sambil menyeruput kopi dan asap putih dalam keadaan santai gue memperhatikan apa yang dilakukan tukang bengkel.
 

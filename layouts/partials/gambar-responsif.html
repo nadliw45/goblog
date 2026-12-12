@@ -1,0 +1,24 @@
+{{- /* Gambar responsif WebP via Hugo Pipes; src tetap URL asli (SEO/URL lama aman). */ -}}
+{{- $src := .src -}}
+{{- $alt := .alt | default "" -}}
+{{- $sizes := .sizes | default "100vw" -}}
+{{- $loading := .loading | default "lazy" -}}
+{{- $widths := .widths | default (slice 480 800 1200) -}}
+{{- $path := strings.TrimPrefix "/" $src -}}
+{{- $res := resources.Get $path -}}
+{{- if and $res (in (slice "jpg" "jpeg" "png" "webp") (lower (strings.TrimPrefix "." (path.Ext $path)))) -}}
+  {{- $srcset := slice -}}
+  {{- range $widths -}}
+    {{- if lt . $res.Width -}}
+      {{- $v := $res.Resize (printf "%dx webp q80" .) -}}
+      {{- $srcset = $srcset | append (printf "%s %dw" $v.RelPermalink .) -}}
+    {{- end -}}
+  {{- end -}}
+  {{- if $srcset -}}
+<img src="{{ $src | relURL }}" srcset="{{ delimit $srcset ", " }}" sizes="{{ $sizes }}" alt="{{ $alt }}" width="{{ $res.Width }}" height="{{ $res.Height }}" loading="{{ $loading }}" decoding="async" />
+  {{- else -}}
+<img src="{{ $src | relURL }}" alt="{{ $alt }}" width="{{ $res.Width }}" height="{{ $res.Height }}" loading="{{ $loading }}" decoding="async" />
+  {{- end -}}
+{{- else -}}
+<img src="{{ $src | relURL }}" alt="{{ $alt }}" loading="{{ $loading }}" decoding="async" />
+{{- end -}}

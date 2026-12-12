@@ -3,7 +3,7 @@ author: Redaksi
 tags:
 - Share
 date: 2025-01-29T08:50:16Z
-image: /img/6d948-coffee-cup-working-happy.jpg
+image: /img/6d948-coffee-cup-working-happy.webp
 title: Saat Hidup Terasa Tidak Lucu, Tapi Kita Tertawa Saja
 url: /absurditas
 draft: true

@@ -1,15 +1,8 @@
----
-_template: post
----
-
-
-
-
 +++
 author = "pemuda malkis"
 date = 2021-05-04T04:15:00.000Z
-draft = true
-image = "/gambar/learn-android-development.jpg"
+draft = false
+image = "/gambar/learn-android-development.webp"
 tags = [ "share" ]
 title = "Paket Ngoprek dengan Hp Poco X3 Root"
 +++
@@ -30,7 +23,7 @@ ada beberapa tool atau alat setelah unlock bootloader dan root, diantaranya.
 
 Setelah unlock bootloader dan memgganti rom tidak lengkap rasanya kalau hp xiaomi poco x3 ini tidak diroot, saya menggunakan versi magisk 24.3
 
-![](/gambar/screenshot_20220504-104549-2.jpg)
+![](/gambar/screenshot_20220504-104549-2.webp)
 
 Jangan lupa aktifkan hide magisk jika ingin menggunakan aplikasi perbankan dan pasang module host systemless untuk adblock. 
 
@@ -38,7 +31,7 @@ Jangan lupa aktifkan hide magisk jika ingin menggunakan aplikasi perbankan dan p
 
 Aplikasi ini open source, memblokir iklan secara menyeluruh ke dalam sistem sampai ke akar-akarnya 
 
-![](/gambar/screenshot_20220504-104458-2.jpg)
+![](/gambar/screenshot_20220504-104458-2.webp)
 
 Pemblokir iklan ini mampu membasmi iklan dan tracking ke dalam systemless jangan lupa aktifkan root based adblocker dan memasang sertifikat dari aplikasi adaways. 
 
@@ -46,16 +39,16 @@ Pemblokir iklan ini mampu membasmi iklan dan tracking ke dalam systemless jangan
 
 Aplikasi ini kegunaannya sangat banyak selain untuk membackup kernel dan mengganti kernel juga dapat untuk mengoprek masalah cpu dan gpu agar menghemat baterai dan juga memaksimalkan performa dari hp poco x3 nfc ini 
 
-![](/gambar/screenshot_20220504-104508-2.jpg)
+![](/gambar/screenshot_20220504-104508-2.webp)
 
 ## YouTube vanced manager
 
 Terakhir tidak lupa aplikasi yang sangat sering dibuka yaitu youtube namun iklan sangat menggangu dan juga banyak fitur premium bisa digunakan di aplikasi ini
 
-![](/gambar/screenshot_20220504-104609-2.jpg)
+![](/gambar/screenshot_20220504-104609-2.webp)
 
 Walaupun aplikasi resmi vanced sudah wafat gara2 ditegur sama yang punya youtubenya namun mati satu tumbuh seribu, ada developer yang meneruskannya yaitu projek arya. 
 
 Mungkin sekian dulu tentang masalah mengontak ngatik hp murah sejuta umat ini. 
 
-Semua file-file diatas sudah kami rangkum dan kalian bisa mendonwload semuanya di [root.wildanfauzy.com](https://root.wildanfauzy.com "alat tempur rooting poco x3")
+Semua file-file diatas sudah kami rangkum dan kalian bisa mendonwload semuanya di [root.wildan.fauzy.eu.org](https://root.wildan.fauzy.eu.org "alat tempur rooting poco x3")

@@ -3,8 +3,8 @@ author: Redaksi
 tags:
 - Cerita Pendek
 date: 2020-10-01T23:04:46Z
-guid: https://wildanfauzy.com/kodok-masuk-tanpa-permisi/
-image: /wp-content/uploads/2020/10/hujan-dan-jendela.jpg
+guid: https://wildan.fauzy.eu.org/kodok-masuk-tanpa-permisi/
+image: /wp-content/uploads/2020/10/hujan-dan-jendela.webp
 header-mask: 0.4
 id: 8339
 title: Kodok Masuk Tanpa Permisi

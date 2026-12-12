@@ -3,7 +3,7 @@ author: Redaksi
 tags:
 - Travel
 date: 2015-04-25T19:48:00Z
-image: /wp-content/uploads/2015/04/3d040-09fbc-10785104_380901802068097_466306943_n.jpg
+image: /wp-content/uploads/2015/04/3d040-09fbc-10785104_380901802068097_466306943_n.webp
 title: Melihat Kota Bandung dari ketinggian
 url: /melihat-kota-bandung-dari-ketinggian/
 ---
@@ -16,6 +16,6 @@ Oke ceritanya sampe di alun-alun, gue turun dari damri dengan suasana ngantuk ka
 
 Setelah gue nunggu pintu lift terbuka sampe jenggot gue tumbuh, setelah masuk lift gue degdegan men, takut liftnya mati karna gue tanya sama penjaga lift yang lagi mengisi tts, katanya ada 19 lantai geblek tinggi juga, dengan sabar gue menunggu lift sampe terbuka pintunya terbuka, setelah terbuka gue disambut sama orang yang mau turun dari menara, setelah sampe atas menara guepun _melihat kota bandung dari ketinggian._
 
-![](//wp-content/uploads/2015/04/02c19-0ee7b-img-20141116-00581.jpg)
+![](//wp-content/uploads/2015/04/02c19-0ee7b-img-20141116-00581.webp)
 
 Akhirnya gue pun bisa melihat kota bandung dari ketinggian, mau tau apa yang gue liat dari atas menara masjid raya bandung silakan dilihat poto dibawah ini. &nbsp; Setelah puas diatas menara akhirnya kita turun dari menara dengan cara terjun ini boongan :D, ceritanya udah turun dari menara, kita mutusin buat nyantai dulu di mesjid raya sambil nunggu adzan dzuhur berkumandang, mata guepun mulai mengantuk-ngantuk tetap suara dari speaker membangunkan diri ini, yaitu suara adzan berkumandang akhirnya gue solat dulu setelah solat gue dan temen pulang kosannya dengan menggunakan damri lagi, wassalam.

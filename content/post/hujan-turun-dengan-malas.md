@@ -1,7 +1,7 @@
 +++
 author = "Redaksi"
 date = 2021-02-15T10:00:00Z
-image = "/img/unsplash-image-3.jpg"
+image = "/img/unsplash-image-3.webp"
 tags = ["note"]
 title = "Hujan Turun Dengan Malas"
 
@@ -10,7 +10,7 @@ Apa yang akan dikatakan oleh hujan kalau malas untuk jatuh ke bumi, sedangkan ta
 
 Setidaknya masih ada hujan turun hari ini, walaupun hanya beberapa detik melewat lalu pergi lagi sepertinya tidak punya sopan santun saja. 
 
-![](/img/unsplash-image-9.jpg)
+![](/img/unsplash-image-9.webp)
 
 Selepas hujan turun dengan malas ada saja binatang yang berbondong-bondong untuk mencari tempat yang kering dan hangat. 
 
@@ -18,7 +18,7 @@ Keluarga kucing, ibu kucing tanpa suami dan keempat anaknya kembali lagi tinggal
 
 Namun sekali lagi tinggal di bawah pohon bagi keluarga kucing tidak nyaman apalagi ditambah hujan turun, tetapi hal yang bikin kesel adalah ketika anak kucing itu.. 
 
-![](/img/img_20210106_232233.jpg)
+![](/img/img_20210106_232233.webp)
 
 Kencing sembarangan dari atas atap, sedangkan saya sedang asik rebahan di ruang tengah, otomatis muka yang belum mandi ini terpaksa harus disiram oleh air kencing anak kucing yang tidak punya tata krama. 
 

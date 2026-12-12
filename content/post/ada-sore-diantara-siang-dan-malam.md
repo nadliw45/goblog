@@ -3,7 +3,7 @@ author: Redaksi
 tags:
 - Note
 date: 2020-01-02T22:43:53Z
-image: /img/unsplash-image-10.jpg
+image: /img/unsplash-image-10.webp
 title: Ada Sore di Antara Siang dan Malam
 url: /ada-sore-diantara-siang-dan-malam/
 ---

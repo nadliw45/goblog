@@ -3,7 +3,7 @@ author: Redaksi
 tags:
 - Note
 date: 2013-07-08T09:08:00Z
-guid: https://wildanfauzy.com/index.php/2013/07/08/kebiasaan-di-bulan-puasa/
+guid: https://wildan.fauzy.eu.org/index.php/2013/07/08/kebiasaan-di-bulan-puasa/
 id: 97
 nb_of_words:
 - "344.66666666667"

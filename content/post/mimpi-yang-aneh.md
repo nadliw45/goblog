@@ -1,7 +1,7 @@
 +++
 author = "WilFauzy"
 date = 2021-12-05T16:00:00Z
-image = "/img/pexels-p-c-1735658_y5ui1a.jpg"
+image = "/img/pexels-p-c-1735658_y5ui1a.webp"
 tags = ["note"]
 title = "Mimpi yang Aneh"
 

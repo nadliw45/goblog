@@ -1,0 +1,82 @@
+<div class="read-progress" id="readProgress" aria-hidden="true"></div>
+<script>
+(function(){
+  var slug={{ trim .RelPermalink "/" | jsonify | safeJS }};
+  var title={{ .Title | jsonify | safeJS }};
+  var date={{ .Date.Format "2006-01-02" | jsonify | safeJS }};
+
+  /* progress bar baca */
+  var bar=document.getElementById("readProgress");
+  var content=document.querySelector(".article-content");
+  function onScroll(){
+    if(!content){return;}
+    var r=content.getBoundingClientRect();
+    var total=content.offsetHeight-window.innerHeight;
+    var done=Math.min(Math.max(-r.top,0),Math.max(total,1));
+    bar.style.width=(total>0?(done/total*100):100)+"%";
+  }
+  window.addEventListener("scroll",onScroll,{passive:true});
+  window.addEventListener("resize",onScroll);
+  onScroll();
+
+  /* simpan artikel */
+  var KEY="goblog-simpan-v1";
+  /* bersihkan simpanan lama yang slug/title/date-nya berkuotasi ganda */
+  function bersih(v){v=String(v==null?"":v).trim();while(v.length>1&&v.charAt(0)==='"'&&v.charAt(v.length-1)==='"'){v=v.slice(1,-1).trim();}return v;}
+  function loadSaved(){
+    var list;
+    try{list=JSON.parse(localStorage.getItem(KEY))||[];}catch(e){return[];}
+    var kotor=false, hasil=[];
+    list.forEach(function(x){
+      if(!x)return;
+      var s=bersih(x.slug).replace(/^\/+|\/+$/g,"");
+      if(!s)return;
+      if(s!==x.slug||bersih(x.title)!==x.title||bersih(x.date)!==x.date)kotor=true;
+      if(hasil.some(function(y){return y.slug===s;})){kotor=true;return;}
+      hasil.push({slug:s,title:bersih(x.title),date:bersih(x.date)});
+    });
+    if(kotor){try{localStorage.setItem(KEY,JSON.stringify(hasil));}catch(e){}}
+    return hasil;
+  }
+  var saveBtn=document.getElementById("saveBtn");
+  var saveLabel=document.getElementById("saveLabel");
+  function refreshSave(){
+    var ada=loadSaved().some(function(x){return x.slug===slug;});
+    saveLabel.textContent=ada?"Tersimpan":"Simpan";
+    saveBtn.setAttribute("aria-pressed",ada?"true":"false");
+    saveBtn.classList.toggle("saved",ada);
+  }
+  if(saveBtn){
+    refreshSave();
+    saveBtn.addEventListener("click",function(){
+      var list=loadSaved();
+      if(list.some(function(x){return x.slug===slug;})){
+        list=list.filter(function(x){return x.slug!==slug;});
+      }else{
+        list.unshift({slug:slug,title:title,date:date});
+      }
+      try{localStorage.setItem(KEY,JSON.stringify(list));}catch(e){}
+      refreshSave();
+    });
+  }
+
+  /* ukuran huruf */
+  var FKEY="goblog-font-v1", MIN=16, MAX=22, DEF=18.5;
+  function applyFont(px){
+    if(content){content.style.fontSize=px+"px";}
+  }
+  var font=DEF;
+  try{font=parseFloat(localStorage.getItem(FKEY))||DEF;}catch(e){}
+  font=Math.min(MAX,Math.max(MIN,font));
+  applyFont(font);
+  function stepFont(d){
+    font=Math.min(MAX,Math.max(MIN,Math.round((font+d)*2)/2));
+    applyFont(font);
+    try{localStorage.setItem(FKEY,String(font));}catch(e){}
+  }
+  var fd=document.getElementById("fontDown"), fu=document.getElementById("fontUp");
+  if(fd)fd.addEventListener("click",function(){stepFont(-1);});
+  if(fu)fu.addEventListener("click",function(){stepFont(1);});
+
+})();
+</script>

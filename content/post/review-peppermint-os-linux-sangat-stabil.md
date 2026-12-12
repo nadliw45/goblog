@@ -2,7 +2,7 @@
 author: Linux Mania
 catalog: true
 date: 2021-01-07T13:11:00Z
-image: /img/default-desktop.jpg
+image: /img/default-desktop.webp
 header-mask: "0.4"
 tags:
 - peppermintos
@@ -17,13 +17,13 @@ Satu alasannya adalah peppermint berbasis dari ubuntu lts yang sudah terjamin st
 
 ## File manager Nemo
 
-![](https://wildanfauzy.com/img/9_blue_theme.jpg)
+![](https://wildan.fauzy.eu.org/img/9_blue_theme.webp)
 
 Hal yang menarik lainnya adalah tampilan default yang sudah sangat cantik efek blur di aplikasi background membuat lebih estetik, desktop environment xfce menjadi bawaan dan tentunya aplikasi bawaan yang sudah dioptimalkan seperti file manager nemo yang stabil dari cinnamon. 
 
 ## Instegrasi Web Aplikasi Ice Box
 
-![](https://wildanfauzy.com/img/12_software_managers.jpg)
+![](https://wildan.fauzy.eu.org/img/12_software_managers.webp)
 
 Tidak kalah menarik adalah integrasi aplikasi berbasis web dengan aplikasi manajemen yang disebut "Ice" langsung terintegrasi dengan aplikasi menu sistem, membuatnya seperti aplikasi yang diinstal secara konvensional. 
 
@@ -41,10 +41,10 @@ Masih ada dukungan untuk desktop 32 bit, dimana sebagian distro linux sudah mula
 
 ## Kustomisasi Tampilan Desktop 
 
-![](https://wildanfauzy.com/img/3_more_defaults.jpg)
+![](https://wildan.fauzy.eu.org/img/3_more_defaults.webp)
 
 Tampilan default sudah sangat cantik dengan tema arch dan icon papirus, cuma menurut saya pribadi wallpaper yang kurang enak dipandang mata saja wkwkwk sesuai selera sih, menggunakan desktop environment gabungan dari berbagai DE menjadikan peppermint os sangat unik, tapi masih bisa dikustom seperti tampilan macos dengan memasang plank dok dan plugins vala appmenu. 
 
-Jika ingin memasang tema dan icons kesukaan kalian bisa install lewat folder .icons dan .themes lalu pilih di pengaturan tampilan kurang lebih seperti [mempercantik tampilan xubuntu](https://wildanfauzy.com/mempercantik-tampilan-linux-xubuntu-20-04/ "merubah tampilan linux "). 
+Jika ingin memasang tema dan icons kesukaan kalian bisa install lewat folder .icons dan .themes lalu pilih di pengaturan tampilan kurang lebih seperti [mempercantik tampilan xubuntu](https://wildan.fauzy.eu.org/mempercantik-tampilan-linux-xubuntu-20-04/ "merubah tampilan linux "). 
 
 Jika Kalian tertarik dengan peppermintos 10 Respin bisa kunjungi halaman websitenya [Peppermintos.com](https://peppermintos.com/ "papermint os linux ") tersedia pilihan 64 bit dan 32 bit untuk laptop kentang kalian xixixixi. 

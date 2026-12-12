@@ -3,8 +3,8 @@ author: needhugpls
 tags:
 - NSFW
 date: 2020-08-22T01:57:12Z
-guid: https://wildanfauzy.com/?p=7179
-image: /wp-content/uploads/2020/08/pexelsphoto1450155-scaled.jpeg
+guid: https://wildan.fauzy.eu.org/?p=7179
+image: /wp-content/uploads/2020/08/pexelsphoto1450155-scaled.webp
 header-mask: 0.4
 id: 7179
 title: Malam Pertama

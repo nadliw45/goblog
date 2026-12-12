@@ -1,13 +1,7 @@
----
-_template: post
----
-
-
-
 +++
 author = "WilFauzy"
 date = 2022-02-27T20:25:00.000Z
-image = "/gambar/pexels-karolina-grabowska-6660783.jpg"
+image = "/gambar/pexels-karolina-grabowska-6660783.webp"
 tags = [ "cerpen" ]
 title = "Tikus"
 +++
@@ -24,14 +18,14 @@ Pernah sesekali kesal minyak goreng di penggorengan jatuh dan bekas minyak berce
 
 Perjalanan terjaga di malam hari memberikan pengetahuan baru ada dua jenis tikus yang saya temui, pertama tikus yang ukurannya lumayan besar cenderung pemalu karena ketika kita bertatapan dia langsung kabur.
 
-![](/gambar/20220228_020624.jpg)
+![](/gambar/20220228_020624.webp)
 
 Jenis kedua tikus yang kecil cenderung menyebalkan karena bersembunyi di lemari piring atau lemari buku, bersembunyi tidak ada suara namun sesekali berisik.
 
-![](/gambar/20221112_014602.jpg)
+![](/gambar/20221112_014602.webp)
 
 Hal yang membuat murka ketika mereka berak sembarangan, tainya seperti coklat ceres hitam kecil-kecil namun baunya bukan main.
 
-![](/gambar/20221112_014605.jpg)
+![](/gambar/20221112_014605.webp)
 
 Setidaknya begadang selalu ada yang menemani beberapa ekor tikus yang kelaparan, tapi mereka goblok sudah tau tidak ada makanan tapi masih betah di rumah ini.

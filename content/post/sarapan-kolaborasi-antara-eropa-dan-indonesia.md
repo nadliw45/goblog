@@ -4,7 +4,7 @@ tags:
 - Share
 date: 2015-03-09T01:09:00Z
 title: Sarapan Kolaborasi Antara Eropa dan Indonesia
-image: /wp-content/uploads/2015/03/1eb33-fdfe9-kolaborasi.jpg
+image: /wp-content/uploads/2015/03/1eb33-fdfe9-kolaborasi.webp
 ---
 
 Kembali lagi di jakoblog, di pagi yang cerah ini mentari menghampiri begitu juga cacing-cacing yang mendiami perutku ini, menari-nari untuk dikasihi, seperti biasanya gue selalu sarapan di pagi hari dengan menu yang selalu sama setiap harinya.

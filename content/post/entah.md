@@ -1,7 +1,7 @@
 +++
 author = "Redaksi"
 date = 2021-10-17T18:00:00Z
-image = "/img/pexels-pixabay-262488_ogaddw.jpg"
+image = "/img/pexels-pixabay-262488_ogaddw.webp"
 tags = ["note"]
 title = "Entah"
 

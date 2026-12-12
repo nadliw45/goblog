@@ -3,8 +3,8 @@ author: WilFauzy
 tags:
 - Note
 date: 2020-08-18T20:04:07Z
-guid: https://wildanfauzy.com/?p=7079
-image: /wp-content/uploads/2020/08/menulis-novel.jpg
+guid: https://wildan.fauzy.eu.org/?p=7079
+image: /wp-content/uploads/2020/08/menulis-novel.webp
 header-mask: 0.4
 id: 7079
 snax_approval_data:

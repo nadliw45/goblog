@@ -1,7 +1,7 @@
 ---
 author: smolcomrade
 date: 2020-07-28T19:39:49Z
-image: /wp-content/uploads/2020/07/pexelsphoto1105191-scaled.jpeg
+image: /wp-content/uploads/2020/07/pexelsphoto1105191-scaled.webp
 tags:
 - cerpen
 title: Kapan?

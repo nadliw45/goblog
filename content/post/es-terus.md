@@ -3,8 +3,8 @@ author: WilFauzy
 tags:
 - WOW
 date: 2020-08-10T15:58:44Z
-guid: https://wildanfauzy.com/?p=6841
-image: /wp-content/uploads/2020/08/pexels-min-an-749102.jpg
+guid: https://wildan.fauzy.eu.org/?p=6841
+image: /wp-content/uploads/2020/08/pexels-min-an-749102.webp
 header-mask: 0.4
 id: 6841
 snax_approval_data:

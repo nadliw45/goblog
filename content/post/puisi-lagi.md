@@ -3,7 +3,7 @@ author: Redaksi
 tags:
 - Note
 date: 2013-10-17T06:42:00Z
-image: /wp-content/uploads/2013/12/880ea-christmas-christmas-decoration-christmas-tree-1531670.jpg
+image: /wp-content/uploads/2013/12/880ea-christmas-christmas-decoration-christmas-tree-1531670.webp
 title: Puisi lagi
 url: /puisi-lagi/
 ---

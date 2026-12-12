@@ -1,7 +1,7 @@
 ---
 author: WIlFauzy
 date: 2020-01-19T12:00:00Z
-image: /img/hujan-di-malam-hari.jpeg
+image: /img/hujan-di-malam-hari.webp
 tags:
 - cerpen
 title: Hujan di Malam Hari

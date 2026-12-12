@@ -1,7 +1,6 @@
 ---
 author: redaksi
-tags:
-- 
+tags: []
 date: 
 image: /gambar/
 title: 

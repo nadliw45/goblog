@@ -2,8 +2,8 @@
 author: pemuda malkis
 catalog: true
 date: 2020-11-23T00:53:44Z
-guid: https://wildanfauzy.com/?p=8647
-image: /wp-content/uploads/2020/11/bulk-redirect.png
+guid: https://wildan.fauzy.eu.org/?p=8647
+image: /wp-content/uploads/2020/11/bulk-redirect.webp
 header-mask: "0.4"
 id: 8647
 tags:
@@ -66,7 +66,7 @@ Mengganti ssl menjadi flexsibel, agar tidak mendapatkan peringatan too many redi
 
 Selanjutnya membuat workers dengan kode diatas tadi jika sudah kembali ke menu workers dan tambahkan add route, tidak lupa tambahkan parameter /* diakhir domain seperti ini.
 
-![](https://i0.wp.com/wildanfauzy.com/wp-content/uploads/2020/11/redirect.png?resize=768%2C432&ssl=1)
+![](https://i0.wp.com/wildan.fauzy.eu.org/wp-content/uploads/2020/11/redirect.webp?resize=768%2C432&ssl=1)
 
 Setelah berhasil menambahkan route domain dengan workers, selanjutnya clear cache di cloudflare biar enggak ada cache yang tersisa, hasilnya jika mengakses sebuah postingan seperti alamat domainlama.com/membuat-anak akan otomatis ke redirect ke domainbaru.com/membuat-anak.
 

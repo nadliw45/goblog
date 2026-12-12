@@ -5,7 +5,7 @@ tags:
 - Buku
 - Rekomendasi
 date: 2026-12-08T10:32:00+07:00
-image: /gambar/5-buku-filsafat-untuk-pemula.png
+image: /gambar/5-buku-filsafat-untuk-pemula.webp
 title: 5 Buku Filsafat untuk Pemula dari Koleksi PerpusDigital
 draft: false
 url: /5-buku-filsafat-untuk-pemula

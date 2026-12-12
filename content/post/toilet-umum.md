@@ -1,7 +1,7 @@
 ---
 author: WilFauzy
 date: 2020-09-19T03:28:35Z
-image: /wp-content/uploads/2020/09/toilet-umum.jpg
+image: /wp-content/uploads/2020/09/toilet-umum.webp
 tags:
 - cerpen
 title: (Cerpen) Toilet Umum

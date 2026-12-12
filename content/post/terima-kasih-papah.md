@@ -3,7 +3,7 @@ author: Redaksi
 tags:
 - Note
 date: 2019-04-16T05:11:00Z
-image: /img/a67a0-anita-austvika-1482622-unsplash.jpg
+image: /img/a67a0-anita-austvika-1482622-unsplash.webp
 title: Terima Kasih, Papah.
 url: /terima-kasih-papah/
 ---

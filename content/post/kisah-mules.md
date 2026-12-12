@@ -1,9 +1,7 @@
 ---
 author: Redaksi
-tags:
-- Note
 date: 2020-07-07T21:58:49Z
-image: /wp-content/uploads/2020/07/pexels-photo-3958561.jpeg
+image: /wp-content/uploads/2020/07/pexels-photo-3958561.webp
 tags:
 - boker
 - mules
@@ -11,7 +9,7 @@ title: Kisah Mules
 url: /kisah-mules/
 ---
 
-**Wildanfauzy.com** &#8211; Bangun pagi sebuah keajaiban dunia, tidak seperti hari biasanya bangun pada jam sembilan atau lebih, tidak ada namanya bangun pagi ketika di rumah, bukan karena begadang, tidur habis isya pun masih bangun siang.
+**Wildan.fauzy.eu.org** &#8211; Bangun pagi sebuah keajaiban dunia, tidak seperti hari biasanya bangun pada jam sembilan atau lebih, tidak ada namanya bangun pagi ketika di rumah, bukan karena begadang, tidur habis isya pun masih bangun siang.
 
 Keajaiban datang, pagi tadi bangun tidur tepat jam lima, padahal semalam tidak bisa tidur, semua gara-gara perut yang tidak beres, rasanya seperti dililit ular piton yang sedang bunting sembilan bulan, boker pun seperti pertumbuhan ekonomi Indonesia, keluar sedikit-dikit.
 

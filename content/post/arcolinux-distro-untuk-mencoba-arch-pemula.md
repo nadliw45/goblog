@@ -2,7 +2,7 @@
 author: Linux Mania
 catalog: true
 date: 2021-01-28T23:30:00Z
-image: /img/terminal.png
+image: /img/terminal.webp
 header-mask: "0.4"
 tags:
 - arcolinux
@@ -44,7 +44,7 @@ Dukunagan eufi bagi 64bit bisa, namun perlu ada catatan untuk memasang arcolinux
 
 ## Terminal khas arch
 
-![](https://i0.wp.com/wildanfauzy.com/img/arcolinux.png)
+![](https://i0.wp.com/wildan.fauzy.eu.org/img/arcolinux.webp)
 
 Setelah berhasil memasang arcolinux ke mesin kalian, maka selanjutnya mengupdate repostory dan mengupgrade paket aplikasi ke versi terbaru dengan perintah berikut;
 
@@ -54,7 +54,7 @@ Ciri khas dari arch adalah ketika memasang aplikasi dari terminal adalah loading
 
 ## Toko Aplikasi Pamac
 
-![](https://i0.wp.com/wildanfauzy.com/img/store.png)
+![](https://i0.wp.com/wildan.fauzy.eu.org/img/store.webp)
 
 Sama halnya dengan manjaro, di arcolinux sudah tersedia toko aplikasi pamac, bagi kalian yang ingin memasang aplikasi lewat store tanpa ribet-ribet mengetik perintah di terminal.
 
@@ -62,7 +62,7 @@ Banya dukungan aplikasi seperti dari AUR versi stabil dan unstabil, serta tersed
 
 ## Tweak tool
 
-![](https://i0.wp.com/wildanfauzy.com/img/tweak.png)
+![](https://i0.wp.com/wildan.fauzy.eu.org/img/tweak.webp)
 
 Bagi kalian yang suka mengotak-atik tampilan desktop menjadi berbagai bentuk, disini tersedia arcolinux tweak tool, untuk mengubah berbagai kustumisasi tampilan desktop linux kalian, seperti.
 
@@ -75,7 +75,7 @@ Bagi kalian yang suka mengotak-atik tampilan desktop menjadi berbagai bentuk, di
 
 Banyak hal yang bisa kalian kustumisasi dengan tweak tool, namun tampilan default saja sudah keren apalagi pilihan tema dan icons yang sudah terpasang sangat banyak.
 
-![](https://i0.wp.com/wildanfauzy.com/img/tema.png)
+![](https://i0.wp.com/wildan.fauzy.eu.org/img/tema.webp)
 
 Bingung dah tuh milih tema dan icons saking banyaknya, namun lebih prefer ke tema default dan hanya mengganti wallpaper dan icons menjadi papirus icons yang keren.
 

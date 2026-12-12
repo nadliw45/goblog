@@ -3,12 +3,12 @@ author: Redaksi
 tags:
 - Share
 date: 2015-02-11T18:27:00Z
-image: /wp-content/uploads/2015/02/d4e71-0081c-belajar2bsejarah2bbuat2bapa2bsih.jpg
+image: /wp-content/uploads/2015/02/d4e71-0081c-belajar2bsejarah2bbuat2bapa2bsih.webp
 title: Belajar Sejarah Buat Apa Sih?
 url: /belajar-sejarah-buat-apa-sih/
 ---
 
-Apa kabar semuanya ketemu lagi sama saya di [wildanfauzy.com](/) sebelumnya gue ngepos tentang berbau sejarah yang [I Love Histori More Than Coffe](/i-love-histori-more-than-coffe),  kali ini mau ngebahas tentang berbau sejarah juga,  
+Apa kabar semuanya ketemu lagi sama saya di [wildan.fauzy.eu.org](/) sebelumnya gue ngepos tentang berbau sejarah yang [I Love Histori More Than Coffe](/i-love-histori-more-than-coffe),  kali ini mau ngebahas tentang berbau sejarah juga,  
 oke gue mau nanya nih belajar sejarah buat apa sih?<figure class="wp-block-image size-large">
 
 [<img src="https://wildanfauzyart.files.wordpress.com/2015/02/d4e71-0081c-belajar2bsejarah2bbuat2bapa2bsih.jpg?w=768" alt="Belajar Sejarah Buat Apa Sih?" title="Belajar Sejarah Buat Apa Sih?" data-recalc-dims="1" />](https://wildanfauzyart.files.wordpress.com/2015/02/d4e71-0081c-belajar2bsejarah2bbuat2bapa2bsih.jpg?w=768)</figure> 

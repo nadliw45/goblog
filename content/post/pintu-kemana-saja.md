@@ -5,7 +5,7 @@ tags:
 date: 2020-06-05T19:33:05Z
 title: Pintu Kemana Saja
 url: /pintu-kemana-saja/
-image: /img/91b32-pexels-photo-3989434.jpeg
+image: /img/91b32-pexels-photo-3989434.webp
 ---
 
 <p class="has-drop-cap">

@@ -1,7 +1,7 @@
 ---
 author: Linux Mania
 date: 2020-08-12T08:10:38.000+00:00
-image: "/wp-content/uploads/2020/08/telegramdesktop.jpg"
+image: "/wp-content/uploads/2020/08/telegramdesktop.webp"
 tags:
 - telegram
 - ubuntu
@@ -24,7 +24,7 @@ Ada berbagai cara
 
 ## Instal Telegram di Snap Store
 
-![](https://wilfauzy.com/wp-content/uploads/2020/08/telegram-snap-store.png?resize=670%2C414&ssl=1)
+![](https://wilfauzy.com/wp-content/uploads/2020/08/telegram-snap-store.webp?resize=670%2C414&ssl=1)
 
 Cara termudah adalah instal lewat toko aplikasi atau snap store, distro yang menggunakan Ubuntu-based biasanya sudah terpasang snap store, kalian tinggal buka aplikasi snap store dan cari telegram lalu instal sudah selesai.
 

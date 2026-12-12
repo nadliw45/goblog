@@ -3,7 +3,7 @@ author: Redaksi
 tags:
 - Share
 date: 2020-01-04T19:46:41Z
-image: /img/malam minggu.jpg
+image: /img/malam minggu.webp
 title: Apa Itu Malam Minggu?
 url: /apa-itu-malam-minggu/
 ---
@@ -22,4 +22,4 @@ Tetapi ada sebagian orang menganggap malam minggu adalah mitos belaka, konon kat
   <cite>Kaum tuna rupiah </cite>
 </blockquote>
 
-Baca Juga! [Malam Minggu](https://wildanfauzy.com/malam-minggu/)
+Baca Juga! [Malam Minggu](https://wildan.fauzy.eu.org/malam-minggu/)

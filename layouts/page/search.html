@@ -1,0 +1,129 @@
+{{ partial "header.html" . }}
+
+<main class="container search-page" id="top">
+  <h1 class="search-title">Cari Artikel</h1>
+  <form class="site-search" id="search-form" role="search">
+    <input type="search" id="search-input" placeholder="Ketik kata kunci, judul, atau topik..." aria-label="Cari artikel" autocomplete="off" />
+    <button type="submit">Cari</button>
+  </form>
+  <p class="search-status" id="search-status">Memuat artikel...</p>
+  <div class="rows" id="search-results"></div>
+</main>
+
+<script>
+(function () {
+  var input = document.getElementById("search-input");
+  var form = document.getElementById("search-form");
+  var box = document.getElementById("search-results");
+  var status = document.getElementById("search-status");
+  var API = "https://api.fauzy.eu.org";
+  var data = null, apiOk = true, seq = 0, timer = null;
+  var MONTHS = ["Januari","Februari","Maret","April","Mei","Juni","Juli","Agustus","September","Oktober","November","Desember"];
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+  function fmtDate(iso) {
+    if (!iso) return "";
+    var p = iso.split("-");
+    if (p.length !== 3) return iso;
+    return parseInt(p[2], 10) + " " + MONTHS[parseInt(p[1], 10) - 1] + " " + p[0];
+  }
+  function card(p) {
+    var media = p.image
+      ? '<img src="' + esc(p.image) + '" alt="" loading="lazy" />'
+      : '<span class="card-fallback"><span>' + esc(p.title.charAt(0)) + "</span></span>";
+    var slug = p.tags && p.tags.length ? p.tags[0].toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "") : "";
+    var tag = p.tags && p.tags.length ? '<span aria-hidden="true">·</span><a class="card-tag" href="/tags/' + slug + '/">' + esc(p.tags[0]) + "</a>" : "";
+    var excerpt = (p.text || "").slice(0, 150);
+    return '<article class="card row"><div class="card-body">' +
+      '<p class="card-meta"><time>' + fmtDate(p.date) + "</time>" + tag + "</p>" +
+      '<h3 class="card-title"><a href="' + esc(p.url) + '">' + esc(p.title) + "</a></h3>" +
+      '<p class="card-excerpt">' + esc(excerpt) + "...</p></div>" +
+      '<a class="card-media" href="' + esc(p.url) + '" aria-hidden="true" tabindex="-1">' + media + "</a></article>";
+  }
+  function tampil(q, hits, total) {
+    if (!q) {
+      status.textContent = "Artikel terbaru:";
+      box.innerHTML = hits.slice(0, 9).map(card).join("");
+      return;
+    }
+    status.textContent = total
+      ? total + ' artikel ditemukan untuk "' + q + '"'
+      : 'Tidak ada artikel yang cocok untuk "' + q + '". Coba kata kunci lain.';
+    box.innerHTML = hits.map(card).join("");
+  }
+  function renderLocal(q) {
+    if (!data) return;
+    q = (q || "").trim().toLowerCase();
+    if (!q) { tampil("", data, data.length); return; }
+    var words = q.split(/\s+/);
+    var hits = data.filter(function (p) {
+      var hay = (p.title + " " + (p.tags || []).join(" ") + " " + (p.text || "")).toLowerCase();
+      return words.every(function (w) { return hay.indexOf(w) !== -1; });
+    });
+    tampil(q, hits.slice(0, 60), hits.length);
+  }
+  function muatLokal(q) {
+    if (data) { renderLocal(q); return; }
+    fetch("/index.json")
+      .then(function (r) { return r.json(); })
+      .then(function (j) { data = j; renderLocal(q); })
+      .catch(function () { status.textContent = "Indeks pencarian gagal dimuat. Coba muat ulang halaman ini."; });
+  }
+  function render(q) {
+    q = (q || "").trim();
+    if (!apiOk) { muatLokal(q); return; }
+    var mine = ++seq;
+    var url = API + "/search?filter=Blog&limit=" + (q ? 60 : 9) + "&q=" + encodeURIComponent(q);
+    fetch(url)
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function (j) {
+        if (mine !== seq) return;
+        var hits = j.results.map(function (r) {
+          return { title: r.t, url: r.u.replace("https://wildan.fauzy.eu.org", ""),
+                   image: r.img ? r.img.replace("https://wildan.fauzy.eu.org", "") : "",
+                   date: r.dt || "", tags: r.tg ? [r.tg] : [], text: r.d || "" };
+        });
+        tampil(q, hits, j.count);
+      })
+      .catch(function () { if (mine === seq) { apiOk = false; muatLokal(q); } });
+  }
+  // saran kata kunci dari API
+  var dl = document.createElement("datalist");
+  dl.id = "saran-kata";
+  document.body.appendChild(dl);
+  input.setAttribute("list", "saran-kata");
+  function saran(q) {
+    var kata = q.trim().split(/\s+/).pop();
+    if (!kata || kata.length < 2) { dl.innerHTML = ""; return; }
+    fetch(API + "/suggest?filter=Blog&q=" + encodeURIComponent(kata))
+      .then(function (r) { return r.json(); })
+      .then(function (j) {
+        var awal = q.trim().slice(0, q.trim().length - kata.length);
+        dl.innerHTML = (j.saran || []).map(function (s) {
+          return '<option value="' + esc(awal + s) + '">';
+        }).join("");
+      })
+      .catch(function () {});
+  }
+  var q0 = new URLSearchParams(location.search).get("q") || "";
+  input.value = q0;
+  status.textContent = "Memuat artikel...";
+  render(q0);
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var q = input.value.trim();
+    history.replaceState(null, "", q ? "?q=" + encodeURIComponent(q) : location.pathname);
+    render(q);
+  });
+  input.addEventListener("input", function () {
+    clearTimeout(timer);
+    var v = input.value;
+    timer = setTimeout(function () { render(v); saran(v); }, 250);
+  });
+})();
+</script>
+
+{{ partial "footer.html" . }}

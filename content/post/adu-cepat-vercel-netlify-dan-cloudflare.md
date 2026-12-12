@@ -1,8 +1,8 @@
 +++
 author = "pemuda malkis"
 date = 2021-03-19T06:53:00Z
-image = "/img/pexels-negative-space-169573_lyyqxo.jpg"
-tags = ["jamstack "]
+image = "/img/pexels-negative-space-169573_lyyqxo.webp"
+tags = ["jamstack"]
 title = "Adu Cepat Vercel Netlify dan Cloudflare "
 
 +++
@@ -24,13 +24,13 @@ Salah satu hosting website jamstack paling terkenal dan banyak fitur adalah netl
 
 ### Build time netlify 
 
-![](/img/img_20210319_133939.jpg)
+![](/img/img_20210319_133939.webp)
 
 Disini saya menggunakan static site generator hugo versi 0.25 dengan jumlah postingan blog 300 artikel kurang lebih dan aset gambar hampir 500 gambar yang ada di repositori GitHub hasilnya build time netlify memang cepat hanya membutuhkan total build time 29 detik untuk mendeploy website ini. 
 
 ### Performa hosting netlify 
 
-![](/img/img_20210319_133848.jpg)
+![](/img/img_20210319_133848.webp)
 
 Setelah mendapatkan rekor build time yang cepat ternyata performa dari hosting netlify memuaskan dimana ketika dites di sucuri mendapat skor A dan total kecepatan loading website di angka 0.471 ms
 
@@ -40,7 +40,7 @@ Percobaan kedua dengan vercel adu cepat dengan netlify mari kita lihat jika kedu
 
 ### Build time Vercel 
 
-![](/img/img_20210319_134024.jpg)
+![](/img/img_20210319_134024.webp)
 
 Vercel sebagai bapak dari nextjs, paling cocok untuk website yang berbasis javascript seperti gatsby, nextjs dll, disini saya masih menggunakan repositori yang sama dan menggunakan static site generator yang sama juga yaitu hugo, dan hasilnya build time dari vercel 31 detik. 
 
@@ -48,7 +48,7 @@ Saingan berat sama netlify, lumayan banyak fitur juga yang bisa digunakan di ver
 
 ### Performa hosting vercel
 
-![](/img/img_20210319_133909.jpg)
+![](/img/img_20210319_133909.webp)
 
 Jika dibandingkan dengan netlify hosting vercel seperti kalah cepat jika dilihat dari perbandingan diatas, disini vercel mendapatkan skor B dengan total waktu loading 0.743 ms. 
 
@@ -60,13 +60,13 @@ Namun cukup ribet dengan workers, tapi muncul cloudflare pages jadi makin mudah 
 
 ### Build time Cloudflare
 
-![](/img/img_20210319_134049.jpg)
+![](/img/img_20210319_134049.webp)
 
 Diantara ketiganya mungkin cloudflare pages yang paling lama kalo dilihat dari gambar diatas, membutuhkan waktu satu menit tiga detik bisa dibilang dua kali lipat lebih lambat dari netlify dan vercel. 
 
 Namun wajar saja namanya masih beta sebab, dilihat dari build logs  masih banyak steps untuk proses deploy. 
 
-![](/img/deploy-hugo-cloudflare.jpg)
+![](/img/deploy-hugo-cloudflare.webp)
 
 Seperti gambar diatas ada langkah-langkah yang tidak ada di vercel dan netlify, seperti inisiasi build environment dan clone repositori, kalo di vercel dan netlify biasanya menyimpan cache build bisa jadi karena ini, enggak tau juga sih. 
 
@@ -74,7 +74,7 @@ Namanya juga masih beta belum final hehe.
 
 ### Performa hosting Cloudflare 
 
-![](/img/img_20210319_133828.jpg)
+![](/img/img_20210319_133828.webp)
 
 Ini yang paling menarik perbandingan performa antara vercel, netlify dan cloudflare, bisa dilihat cloudflare pages menang dalam hal ini dengan kecepatan loading membutuhkan total waktu 0.315 detik dengan skor A+ hmm menarik. 
 

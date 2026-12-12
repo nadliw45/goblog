@@ -3,7 +3,7 @@ author: Redaksi
 tags:
 - Note
 date: 2013-12-04T18:25:00Z
-image: /wp-content/uploads/2013/12/6fbc3-background-balance-beach-289586.jpg
+image: /wp-content/uploads/2013/12/6fbc3-background-balance-beach-289586.webp
 title: Suka kepikiran kosong
 url: /suka-kepikiran-kosong/
 ---

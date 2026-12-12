@@ -3,7 +3,7 @@ author: Redaksi
 tags:
 - Share
 date: 2015-02-04T16:53:00Z
-image: /wp-content/uploads/2015/02/9c611-274a8-1nrt1ajcdt.jpg
+image: /wp-content/uploads/2015/02/9c611-274a8-1nrt1ajcdt.webp
 title: I Love Histori More Than Coffe
 url: /i-love-histori-more-than-coffe/
 ---

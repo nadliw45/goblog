@@ -1,7 +1,7 @@
 +++
 author = "pemuda malkis "
 date = 2021-03-17T19:00:00Z
-image = "/img/cloudflare-pages.png"
+image = "/img/cloudflare-pages.webp"
 tags = ["jamstack", "cloudflare"]
 title = "Hosting Blog di Cloudflare"
 
@@ -28,27 +28,27 @@ Disini saya menggunakan hugo untuk membuat blog karena paling cepat proses build
 
 Pertama sudah mempunyai repositori files blog di github lalu masuk ke dashboard cloudflare dan pilih menu pages.
 
-![](/img/cloudflare-jamstack.jpg)
+![](/img/cloudflare-jamstack.webp)
 
 Setelah menemukan menu pages klik dan perjalanan dimulai, langsung saja klik create project, jika belum terhubung dengan Github maka akan disuruh menghubungkan cloudflare dengan Github.
 
-![](/img/cloudflare-github.jpg)
+![](/img/cloudflare-github.webp)
 
 Setelah berhasil menghubungkan cloudflare dengan github, lalu pilih repositori mana yang akan kita bikin untuk dideploy di cloudflare pages.
 
-![](/img/pilih-repository.jpg)
+![](/img/pilih-repository.webp)
 
 Setelah berhasil menghubungkan dengan repositori projek kita, selanjutnya setting build command dan environment variabel, sudah disediakan berbagai macam build setting untuk gatsby, hugo, hexo, jekyll dll.
 
-![](/img/build-command.jpg)
+![](/img/build-command.webp)
 
 Setelah benar semua setting build command dan environment variabel, langsung saja klik save and deploy, tinggal tunggu proses mendeploy blog jamstack kita di cloudflare global network.
 
-![](/img/deploy-hugo-cloudflare.jpg)
+![](/img/deploy-hugo-cloudflare.webp)
 
 Selamat blog kalian berhasil dihosting di cloudflare pages, kalian akan mendapatkan subdomain pages.dev sebagai preview blog, tahap terakhir tinggal setting custom domain dengan nama domain kalian.
 
-![](/img/custom-domain-cloudflare.jpg)
+![](/img/custom-domain-cloudflare.webp)
 
 Lalu pilih aktifkan domain, tunggu beberapa saat blog terhubung dengan domain kalian, dan menunggu beberapa menit untuk proses enable ssl, sudah deh jadi blog di hosting di cloudflare, lebih murah dan website menjadi cepat menggunakan jaringan cdn cloudflare yang sudah tersebar hampir di seluruh dunia.
 

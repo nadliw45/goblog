@@ -1,7 +1,7 @@
 ---
 author: pemuda malkis
 date: 2020-06-27T08:46:45Z
-image: /img/pwa-vs-amp.jpg
+image: /img/pwa-vs-amp.webp
 tags:
 - amp
 - pwa
@@ -13,7 +13,7 @@ Kecepatan loading blog atau website hukumnya wajib, tidak perlu speed internet y
 
 Percobaan mengkawinkan antara PWA (Progessive Web Apps) dan AMP (Accelerated Mobile Pages). dua teknologi tersebut mampu meningkatkan kecepatan loading sebuah website dan pengalaman pengguna.
 
-PWA sendiri dirancang agar menyerupai aplikasi mobile, jika sebelumnya pernah dibahas [cara membuat aplikasi android untuk blog](https://wildanfauzy.com/membuat-aplikasi-android-untuk-blog-pribadi/) kira-kira seperti itu, kelebihan daripada membuat aplikasi web native PWA tidak menguras memori handphone hanya untuk menginstall aplikasi web native, bisa ditambahkan halaman depan smartphone tanpa menginstall aplikasi web native.
+PWA sendiri dirancang agar menyerupai aplikasi mobile, jika sebelumnya pernah dibahas [cara membuat aplikasi android untuk blog](https://wildan.fauzy.eu.org/membuat-aplikasi-android-untuk-blog-pribadi/) kira-kira seperti itu, kelebihan daripada membuat aplikasi web native PWA tidak menguras memori handphone hanya untuk menginstall aplikasi web native, bisa ditambahkan halaman depan smartphone tanpa menginstall aplikasi web native.
 
 Bahkan bisa diakses ketika koneksi internet tidak stabil dan bisa diakses ketika offline oleh dukungan service worker teknologi, selain itu bisa ditambahkan fungsi push notifikasi, walaupun hampir mirip dengan aplikasi web native pada dasarnya pwa adalah aplikasi berbasis web.
 

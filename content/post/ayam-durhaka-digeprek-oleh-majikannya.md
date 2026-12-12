@@ -3,12 +3,12 @@ author: Redaksi
 tags:
 - Cerita Pendek
 date: 2020-07-06T21:03:36Z
-image: /wp-content/uploads/2020/07/ayam-geprek.jpg
+image: /wp-content/uploads/2020/07/ayam-geprek.webp
 title: Ayam Durhaka Digeprek Oleh Majikannya
 url: /ayam-durhaka-digeprek-oleh-majikannya/
 ---
 
-**Wildanfauzy.com** &#8211; Si Jone doyan jajan di persimpangan jalan simpang enam, lampu merah menyala lama sekali hampir setengah jam, ternyata ada kesalahan teknis, keadaan simpang siur, suara klakson tidak ada berhenti-henti, sedangkan si joni asik mondar-mandir.
+**Wildan.fauzy.eu.org** &#8211; Si Jone doyan jajan di persimpangan jalan simpang enam, lampu merah menyala lama sekali hampir setengah jam, ternyata ada kesalahan teknis, keadaan simpang siur, suara klakson tidak ada berhenti-henti, sedangkan si joni asik mondar-mandir.
 
 Majikannya pusing bukan kepalang, si joni tidak kunjung pulang, ayam warisan dari leluhur mang dorakim bernama joni, lahir selasa pahing tengah malam, konon katanya leluhurnya mimpi bakal dapet rejeki nomplok sebelum joni lahir.
 

@@ -1,8 +1,8 @@
 ---
 author: pemuda malkis
 date: 2020-10-18T12:57:34Z
-guid: https://wildanfauzy.com/?p=8431
-image: /wp-content/uploads/2020/10/vps-untuk-pemula.jpg
+guid: https://wildan.fauzy.eu.org/?p=8431
+image: /wp-content/uploads/2020/10/vps-untuk-pemula.webp
 header-mask: "0.4"
 id: "8431"
 tags:

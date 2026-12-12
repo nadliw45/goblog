@@ -3,7 +3,7 @@ author: Redaksi
 tags:
 - Share
 date: 2016-02-12T15:13:00Z
-image: /img/6d948-coffee-cup-working-happy.jpg
+image: /img/6d948-coffee-cup-working-happy.webp
 title: Kopi Sianida Itu Nikmat
 url: /kopi-sianida-itu-nikmat/
 ---

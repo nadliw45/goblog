@@ -3,13 +3,13 @@ author: Redaksi
 tags:
 - Share
 date: 2020-06-13T10:45:50Z
-image: /wp-content/uploads/2020/08/pexels-freestocksorg-34239.jpg
+image: /wp-content/uploads/2020/08/pexels-freestocksorg-34239.webp
 title: Membuat Aplikasi Android Untuk Blog Pribadi
 url: /membuat-aplikasi-android-untuk-blog-pribadi/
 
 ---
 
-[Wildanfauzy.com](https://wildanfauzy.com/) &#8211; Terlalu lama di rumah membuat rasa bosan menumpuk, selain menulis dan sedikit membaca, mencoba iseng membuat aplikasi android untuk blog ini, setelah mencari-cari kesana kemari, akhirnya menemukan website yang menyediakan pembuatan aplikasi android secara gratis.
+[Wildan.fauzy.eu.org](https://wildan.fauzy.eu.org/) &#8211; Terlalu lama di rumah membuat rasa bosan menumpuk, selain menulis dan sedikit membaca, mencoba iseng membuat aplikasi android untuk blog ini, setelah mencari-cari kesana kemari, akhirnya menemukan website yang menyediakan pembuatan aplikasi android secara gratis.
 
 Awalnya melihat berbagai macam situs berita banyak mengeluarkan versi aplikasinya, ada yang bagus seperti aplikasi tirto.id ada juga yang busuk terlalu banyak iklan yang menumpuk daripada isi tulisannya.
 
@@ -49,6 +49,6 @@ Jika kalian ingin mendownload aplikasi android yang sudah saya buat untuk blog i
 
 <div class="wp-block-buttons">
   <div class="wp-block-button">
-    <a class="wp-block-button__link" href="https://wildanfauzy.com/blog.apk" style="border-radius:4px">Download Aplikasi wildanfauzy.com</a>
+    <a class="wp-block-button__link" href="https://wildan.fauzy.eu.org/blog.apk" style="border-radius:4px">Download Aplikasi wildan.fauzy.eu.org</a>
   </div>
 </div>

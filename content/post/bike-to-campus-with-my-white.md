@@ -3,7 +3,7 @@ author: Redaksi
 tags:
 - Note
 date: 2015-02-08T14:20:00Z
-image: /wp-content/uploads/2015/02/b3293-364a5-img_20150207_111849.jpg
+image: /wp-content/uploads/2015/02/b3293-364a5-img_20150207_111849.webp
 title: Bike To Campus With My White
 url: /bike-to-campus-with-my-white/
 ---

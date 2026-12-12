@@ -4,21 +4,12 @@
   {{ if $p.HasPrev }}
   <a class="page-btn" href="{{ $p.Prev.URL }}">&larr; Sebelumnya</a>
   {{ else }}
-  <span class="page-btn disabled">&larr; Sebelumnya</span>
+  <span class="page-btn disabled" aria-disabled="true">&larr; Sebelumnya</span>
   {{ end }}
-  <span class="page-numbers">
-  {{ range $p.Pagers }}
-    {{ if eq . $p }}
-    <span class="page-num current">{{ .PageNumber }}</span>
-    {{ else }}
-    <a class="page-num" href="{{ .URL }}">{{ .PageNumber }}</a>
-    {{ end }}
-  {{ end }}
-  </span>
   {{ if $p.HasNext }}
   <a class="page-btn" href="{{ $p.Next.URL }}">Selanjutnya &rarr;</a>
   {{ else }}
-  <span class="page-btn disabled">Selanjutnya &rarr;</span>
+  <span class="page-btn disabled" aria-disabled="true">Selanjutnya &rarr;</span>
   {{ end }}
 </nav>
 {{ end }}

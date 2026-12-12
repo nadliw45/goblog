@@ -1,7 +1,7 @@
 +++
 author = "WilFauzy"
 date = 2021-03-03T01:10:00Z
-image = "/img/pexels-mateusz-salaciak-4275892.jpg"
+image = "/img/pexels-mateusz-salaciak-4275892.webp"
 tags = ["note"]
 title = "Perdido de Amor"
 
@@ -12,7 +12,7 @@ Apalagi gampang berekpansi, dari satu menjadi dua dan seterusnya tapi masih di k
 
 Sepertinya biasa tidur subuh dan bangun di pagi hari. 
 
-![](/img/gambar-kucing-lucu-dirias-cantik.jpg)
+![](/img/gambar-kucing-lucu-dirias-cantik.webp)
 
 Sebenarnya bukan seperti biasa, namun pernah mengalami kebiasaan yang seperti tadi, dimana sudah ngantuk namun selalu terganggu oleh suara aneh, dan baru bisa tidur pada subuh hari. 
 

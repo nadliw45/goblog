@@ -1,10 +1,8 @@
 ---
 author: Redaksi
-tags:
-- Cerita Pendek
 title: Tidak Ada Indocafe Malam Ini
 date: 2020-05-30T00:58:56Z
-image: /img/opor-ayam.jpg
+image: /img/opor-ayam.webp
 tags:
 - cerpen
 ---

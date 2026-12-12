@@ -3,7 +3,7 @@ author: Redaksi
 tags:
 - Note
 date: 2014-10-19T19:26:00Z
-image: /wp-content/uploads/2014/10/635aa-0689a-10700273_780903481947915_299241607141630439_o.jpg
+image: /wp-content/uploads/2014/10/635aa-0689a-10700273_780903481947915_299241607141630439_o.webp
 title: Bersabtu Malam Bersama Kawan Lama
 url: /bersabtu-malam-bersama-kawan-lama/
 ---

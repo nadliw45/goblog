@@ -5,8 +5,6 @@ noauthor = true
 share = false
 title = "PubKey Address"
 type = "page"
-[menu.main]
-weight = 12
 
 +++
 

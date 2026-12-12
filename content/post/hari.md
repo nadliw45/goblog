@@ -3,8 +3,8 @@ author: WilFauzy
 tags:
 - Note
 date: 2020-10-15T14:37:45Z
-guid: https://wildanfauzy.com/?p=8423
-image: /wp-content/uploads/2020/10/pexels-sinitta-leunen-3791007.jpg
+guid: https://wildan.fauzy.eu.org/?p=8423
+image: /wp-content/uploads/2020/10/pexels-sinitta-leunen-3791007.webp
 header-mask: 0.4
 id: 8423
 title: 40 Hari

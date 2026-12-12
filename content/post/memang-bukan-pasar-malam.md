@@ -7,7 +7,7 @@ gnpub_modified_count:
 - "2"
 guid: http://wildanfauzy.art.blog/2017/01/03/memang-bukan-pasar-malam/
 id: 2183
-image: /wp-content/uploads/2017/01/C3TZR1g81UNchGPKLQuxAL7oEwDJ42cT977qXjChb9qSA4xMenFyJWcdteBmBeDEEm1Axt3xrQkxtRHrYMtR8gTAZRw1iW2qDisD3zVGZXq6JmAiyBzcoUA.jpeg
+image: /wp-content/uploads/2017/01/C3TZR1g81UNchGPKLQuxAL7oEwDJ42cT977qXjChb9qSA4xMenFyJWcdteBmBeDEEm1Axt3xrQkxtRHrYMtR8gTAZRw1iW2qDisD3zVGZXq6JmAiyBzcoUA.webp
 mashsb_jsonshares:
 - '{"total":0}'
 mashsb_shares:

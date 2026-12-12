@@ -3,7 +3,7 @@ author: WilFauzy
 tags:
 - Cerita Pendek
 date: 2020-09-16T20:13:00Z
-image: /wp-content/uploads/2020/09/terbang.jpg
+image: /wp-content/uploads/2020/09/terbang.webp
 title: Terbang Ke Dasar Bumi
 url: /terbang-ke-dasar-bumi/
 ---

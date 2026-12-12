@@ -3,8 +3,8 @@ author: WilFauzy
 tags:
 - WOW
 date: 2020-08-27T14:03:56Z
-guid: https://wildanfauzy.com/?p=7278
-image: /wp-content/uploads/2020/08/cuaca-panas.jpg
+guid: https://wildan.fauzy.eu.org/?p=7278
+image: /wp-content/uploads/2020/08/cuaca-panas.webp
 header-mask: 0.4
 id: 7278
 title: Bersahabat dengan Panas

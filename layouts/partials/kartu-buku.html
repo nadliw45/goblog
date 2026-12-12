@@ -1,0 +1,44 @@
+{{ $slug := trim .RelPermalink "/" }}
+{{ with hugo.Data.buku }}
+{{ with index . $slug }}
+<section class="buku-box" aria-label="Buku yang dibahas">
+  <h2 class="buku-box-title">Buku yang Dibahas</h2>
+  {{ range . }}
+  {{ $p := replace (replace (replace .path " " "%20") "#" "%23") "?" "%3F" }}
+  <div class="buku-card" data-path="{{ .path }}">
+    {{ if .cover }}<img class="buku-cover" src="https://perpus.fauzy.eu.org/covers/{{ .cover }}" alt="Cover {{ .judul }}" width="84" height="118" loading="lazy" />{{ end }}
+    <div class="buku-info">
+      <p class="buku-judul">{{ .judul }}</p>
+      <p class="buku-meta">
+        {{ if .rak }}Rak <a href="https://perpus.fauzy.eu.org/?rak={{ .rak | urlquery }}" rel="noopener">{{ .rak }}</a>{{ end }}
+        {{ if .halaman }}<span class="meta-sep">&middot;</span> {{ .halaman }} halaman{{ end }}
+        <span class="buku-unduhan" hidden></span>
+      </p>
+      <p class="buku-aksi">
+        <a class="buku-btn" href="https://perpus.fauzy.eu.org/baca?b={{ .path | urlquery }}" rel="noopener">Baca di PerpusDigital</a>
+        <a class="buku-btn buku-btn-soft" href="https://unduh.fauzy.eu.org/{{ $p }}?dl=1" rel="noopener">Unduh</a>
+      </p>
+    </div>
+  </div>
+  {{ end }}
+</section>
+<script>
+(function(){
+  var cards=document.querySelectorAll(".buku-card[data-path]");
+  if(!cards.length||!window.fetch)return;
+  fetch("https://unduh.fauzy.eu.org/stats?format=json").then(function(r){return r.json();}).then(function(d){
+    var map={};
+    (d.terlaris||[]).forEach(function(x){map[x.p]=x.c;});
+    cards.forEach(function(c){
+      var n=map[c.getAttribute("data-path")];
+      if(n){
+        var el=c.querySelector(".buku-unduhan");
+        el.innerHTML=' <span class="meta-sep">&middot;</span> '+n.toLocaleString("id-ID")+" kali diunduh";
+        el.hidden=false;
+      }
+    });
+  }).catch(function(){});
+})();
+</script>
+{{ end }}
+{{ end }}

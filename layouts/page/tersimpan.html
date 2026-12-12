@@ -1,0 +1,58 @@
+{{ partial "header.html" . }}
+
+<main class="container search-page" id="top">
+  <h1 class="search-title">Artikel Tersimpan</h1>
+  <p class="search-status" id="saved-status">Memuat daftar tersimpan...</p>
+  <div class="saved-list" id="saved-list"></div>
+</main>
+
+<script>
+(function(){
+  var KEY="goblog-simpan-v1";
+  var listEl=document.getElementById("saved-list");
+  var status=document.getElementById("saved-status");
+  function save(list){try{localStorage.setItem(KEY,JSON.stringify(list));}catch(e){}}
+  /* bersihkan simpanan lama yang slug/title/date-nya berkuotasi ganda (penyebab tautan 404) */
+  function bersih(v){v=String(v==null?"":v).trim();while(v.length>1&&v.charAt(0)==='"'&&v.charAt(v.length-1)==='"'){v=v.slice(1,-1).trim();}return v;}
+  function load(){
+    var list;
+    try{list=JSON.parse(localStorage.getItem(KEY))||[];}catch(e){return[];}
+    var kotor=false, hasil=[];
+    list.forEach(function(x){
+      if(!x)return;
+      var s=bersih(x.slug).replace(/^\/+|\/+$/g,"");
+      if(!s)return;
+      if(s!==x.slug||bersih(x.title)!==x.title||bersih(x.date)!==x.date)kotor=true;
+      if(hasil.some(function(y){return y.slug===s;})){kotor=true;return;}
+      hasil.push({slug:s,title:bersih(x.title),date:bersih(x.date)});
+    });
+    if(kotor)save(hasil);
+    return hasil;
+  }
+  function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+  function render(){
+    var list=load();
+    if(!list.length){
+      status.textContent="Belum ada artikel tersimpan. Buka artikel lalu tekan tombol Simpan, nanti daftarnya muncul di sini.";
+      listEl.innerHTML="";
+      return;
+    }
+    status.textContent=list.length+" artikel tersimpan di perangkat ini.";
+    listEl.innerHTML=list.map(function(x){
+      return '<div class="saved-item"><div class="saved-info">'+
+        '<a class="saved-title" href="/'+esc(x.slug)+'/">'+esc(x.title)+'</a>'+
+        (x.date?'<span class="saved-date">'+esc(x.date)+'</span>':"")+
+        '</div><button class="tool-btn saved-del" type="button" data-slug="'+esc(x.slug)+'">Hapus</button></div>';
+    }).join("");
+    listEl.querySelectorAll(".saved-del").forEach(function(btn){
+      btn.addEventListener("click",function(){
+        save(load().filter(function(x){return x.slug!==btn.getAttribute("data-slug");}));
+        render();
+      });
+    });
+  }
+  render();
+})();
+</script>
+
+{{ partial "footer.html" . }}
