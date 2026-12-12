@@ -11,7 +11,10 @@ Catatan:
   keterbatasan push teks; decode sebelum build:
   `find static -name '*.b64' | while read f; do base64 -d "$f" > "${f%.b64}"; done`
 - Workflow siap deploy GitHub Pages ada di `docs/github-pages-hugo-workflow.yml`
-  (izin GitHub App tidak bisa menulis `.github/workflows/` langsung).
-  Buat deploy: salin ke `.github/workflows/hugo.yml`, lalu jalankan manual
-  dari tab Actions (workflow_dispatch, tidak otomatis).
-- Situs live saat ini di Cloudflare Pages, bukan GitHub Pages.
+  dan `.github/workflows/hugo.yml`. Jalankan manual dari tab Actions
+  (workflow_dispatch, tidak otomatis).
+- Build GitHub Pages mengoverride baseURL menjadi
+  `https://nadliw45.github.io/goblog/` dan mengaktifkan canonify URLs,
+  tanpa mengubah `config.toml` situs utama. Workflow sengaja tidak
+  menyalin `CNAME`, jadi Pages memakai alamat github.io.
+- Situs utama tetap live di Cloudflare Pages; GitHub Pages adalah salinan.

@@ -1,6 +1,9 @@
 name: Build and Deploy Hugo to GitHub Pages (manual)
 # Backup source Wildan Fauzy Blog. Workflow ini TIDAK jalan otomatis;
 # jalankan manual dari tab Actions bila ingin deploy ke GitHub Pages.
+# Situs utama tetap wildan.fauzy.eu.org di Cloudflare Pages.
+# Khusus build GitHub Pages, baseURL dioverride ke subpath /goblog/
+# tanpa mengubah config.toml utama.
 on:
   workflow_dispatch:
 permissions:
@@ -19,10 +22,52 @@ jobs:
       - name: Decode gambar biner (.b64)
         run: |
           find static -name '*.b64' | while read f; do base64 -d "$f" > "${f%.b64}"; done
-      - name: Build site
-        run: hugo --minify
-      - name: Add CNAME file
-        run: cp CNAME public/CNAME
+      - name: Build site for GitHub Pages
+        env:
+          HUGO_CANONIFYURLS: 'true'
+        run: hugo --minify --baseURL https://nadliw45.github.io/goblog/
+      - name: Fix root-relative paths in JavaScript and JSON
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+
+          public = Path('public')
+          replacements = {
+              'fetch("/index.json")': 'fetch("/goblog/index.json")',
+              'fetch("/artikel.json")': 'fetch("/goblog/artikel.json")',
+              '.replace("https://wildan.fauzy.eu.org","")': '.replace("https://wildan.fauzy.eu.org","/goblog")',
+          }
+          for path in public.rglob('*.html'):
+              text = path.read_text(encoding='utf-8')
+              updated = text
+              for old, new in replacements.items():
+                  updated = updated.replace(old, new)
+              if updated != text:
+                  path.write_text(updated, encoding='utf-8')
+
+          def prefix(value):
+              if isinstance(value, str) and value.startswith('/') and not value.startswith('/goblog/'):
+                  return '/goblog' + value
+              return value
+
+          index_path = public / 'index.json'
+          if index_path.exists():
+              data = json.loads(index_path.read_text(encoding='utf-8'))
+              for item in data:
+                  item['url'] = prefix(item.get('url', ''))
+                  item['image'] = prefix(item.get('image', ''))
+              index_path.write_text(json.dumps(data, ensure_ascii=False), encoding='utf-8')
+
+          artikel_path = public / 'artikel.json'
+          if artikel_path.exists():
+              data = json.loads(artikel_path.read_text(encoding='utf-8'))
+              data = [prefix(item) for item in data]
+              artikel_path.write_text(json.dumps(data, ensure_ascii=False), encoding='utf-8')
+          PY
+      - name: Remove custom domain file
+        # static/CNAME milik situs utama; jangan sampai ikut ke Pages.
+        run: rm -f public/CNAME
       - name: Deploy to GitHub Pages
         uses: peaceiris/actions-gh-pages@v4
         with:
